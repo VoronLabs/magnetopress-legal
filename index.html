@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magneto Press — Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="Magneto Press mobil oyununun gizlilik politikası. Privacy policy of the Magneto Press mobile game.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #172033; --muted: #5a6577; --line: #dde3ec; --accent: #0b7fb3; --field: #f4f7fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b1220; --fg: #e8eef7; --muted: #9aa8bc; --line: #233047; --accent: #4cc9ff; --field: #121b2d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; }
+  main { max-width: 740px; margin: 0 auto; padding: 32px 16px 64px; }
+  .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .heading { min-width: 0; }
+  .brand { color: var(--muted); font-size: 0.92rem; margin: 0 0 2px; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; }
+  .lang-picker { position: relative; display: flex; align-items: center; }
+  .lang-picker .globe { position: absolute; inset-inline-start: 11px; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.6; pointer-events: none; }
+  .lang-picker select { font: inherit; font-size: 0.95rem; color: var(--fg); background-color: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; padding-inline-start: 38px; min-width: 210px; max-width: 100%; cursor: pointer; }
+  .lang-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  html:not(.js) .lang-picker { display: none; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .nojs-langs { margin: 12px 0 0; font-size: 0.92rem; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; }
+  p, li { margin: 0 0 10px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: var(--field); padding: 1px 5px; border-radius: 4px; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; }
+  a { color: var(--accent); }
+  .summary { border: 1px solid var(--line); background: var(--field); border-radius: 10px; padding: 12px 16px; margin: 12px 0 0; }
+  .summary ul { margin: 0; padding-inline-start: 20px; }
+  html.js section[data-lang] { display: none; }
+  html.js section[data-lang].current { display: block; padding-top: 20px; }
+  html.js .policy-title { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="heading">
+      <p class="brand">Magneto Press · VoronLabs</p>
+      <h1 id="page-title">Gizlilik Politikası / Privacy Policy</h1>
+    </div>
+    <div class="lang-picker">
+      <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2M12 2.8C9.4 5.4 8.1 8.4 8.1 12s1.3 6.6 3.9 9.2"/></svg>
+      <label class="visually-hidden" for="lang-select" id="lang-label">Dil / Language</label>
+      <select id="lang-select">
+        <option value="id" lang="id">Bahasa Indonesia</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="fr" lang="fr">Français</option>
+        <option value="it" lang="it">Italiano</option>
+        <option value="pl" lang="pl">Polski</option>
+        <option value="pt" lang="pt-BR">Português (Brasil)</option>
+        <option value="vi" lang="vi">Tiếng Việt</option>
+        <option value="tr" lang="tr">Türkçe</option>
+        <option value="el" lang="el">Ελληνικά</option>
+        <option value="ru" lang="ru">Русский</option>
+        <option value="uk" lang="uk">Українська</option>
+        <option value="he" lang="he" dir="rtl">עברית</option>
+        <option value="ar" lang="ar" dir="rtl">العربية</option>
+        <option value="fa" lang="fa" dir="rtl">فارسی</option>
+        <option value="hi" lang="hi">हिन्दी</option>
+        <option value="th" lang="th">ไทย</option>
+        <option value="ko" lang="ko">한국어</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="zh" lang="zh-Hans">简体中文</option>
+      </select>
+    </div>
+  </header>
+  <noscript><p class="nojs-langs"><a href="#id" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="#de" hreflang="de" lang="de">Deutsch</a> · <a href="#en" hreflang="en" lang="en">English</a> · <a href="#es" hreflang="es" lang="es">Español</a> · <a href="#fr" hreflang="fr" lang="fr">Français</a> · <a href="#it" hreflang="it" lang="it">Italiano</a> · <a href="#pl" hreflang="pl" lang="pl">Polski</a> · <a href="#pt" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="#tr" hreflang="tr" lang="tr">Türkçe</a> · <a href="#el" hreflang="el" lang="el">Ελληνικά</a> · <a href="#ru" hreflang="ru" lang="ru">Русский</a> · <a href="#uk" hreflang="uk" lang="uk">Українська</a> · <a href="#he" hreflang="he" lang="he">עברית</a> · <a href="#ar" hreflang="ar" lang="ar">العربية</a> · <a href="#fa" hreflang="fa" lang="fa">فارسی</a> · <a href="#hi" hreflang="hi" lang="hi">हिन्दी</a> · <a href="#th" hreflang="th" lang="th">ไทย</a> · <a href="#ko" hreflang="ko" lang="ko">한국어</a> · <a href="#ja" hreflang="ja" lang="ja">日本語</a> · <a href="#zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></p></noscript>
+
+  <section id="tr" data-lang="tr" data-label="Dil" lang="tr">
+    <h2 class="policy-title">Gizlilik Politikası</h2>
+    <p class="meta">Yürürlük tarihi: 14 Aralık 2026</p>
+    <p>Bu politika, VoronLabs tarafından geliştirilen Magneto Press mobil oyunu ("Oyun") için geçerlidir.</p>
+    <div class="summary"><ul>
+      <li>Oyun hiçbir kişisel veri toplamaz, işlemez, saklamaz veya üçüncü taraflarla paylaşmaz.</li>
+      <li>Oyun tamamen çevrimdışı çalışır ve internete bağlanmaz (Android ağ izni istemez).</li>
+      <li>Hesap, oturum açma, reklam, analitik ve uygulama içi satın alma yoktur.</li>
+    </ul></div>
+    <h3>Topladığımız veriler</h3>
+    <p>Oyun hiçbir kişisel veri toplamaz. Adın, e-postan, konumun, cihaz kimliğin, kişilerin veya dosyaların gibi bilgilere erişmez ve dış sunuculara veri göndermez.</p>
+    <h3>Cihazında saklanan veriler</h3>
+    <p>Oyun ilerlemen ve ayarların (oyun içi para, yükseltmeler, atölye modülleri ve aktif yetenekler, bölümler, yıldızlar, Usta Modu nişanları, günlük ödüller ve görevler, güçlendiriciler, haftalık etkinlik ve günlük meydan okuma rekorları, Mıknatıs Rozetleri ve Prestij Yetenek Ağacı, başarımlar, hurda albümü, görünümler, dil, ses/müzik, titreşim ve erişilebilirlik/grafik tercihleri) yalnızca senin cihazında, uygulamanın kendi depolama alanında tutulur. "Sen yokken kazanç" özelliği yalnızca cihazın saatini kullanır. Uygulamayı silmek, Ayarlar &gt; İlerlemeyi sıfırla seçeneği veya Android uygulama verilerini temizlemek bu verileri tamamen siler.</p>
+    <h3>Yedekleme ve cihaz aktarımı</h3>
+    <p>Gizlilik ve güvenlik amacıyla Android otomatik bulut yedeklemesi (<code>allowBackup</code>) kapalıdır; verilerin hiçbir bulut hesabına otomatik gönderilmez. İlerlemeni başka bir cihaza taşımak için Ayarlar &gt; Kayıt Yedek bölümünden tamamen çevrimdışı <code>MP1-...</code> yedek kodunu panoya kopyalayıp yeni cihazında yükleyebilirsin.</p>
+    <h3>İzinler</h3>
+    <p>Oyun yalnızca dokunsal geri bildirim için titreşim iznini, (yalnızca senin onayınla, Android 13+) cihaz içi yerel hatırlatmalar için bildirim iznini ve telefon yeniden başlatıldığında planlı yerel hatırlatmaların kaybolmaması için Android başlangıç iznini (<code>RECEIVE_BOOT_COMPLETED</code>) kullanır. Hatırlatmalar tamamen cihazında planlanır; dışarıya veri gönderilmez. Titreşimi ve bildirimleri oyunun veya Android'in ayarlarından istediğin zaman kapatabilirsin.</p>
+    <h3>Üçüncü taraflar ve çocuklar</h3>
+    <p>Oyun Unity motoruyla geliştirilmiştir; Unity'nin analitik, çökme raporu ve teşhis hizmetleri kapalıdır. Google Play üzerinden indirme sırasında Google'ın kendi mağaza politikası geçerlidir. Oyun, çocuklar dâhil hiç kimseden kişisel veri toplamaz.</p>
+    <h3>Değişiklikler ve iletişim</h3>
+    <p>Bu politika güncellenirse yeni sürüm bu sayfada yayımlanır. Sorular için: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Bize e-posta gönderirsen adresin ve mesajın yalnızca talebini yanıtlamak için kullanılır, paylaşılmaz ve yanıtlandıktan sonra silinir.</p>
+  </section>
+
+  <section id="en" data-lang="en" data-label="Language" lang="en">
+    <h2 class="policy-title">Privacy Policy</h2>
+    <p class="meta">Effective date: December 14, 2026</p>
+    <p>This policy applies to the Magneto Press mobile game (the "Game") developed by VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>The Game does not collect, process, store externally, or share any personal data.</li>
+      <li>The Game works 100% offline and does not connect to the internet (no Android network permission).</li>
+      <li>There are no accounts, sign-in, ads, analytics, or in-app purchases.</li>
+    </ul></div>
+    <h3>Data we collect</h3>
+    <p>The Game collects no personal data. It does not access your name, email, location, device identifiers, contacts, or files, and sends nothing to external servers.</p>
+    <h3>Data stored on your device</h3>
+    <p>Your game progress and preferences (in-game currency, upgrades, workshop modules and active abilities, levels, stars, Mastery badges, daily rewards and quests, boosters, weekly event and daily challenge records, Magnet Badges and Prestige Talent Tree, achievements, scrap album, cosmetics, language, audio, haptics, and accessibility/graphics settings) are stored only on your device in the app's private storage. Offline earnings rely solely on your device clock. Uninstalling the app, using Settings &gt; Reset progress, or clearing app data in Android settings deletes this data completely.</p>
+    <h3>Backup and device transfer</h3>
+    <p>For privacy and security, Android automatic cloud backup (<code>allowBackup</code>) is disabled, so your game data is never uploaded automatically. To move progress to another device, you can copy the offline <code>MP1-...</code> transfer code from Settings &gt; Save Backup and paste it on your new device.</p>
+    <h3>Permissions</h3>
+    <p>The Game uses only vibration for haptic feedback, notifications (solely with your permission on Android 13+) for local on-device reminders, and Android's boot-completed permission (<code>RECEIVE_BOOT_COMPLETED</code>) solely to restore already-scheduled local reminders after a device restart. Reminders are scheduled locally and transmit no data. Both vibration and notifications can be disabled anytime in Game or Android settings.</p>
+    <h3>Third parties and children</h3>
+    <p>The Game is built with Unity; Unity analytics, crash reporting, and engine diagnostics are disabled. Downloading from Google Play is subject to Google's store privacy policy. The Game collects no personal data from anyone, including children.</p>
+    <h3>Changes and contact</h3>
+    <p>If this policy changes, the updated version will be posted here. Contact: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. If you email us, your address and message are used solely to reply, are never shared, and are deleted afterward.</p>
+  </section>
+
+  <section id="es" data-lang="es" data-label="Idioma" lang="es">
+    <h2 class="policy-title">Política de Privacidad</h2>
+    <p class="meta">Fecha de entrada en vigor: 14 de diciembre de 2026</p>
+    <p>Esta política se aplica al juego móvil Magneto Press (el "Juego"), desarrollado por VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>El Juego no recopila, procesa ni comparte ningún dato personal.</li>
+      <li>Funciona 100 % sin conexión y no solicita permisos de internet.</li>
+      <li>No incluye cuentas, inicio de sesión, anuncios, analíticas ni compras integradas.</li>
+    </ul></div>
+    <h3>Datos recopilados</h3>
+    <p>El Juego no recopila datos personales ni accede a tu nombre, correo, ubicación, identificadores del dispositivo, contactos o archivos, y no envía datos a servidores externos.</p>
+    <h3>Datos guardados en tu dispositivo</h3>
+    <p>Tu progreso y ajustes (monedas, mejoras, módulos y habilidades, niveles, estrellas, recompensas y misiones diarias, eventos, insignias de prestigio, logros, álbum, cosméticos, idioma, audio, vibración y gráficos) se guardan solo en el almacenamiento local del dispositivo. Las ganancias sin conexión usan únicamente el reloj local. Desinstalar el Juego o borrar sus datos elimina toda esta información.</p>
+    <h3>Copia de seguridad y transferencia</h3>
+    <p>La copia automática en la nube de Android (<code>allowBackup</code>) está desactivada por privacidad. Para transferir tu partida a otro dispositivo, copia el código sin conexión <code>MP1-...</code> desde Ajustes &gt; Copia de guardado.</p>
+    <h3>Permisos</h3>
+    <p>Solo se usa vibración para respuesta háptica, notificaciones locales (únicamente si lo autorizas en Android 13+) y el permiso de inicio de Android (<code>RECEIVE_BOOT_COMPLETED</code>) solo para conservar los recordatorios locales programados tras reiniciar el dispositivo. Puedes desactivarlos en cualquier momento.</p>
+    <h3>Terceros y menores</h3>
+    <p>El Juego está creado con Unity con analíticas y diagnósticos desactivados. Al descargarlo en Google Play se aplica la política de privacidad de Google. No se recopilan datos de ninguna persona, incluidos menores.</p>
+    <h3>Cambios y contacto</h3>
+    <p>Cualquier cambio se publicará en esta página. Contacto: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Los correos recibidos se usan únicamente para responderte y luego se eliminan.</p>
+  </section>
+
+  <section id="pt" data-lang="pt" data-label="Idioma" lang="pt-BR">
+    <h2 class="policy-title">Política de Privacidade</h2>
+    <p class="meta">Data de vigência: 14 de dezembro de 2026</p>
+    <p>Esta política se aplica ao jogo móvel Magneto Press (o "Jogo"), desenvolvido pela VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>O Jogo não coleta, processa nem compartilha dados pessoais.</li>
+      <li>Funciona 100% offline e não solicita permissão de acesso à internet.</li>
+      <li>Não há contas, login, anúncios, análises ou compras no aplicativo.</li>
+    </ul></div>
+    <h3>Dados coletados</h3>
+    <p>O Jogo não coleta nenhum dado pessoal. Ele não acessa seu nome, e-mail, localização, identificadores do dispositivo, contatos ou arquivos e não envia dados a servidores externos.</p>
+    <h3>Dados armazenados no dispositivo</h3>
+    <p>Seu progresso e configurações (moedas, melhorias, módulos e habilidades, fases, estrelas, recompensas e missões diárias, eventos, prestígio, conquistas, álbum, visuais, idioma, som, vibração e gráficos) ficam salvos apenas no armazenamento privado do aparelho. Os ganhos offline usam somente o relógio do dispositivo. Desinstalar ou limpar os dados do app apaga tudo.</p>
+    <h3>Backup e transferência</h3>
+    <p>O backup automático em nuvem do Android (<code>allowBackup</code>) fica desativado por privacidade. Para transferir seu progresso, copie o código offline <code>MP1-...</code> em Configurações &gt; Backup de Progresso.</p>
+    <h3>Permissões</h3>
+    <p>O Jogo usa apenas vibração (feedback tátil), notificações locais (somente com sua autorização no Android 13+) e a permissão de inicialização do Android (<code>RECEIVE_BOOT_COMPLETED</code>) apenas para restaurar lembretes locais após reiniciar o aparelho. Tudo pode ser desativado a qualquer momento.</p>
+    <h3>Terceiros e crianças</h3>
+    <p>Feito em Unity com análises, relatórios de falhas e diagnósticos desativados. O download via Google Play segue a política do Google. Nenhum dado pessoal é coletado de ninguém, incluindo crianças.</p>
+    <h3>Alterações e contato</h3>
+    <p>Atualizações serão publicadas nesta página. Contato: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Seu e-mail é usado apenas para responder sua mensagem e depois excluído.</p>
+  </section>
+
+  <section id="de" data-lang="de" data-label="Sprache" lang="de">
+    <h2 class="policy-title">Datenschutzerklärung</h2>
+    <p class="meta">Gültig ab: 14. Dezember 2026</p>
+    <p>Diese Erklärung gilt für das Mobilspiel Magneto Press (das „Spiel“), entwickelt von VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Das Spiel erhebt, verarbeitet oder teilt keinerlei personenbezogene Daten.</li>
+      <li>Es funktioniert zu 100 % offline und benötigt keine Internetberechtigung.</li>
+      <li>Es gibt keine Konten, Anmeldung, Werbung, Analysen oder In-App-Käufe.</li>
+    </ul></div>
+    <h3>Erhobene Daten</h3>
+    <p>Das Spiel erhebt keine personenbezogenen Daten. Es greift weder auf Namen, E-Mail, Standort, Gerätekennungen, Kontakte noch Dateien zu und überträgt keine Daten an Server.</p>
+    <h3>Lokal gespeicherte Daten</h3>
+    <p>Spielfortschritt und Einstellungen (Spielwährung, Upgrades, Module, Fähigkeiten, Level, Sterne, tägliche Aufgaben, Events, Prestige-Talente, Erfolge, Album, Skins, Sprache, Audio, Vibration und Grafik) werden ausschließlich im privaten Gerätespeicher abgelegt. Offline-Einnahmen nutzen nur die lokale Geräteuhr. Durch Deinstallieren oder Zurücksetzen werden diese Daten gelöscht.</p>
+    <h3>Sicherung und Übertragung</h3>
+    <p>Die automatische Android-Cloud-Sicherung (<code>allowBackup</code>) ist aus Datenschutzgründen deaktiviert. Für einen Gerätewechsel kannst du unter Einstellungen &gt; Spielstand-Backup den Offline-Code <code>MP1-...</code> kopieren.</p>
+    <h3>Berechtigungen</h3>
+    <p>Verwendet werden nur Vibration für haptisches Feedback, lokale Gerätebenachrichtigungen (ausschließlich mit deiner Zustimmung ab Android 13) sowie die Android-Startberechtigung (<code>RECEIVE_BOOT_COMPLETED</code>) allein zur Wiederherstellung geplanter lokaler Erinnerungen nach einem Neustart. Beide lassen sich jederzeit deaktivieren.</p>
+    <h3>Drittanbieter und Kinder</h3>
+    <p>Entwickelt mit Unity bei deaktivierten Analyse-, Absturz- und Diagnosediensten. Beim Herunterladen über Google Play gilt die Datenschutzerklärung von Google. Es werden keinerlei Daten von Kindern oder anderen Nutzern erhoben.</p>
+    <h3>Änderungen und Kontakt</h3>
+    <p>Änderungen werden auf dieser Seite veröffentlicht. Kontakt: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. E-Mails werden nur zur Beantwortung genutzt und anschließend gelöscht.</p>
+  </section>
+
+  <section id="fr" data-lang="fr" data-label="Langue" lang="fr">
+    <h2 class="policy-title">Politique de confidentialité</h2>
+    <p class="meta">Date d'effet : 14 décembre 2026</p>
+    <p>Cette politique s'applique au jeu mobile Magneto Press (le « Jeu »), développé par VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Le Jeu ne collecte, ne traite ni ne partage aucune donnée personnelle.</li>
+      <li>Il fonctionne 100 % hors ligne et ne demande aucune autorisation internet.</li>
+      <li>Aucun compte, connexion, publicité, outil d'analyse ou achat intégré.</li>
+    </ul></div>
+    <h3>Données collectées</h3>
+    <p>Le Jeu ne collecte aucune donnée personnelle et n'accède ni à votre nom, e-mail, position, identifiant d'appareil, contacts ni fichiers. Aucune donnée n'est envoyée à des serveurs externes.</p>
+    <h3>Données stockées sur votre appareil</h3>
+    <p>Votre progression et vos réglages (monnaie du jeu, améliorations, modules et capacités, niveaux, étoiles, récompenses et quêtes, événements, prestige, succès, album, apparences, langue, audio, vibration et graphismes) sont enregistrés uniquement dans le stockage local privé de l'appareil. Les gains hors ligne utilisent seulement l'horloge locale. La désinstallation ou la réinitialisation supprime tout.</p>
+    <h3>Sauvegarde et transfert</h3>
+    <p>La sauvegarde cloud automatique d'Android (<code>allowBackup</code>) est désactivée par souci de confidentialité. Pour changer d'appareil, copiez le code hors ligne <code>MP1-...</code> dans Paramètres &gt; Sauvegarde.</p>
+    <h3>Autorisations</h3>
+    <p>Le Jeu utilise uniquement la vibration (retour haptique), les notifications locales (seulement avec votre accord sous Android 13+) et l'autorisation de démarrage Android (<code>RECEIVE_BOOT_COMPLETED</code>) uniquement pour rétablir les rappels locaux planifiés après un redémarrage. Tout est désactivable à tout moment.</p>
+    <h3>Tiers et enfants</h3>
+    <p>Développé avec Unity, avec analyses, rapports de plantage et diagnostics désactivés. Le téléchargement sur Google Play relève de la politique de Google. Aucune donnée personnelle n'est collectée, y compris auprès des enfants.</p>
+    <h3>Modifications et contact</h3>
+    <p>Toute mise à jour sera publiée sur cette page. Contact : <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Vos messages ne servent qu'à vous répondre puis sont supprimés.</p>
+  </section>
+
+  <section id="it" data-lang="it" data-label="Lingua" lang="it">
+    <h2 class="policy-title">Informativa sulla privacy</h2>
+    <p class="meta">Data di efficacia: 14 dicembre 2026</p>
+    <p>Questa informativa si applica al gioco mobile Magneto Press (il "Gioco"), sviluppato da VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Il Gioco non raccoglie, elabora né condivide alcun dato personale.</li>
+      <li>Funziona al 100% offline e non richiede autorizzazioni di rete.</li>
+      <li>Non sono presenti account, accesso, pubblicità, analisi o acquisti in-app.</li>
+    </ul></div>
+    <h3>Dati raccolti</h3>
+    <p>Il Gioco non raccoglie dati personali. Non accede a nome, e-mail, posizione, identificatori del dispositivo, contatti o file e non invia nulla a server esterni.</p>
+    <h3>Dati salvati sul dispositivo</h3>
+    <p>Progressi e impostazioni (valuta di gioco, potenziamenti, moduli, abilità, livelli, stelle, missioni giornaliere, eventi, prestigio, obiettivi, album, estetica, lingua, audio, vibrazione e grafica) restano solo nella memoria privata del dispositivo. I guadagni offline usano solo l'orologio locale. Disinstallando l'app o cancellandone i dati tutto viene rimosso.</p>
+    <h3>Backup e trasferimento</h3>
+    <p>Il backup cloud automatico di Android (<code>allowBackup</code>) è disattivato per privacy. Per trasferire i progressi usa il codice offline <code>MP1-...</code> in Impostazioni &gt; Backup salvataggio.</p>
+    <h3>Autorizzazioni</h3>
+    <p>Il Gioco usa solo la vibrazione (feedback aptico), le notifiche locali (solo con il tuo consenso su Android 13+) e l'autorizzazione di avvio Android (<code>RECEIVE_BOOT_COMPLETED</code>) unicamente per ripristinare i promemoria locali dopo un riavvio del dispositivo. Tutto è disattivabile in qualsiasi momento.</p>
+    <h3>Terze parti e minori</h3>
+    <p>Realizzato con Unity con analisi, report di arresto e diagnostica disattivati. Il download da Google Play segue la privacy di Google. Non viene raccolto alcun dato personale, inclusi quelli di minori.</p>
+    <h3>Modifiche e contatti</h3>
+    <p>Eventuali aggiornamenti appariranno qui. Contatto: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Le e-mail ricevute servono solo a risponderti e vengono poi eliminate.</p>
+  </section>
+
+  <section id="pl" data-lang="pl" data-label="Język" lang="pl">
+    <h2 class="policy-title">Polityka prywatności</h2>
+    <p class="meta">Data wejścia w życie: 14 grudnia 2026</p>
+    <p>Niniejsza polityka dotyczy gry mobilnej Magneto Press („Gra”), opracowanej przez VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Gra nie zbiera, nie przetwarza ani nie udostępnia żadnych danych osobowych.</li>
+      <li>Działa w 100% offline i nie wymaga uprawnień dostępu do internetu.</li>
+      <li>Brak kont, logowania, reklam, analityki i zakupów w aplikacji.</li>
+    </ul></div>
+    <h3>Zbierane dane</h3>
+    <p>Gra nie zbiera żadnych danych osobowych, nie ma dostępu do Twojego imienia, adresu e-mail, lokalizacji, identyfikatorów urządzenia, kontaktów ani plików i nie przesyła danych na zewnętrzne serwery.</p>
+    <h3>Dane przechowywane na urządzeniu</h3>
+    <p>Postęp gry i ustawienia (waluta w grze, ulepszenia, moduły i umiejętności, poziomy, gwiazdki, zadania dzienne, wydarzenia, prestiż, osiągnięcia, album, skórki, język, dźwięk, wibracje i grafika) są zapisywane wyłącznie w pamięci lokalnej urządzenia. Zyski offline korzystają tylko z zegara urządzenia. Odinstalowanie gry lub wyczyszczenie danych usuwa je całkowicie.</p>
+    <h3>Kopia zapasowa i przenoszenie</h3>
+    <p>Automatyczna kopia w chmurze Androida (<code>allowBackup</code>) jest wyłączona ze względów prywatności. Aby przenieść zapis, skopiuj kod offline <code>MP1-...</code> w Ustawienia &gt; Kopia zapisu.</p>
+    <h3>Uprawnienia</h3>
+    <p>Gra korzysta jedynie z wibracji, lokalnych powiadomień (wyłącznie za Twoją zgodą w Androidzie 13+) oraz uprawnienia uruchamiania Androida (<code>RECEIVE_BOOT_COMPLETED</code>) wyłącznie w celu przywrócenia zaplanowanych lokalnych przypomnień po restarcie urządzenia. Wszystko można wyłączyć w dowolnym momencie.</p>
+    <h3>Podmioty trzecie i dzieci</h3>
+    <p>Gra powstała w silniku Unity z wyłączoną analityką i diagnostyką. Pobieranie z Google Play podlega polityce prywatności Google. Gra nie zbiera danych osobowych nikogo, w tym dzieci.</p>
+    <h3>Zmiany i kontakt</h3>
+    <p>Aktualizacje będą publikowane na tej stronie. Kontakt: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Wiadomości e-mail służą wyłącznie do udzielenia odpowiedzi i są następnie usuwane.</p>
+  </section>
+
+  <section id="id" data-lang="id" data-label="Bahasa" lang="id">
+    <h2 class="policy-title">Kebijakan Privasi</h2>
+    <p class="meta">Tanggal berlaku: 14 Desember 2026</p>
+    <p>Kebijakan ini berlaku untuk game seluler Magneto Press ("Game") yang dikembangkan oleh VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Game tidak mengumpulkan, memproses, atau membagikan data pribadi apa pun.</li>
+      <li>Game bekerja 100% offline dan tidak meminta izin internet.</li>
+      <li>Tidak ada akun, login, iklan, analitik, atau pembelian dalam aplikasi.</li>
+    </ul></div>
+    <h3>Data yang dikumpulkan</h3>
+    <p>Game tidak mengumpulkan data pribadi. Game tidak mengakses nama, email, lokasi, ID perangkat, kontak, atau file Anda, serta tidak mengirim data ke server eksternal.</p>
+    <h3>Data yang disimpan di perangkat</h3>
+    <p>Kemajuan dan pengaturan game (koin, peningkatan, modul dan kemampuan, level, bintang, hadiah dan misi harian, acara, prestise, pencapaian, album, tampilan, bahasa, audio, getaran, dan grafis) hanya disimpan secara lokal di perangkat Anda. Pendapatan offline hanya memakai jam perangkat. Menghapus aplikasi atau data aplikasi akan menghapus semuanya.</p>
+    <h3>Cadangan dan pemindahan perangkat</h3>
+    <p>Cadangan cloud otomatis Android (<code>allowBackup</code>) dinonaktifkan demi privasi. Untuk memindahkan progres, salin kode offline <code>MP1-...</code> dari Pengaturan &gt; Cadangan Data.</p>
+    <h3>Izin</h3>
+    <p>Game hanya memakai getaran (haptik), notifikasi pengingat lokal (hanya atas izin Anda di Android 13+), dan izin mulai ulang Android (<code>RECEIVE_BOOT_COMPLETED</code>) semata untuk memulihkan pengingat lokal setelah perangkat dinyalakan ulang. Keduanya dapat dimatikan kapan saja.</p>
+    <h3>Pihak ketiga dan anak-anak</h3>
+    <p>Dibangun dengan Unity dengan analitik, laporan crash, dan diagnostik dinonaktifkan. Pengunduhan lewat Google Play tunduk pada kebijakan Google. Game tidak mengumpulkan data pribadi dari siapa pun, termasuk anak-anak.</p>
+    <h3>Perubahan dan kontak</h3>
+    <p>Pembaruan akan ditampilkan di halaman ini. Kontak: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email Anda hanya dipakai untuk membalas pertanyaan dan dihapus setelahnya.</p>
+  </section>
+
+  <section id="vi" data-lang="vi" data-label="Ngôn ngữ" lang="vi">
+    <h2 class="policy-title">Chính sách quyền riêng tư</h2>
+    <p class="meta">Ngày có hiệu lực: 14 tháng 12 năm 2026</p>
+    <p>Chính sách này áp dụng cho trò chơi di động Magneto Press ("Trò chơi") do VoronLabs phát triển.</p>
+    <div class="summary"><ul>
+      <li>Trò chơi không thu thập, xử lý hay chia sẻ bất kỳ dữ liệu cá nhân nào.</li>
+      <li>Hoạt động 100% ngoại tuyến và không yêu cầu quyền truy cập internet.</li>
+      <li>Không có tài khoản, đăng nhập, quảng cáo, phân tích hay mua hàng trong ứng dụng.</li>
+    </ul></div>
+    <h3>Dữ liệu chúng tôi thu thập</h3>
+    <p>Trò chơi không thu thập dữ liệu cá nhân, không truy cập tên, email, vị trí, mã định danh thiết bị, danh bạ hay tệp của bạn và không gửi dữ liệu ra máy chủ bên ngoài.</p>
+    <h3>Dữ liệu lưu trên thiết bị</h3>
+    <p>Tiến độ và cài đặt (tiền trong game, nâng cấp, mô-đun và kỹ năng, màn chơi, sao, nhiệm vụ hằng ngày, sự kiện, uy tín, thành tựu, bộ sưu tập, ngoại trang, ngôn ngữ, âm thanh, rung và đồ họa) chỉ được lưu trong bộ nhớ riêng của ứng dụng trên thiết bị. Thu nhập ngoại tuyến chỉ dùng đồng hồ của máy. Gỡ ứng dụng hoặc xóa dữ liệu sẽ xóa hoàn toàn thông tin này.</p>
+    <h3>Sao lưu và chuyển thiết bị</h3>
+    <p>Tính năng tự động sao lưu đám mây Android (<code>allowBackup</code>) bị tắt để bảo vệ quyền riêng tư. Để chuyển dữ liệu sang máy khác, hãy sao chép mã ngoại tuyến <code>MP1-...</code> trong Cài đặt &gt; Sao lưu.</p>
+    <h3>Quyền truy cập</h3>
+    <p>Trò chơi chỉ sử dụng quyền rung, thông báo cục bộ (chỉ khi bạn đồng ý trên Android 13+) và quyền khởi động Android (<code>RECEIVE_BOOT_COMPLETED</code>) chỉ để khôi phục lời nhắc cục bộ đã đặt lịch sau khi khởi động lại thiết bị. Bạn có thể tắt bất cứ lúc nào.</p>
+    <h3>Bên thứ ba và trẻ em</h3>
+    <p>Trò chơi được xây dựng bằng Unity với các dịch vụ phân tích và chẩn đoán đã tắt. Việc tải từ Google Play tuân theo chính sách của Google. Trò chơi không thu thập dữ liệu cá nhân từ bất kỳ ai, kể cả trẻ em.</p>
+    <h3>Thay đổi và liên hệ</h3>
+    <p>Mọi thay đổi sẽ được cập nhật tại trang này. Liên hệ: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email của bạn chỉ dùng để phản hồi và sẽ được xóa sau đó.</p>
+  </section>
+
+  <section id="ru" data-lang="ru" data-label="Язык" lang="ru">
+    <h2 class="policy-title">Политика конфиденциальности</h2>
+    <p class="meta">Дата вступления в силу: 14 декабря 2026 г.</p>
+    <p>Настоящая политика относится к мобильной игре Magneto Press («Игра»), разработанной VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Игра не собирает, не обрабатывает и не передаёт никакие персональные данные.</li>
+      <li>Игра работает на 100% офлайн и не запрашивает доступ к интернету.</li>
+      <li>В Игре нет учётных записей, входа, рекламы, аналитики и встроенных покупок.</li>
+    </ul></div>
+    <h3>Собираемые данные</h3>
+    <p>Игра не собирает персональные данные, не получает доступ к вашему имени, почте, местоположению, идентификаторам устройства, контактам или файлам и ничего не отправляет на внешние серверы.</p>
+    <h3>Данные на устройстве</h3>
+    <p>Прогресс и настройки (игровая валюта, улучшения, модули и навыки, уровни, звёзды, ежедневные задания, события, престиж, достижения, альбом, оформление, язык, звук, вибрация и графика) хранятся только в локальном хранилище приложения на вашем устройстве. Офлайн-доход использует только часы устройства. Удаление игры или очистка данных полностью удаляют эти сведения.</p>
+    <h3>Резервное копирование и перенос</h3>
+    <p>Автоматическое облачное резервное копирование Android (<code>allowBackup</code>) отключено ради конфиденциальности. Для переноса прогресса скопируйте офлайн-код <code>MP1-...</code> в разделе Настройки &gt; Резервная копия.</p>
+    <h3>Разрешения</h3>
+    <p>Используется только вибрация, локальные уведомления на устройстве (только с вашего согласия на Android 13+) и системное разрешение запуска Android (<code>RECEIVE_BOOT_COMPLETED</code>) исключительно для восстановления запланированных локальных напоминаний после перезагрузки устройства. Всё можно отключить в любой момент.</p>
+    <h3>Третьи лица и дети</h3>
+    <p>Игра создана на движке Unity с отключённой аналитикой, отчётами о сбоях и диагностикой. При загрузке из Google Play действует политика конфиденциальности Google. Игра не собирает личные данные никого, включая детей.</p>
+    <h3>Изменения и контакты</h3>
+    <p>Обновления публикуются на этой странице. Контакты: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Ваше письмо используется только для ответа и затем удаляется.</p>
+  </section>
+
+  <section id="uk" data-lang="uk" data-label="Мова" lang="uk">
+    <h2 class="policy-title">Політика конфіденційності</h2>
+    <p class="meta">Дата набрання чинності: 14 грудня 2026 р.</p>
+    <p>Ця політика стосується мобільної гри Magneto Press («Гра»), розробленої VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Гра не збирає, не обробляє і не передає жодних персональних даних.</li>
+      <li>Працює на 100% офлайн і не потребує дозволу на доступ до інтернету.</li>
+      <li>У Грі немає облікових записів, входу, реклами, аналітики чи вбудованих покупок.</li>
+    </ul></div>
+    <h3>Дані, які ми збираємо</h3>
+    <p>Гра не збирає персональних даних, не має доступу до імені, пошти, місцезнаходження, ідентифікаторів пристрою, контактів чи файлів і не надсилає даних на зовнішні сервери.</p>
+    <h3>Дані на пристрої</h3>
+    <p>Прогрес і налаштування (ігрова валюта, покращення, модулі й навички, рівні, зірки, щоденні завдання, події, престиж, досягнення, альбом, вигляди, мова, звук, вібрація та графіка) зберігаються лише локально на вашому пристрої. Офлайн-прибуток використовує лише годинник пристрою. Видалення гри чи очищення даних повністю видаляє цю інформацію.</p>
+    <h3>Резервне копіювання та перенесення</h3>
+    <p>Автоматичне хмарне резервне копіювання Android (<code>allowBackup</code>) вимкнено задля приватності. Для перенесення прогресу скопіюйте офлайн-код <code>MP1-...</code> у розділі Налаштування &gt; Резервна копія.</p>
+    <h3>Дозволи</h3>
+    <p>Використовується лише вібрація, локальні сповіщення (виключно за вашою згодою на Android 13+) та системний дозвіл запуску Android (<code>RECEIVE_BOOT_COMPLETED</code>) лише для відновлення запланованих локальних нагадувань після перезавантаження пристрою. Усе можна вимкнути будь-коли.</p>
+    <h3>Треті сторони та діти</h3>
+    <p>Гру створено на рушії Unity з вимкненою аналітикою та діагностикою. Завантаження з Google Play регулюється політикою Google. Гра не збирає персональних даних нікого, включно з дітьми.</p>
+    <h3>Зміни та контакти</h3>
+    <p>Оновлення публікуються на цій сторінці. Контакти: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Електронні листи використовуються лише для відповіді, після чого видаляються.</p>
+  </section>
+
+  <section id="el" data-lang="el" data-label="Γλώσσα" lang="el">
+    <h2 class="policy-title">Πολιτική απορρήτου</h2>
+    <p class="meta">Ημερομηνία ισχύος: 14 Δεκεμβρίου 2026</p>
+    <p>Η παρούσα πολιτική ισχύει για το παιχνίδι Magneto Press (το «Παιχνίδι») από τη VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>Το Παιχνίδι δεν συλλέγει, δεν επεξεργάζεται και δεν κοινοποιεί προσωπικά δεδομένα.</li>
+      <li>Λειτουργεί 100% εκτός σύνδεσης και δεν ζητά άδεια πρόσβασης στο διαδίκτυο.</li>
+      <li>Δεν υπάρχουν λογαριασμοί, σύνδεση, διαφημίσεις, αναλυτικά στοιχεία ή αγορές εντός εφαρμογής.</li>
+    </ul></div>
+    <h3>Δεδομένα που συλλέγουμε</h3>
+    <p>Το Παιχνίδι δεν συλλέγει κανένα προσωπικό δεδομένο και δεν έχει πρόσβαση σε όνομα, email, τοποθεσία, αναγνωριστικά συσκευής, επαφές ή αρχεία, ούτε αποστέλλει δεδομένα σε εξωτερικούς διακομιστές.</p>
+    <h3>Δεδομένα στη συσκευή σας</h3>
+    <p>Η πρόοδος και οι ρυθμίσεις (νόμισμα παιχνιδιού, αναβαθμίσεις, μονάδες, ικανότητες, επίπεδα, αστέρια, αποστολές, εκδηλώσεις, κύρος, επιτεύγματα, άλμπουμ, εμφανίσεις, γλώσσα, ήχος, δόνηση και γραφικά) αποθηκεύονται μόνο τοπικά στη συσκευή σας. Τα έσοδα εκτός σύνδεσης χρησιμοποιούν μόνο το ρολόι της συσκευής. Η απεγκατάσταση ή εκκαθάριση δεδομένων τα διαγράφει πλήρως.</p>
+    <h3>Αντίγραφα ασφαλείας και μεταφορά</h3>
+    <p>Η αυτόματη δημιουργία αντιγράφων cloud του Android (<code>allowBackup</code>) είναι απενεργοποιημένη. Για μεταφορά προόδου χρησιμοποιήστε τον κωδικό εκτός σύνδεσης <code>MP1-...</code> στις Ρυθμίσεις &gt; Αντίγραφο αποθήκευσης.</p>
+    <h3>Άδειες</h3>
+    <p>Χρησιμοποιείται μόνο δόνηση, τοπικές ειδοποιήσεις (μόνο με τη συγκατάθεσή σας σε Android 13+) και η άδεια εκκίνησης Android (<code>RECEIVE_BOOT_COMPLETED</code>) αποκλειστικά για την επαναφορά προγραμματισμένων τοπικών υπενθυμίσεων μετά από επανεκκίνηση. Απενεργοποιούνται ανά πάσα στιγμή.</p>
+    <h3>Τρίτοι και παιδιά</h3>
+    <p>Αναπτύχθηκε με Unity με απενεργοποιημένες υπηρεσίες ανάλυσης και διαγνωστικών. Η λήψη από το Google Play διέπεται από την πολιτική της Google. Δεν συλλέγονται δεδομένα από κανέναν, συμπεριλαμβανομένων παιδιών.</p>
+    <h3>Αλλαγές και επικοινωνία</h3>
+    <p>Τυχόν αλλαγές δημοσιεύονται εδώ. Επικοινωνία: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Τα μηνύματα χρησιμοποιούνται μόνο για απάντηση και διαγράφονται κατόπιν.</p>
+  </section>
+
+  <section id="ja" data-lang="ja" data-label="言語" lang="ja">
+    <h2 class="policy-title">プライバシーポリシー</h2>
+    <p class="meta">発効日：2026年12月14日</p>
+    <p>本ポリシーは、VoronLabs が開発したモバイルゲーム「Magneto Press」（以下「本ゲーム」）に適用されます。</p>
+    <div class="summary"><ul>
+      <li>本ゲームは個人データを一切収集、処理、外部保存、または共有しません。</li>
+      <li>100%オフラインで動作し、インターネット権限を要求しません。</li>
+      <li>アカウント、ログイン、広告、解析、アプリ内課金はありません。</li>
+    </ul></div>
+    <h3>収集するデータ</h3>
+    <p>本ゲームは個人情報を収集しません。氏名、メールアドレス、位置情報、端末識別子、連絡先、ファイル等へアクセスせず、外部サーバーへデータを送信しません。</p>
+    <h3>端末内に保存されるデータ</h3>
+    <p>進行状況と設定（ゲーム内通貨、強化、モジュールとスキル、ステージ、星、デイリー報酬・クエスト、イベント、プレステージ、実績、図鑑、見た目、言語、音量、振動、グラフィック設定など）は端末のアプリ専用領域にのみ保存されます。オフライン収益は端末の時計のみを使用します。アンインストールやデータ削除で完全に消去されます。</p>
+    <h3>バックアップと引き継ぎ</h3>
+    <p>プライバシー保護のため Android の自動クラウドバックアップ（<code>allowBackup</code>）は無効です。別端末への引き継ぎには、設定 &gt; セーブバックアップのオフラインコード <code>MP1-...</code> をご利用ください。</p>
+    <h3>権限</h3>
+    <p>触覚フィードバック用の振動権限、端末内リマインダー用の通知権限（Android 13以降で許可した場合のみ）、および端末の再起動後に予約済みローカル通知を復元するための Android 起動権限（<code>RECEIVE_BOOT_COMPLETED</code>）のみを使用します。設定からいつでもオフにできます。</p>
+    <h3>第三者とお子様</h3>
+    <p>Unity で開発されており、Unity の解析・クラッシュ報告・診断機能はすべて無効です。Google Play からのダウンロードには Google のポリシーが適用されます。お子様を含む誰からも個人情報を収集しません。</p>
+    <h3>変更とお問い合わせ</h3>
+    <p>改定時は本ページに掲載します。お問い合わせ：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。メールは返信目的のみに使用し、その後削除します。</p>
+  </section>
+
+  <section id="ko" data-lang="ko" data-label="언어" lang="ko">
+    <h2 class="policy-title">개인정보처리방침</h2>
+    <p class="meta">시행일: 2026년 12월 14일</p>
+    <p>본 방침은 VoronLabs가 개발한 모바일 게임 Magneto Press(이하 "게임")에 적용됩니다.</p>
+    <div class="summary"><ul>
+      <li>게임은 어떠한 개인정보도 수집, 처리, 외부 저장 또는 공유하지 않습니다.</li>
+      <li>100% 오프라인으로 작동하며 인터넷 권한을 요청하지 않습니다.</li>
+      <li>계정, 로그인, 광고, 분석 도구 및 인앱 결제가 없습니다.</li>
+    </ul></div>
+    <h3>수집하는 데이터</h3>
+    <p>게임은 개인정보를 수집하지 않으며 이름, 이메일, 위치, 기기 식별자, 연락처 또는 파일에 접근하지 않고 외부 서버로 데이터를 전송하지 않습니다.</p>
+    <h3>기기에 저장되는 데이터</h3>
+    <p>게임 진행 상황과 설정(게임 내 재화, 업그레이드, 모듈 및 스킬, 스테이지, 별, 일일 보상·퀘스트, 이벤트, 프레스티지, 업적, 도감, 코스메틱, 언어, 음량, 진동, 그래픽 설정)은 사용자 기기의 앱 전용 저장소에만 보관됩니다. 오프라인 수익은 기기 시계만 사용합니다. 앱 삭제 또는 데이터 초기화 시 모두 삭제됩니다.</p>
+    <h3>백업 및 기기 이전</h3>
+    <p>개인정보 보호를 위해 Android 자동 클라우드 백업(<code>allowBackup</code>)은 비활성화되어 있습니다. 다른 기기로 이전하려면 설정 &gt; 저장 백업에서 오프라인 코드 <code>MP1-...</code>를 복사해 사용할 수 있습니다.</p>
+    <h3>권한</h3>
+    <p>촉각 피드백용 진동 권한, 로컬 알림 권한(Android 13 이상에서 사용자가 허용한 경우에만), 그리고 기기 재부팅 후 예약된 로컬 알림을 유지하기 위한 Android 부팅 권한(<code>RECEIVE_BOOT_COMPLETED</code>)만 사용합니다. 모든 설정은 언제든 끌 수 있습니다.</p>
+    <h3>제3자 및 아동</h3>
+    <p>Unity 엔진으로 제작되었으며 분석, 오류 보고 및 진단 기능은 비활성화되어 있습니다. Google Play 다운로드에는 Google 정책이 적용됩니다. 아동을 포함해 누구의 개인정보도 수집하지 않습니다.</p>
+    <h3>변경 및 문의</h3>
+    <p>방침이 변경되면 이 페이지에 게시됩니다. 문의: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. 이메일은 답변 용도로만 사용되며 답변 후 삭제됩니다.</p>
+  </section>
+
+  <section id="zh" data-lang="zh" data-label="语言" lang="zh-Hans">
+    <h2 class="policy-title">隐私政策</h2>
+    <p class="meta">生效日期：2026年12月14日</p>
+    <p>本政策适用于由 VoronLabs 开发的手机游戏《Magneto Press》（简称“本游戏”）。</p>
+    <div class="summary"><ul>
+      <li>本游戏不收集、不处理、不上传也不共享任何个人数据。</li>
+      <li>100% 离线运行，不申请任何网络权限。</li>
+      <li>无账号、无登录、无广告、无分析统计、无应用内购买。</li>
+    </ul></div>
+    <h3>我们收集的数据</h3>
+    <p>本游戏不收集任何个人信息，不访问您的姓名、电子邮件、位置、设备标识符、通讯录或文件，也不会向任何外部服务器发送数据。</p>
+    <h3>存储在您设备上的数据</h3>
+    <p>游戏进度与设置（游戏内货币、升级、模块与技能、关卡、星级、每日奖励与任务、活动、声望天赋、成就、图鉴、外观、语言、音效、震动和画质选项）仅保存在您设备的应用本地存储中。离线收益仅读取设备时钟。卸载应用或在设置中重置进度会彻底清除这些数据。</p>
+    <h3>备份与设备迁移</h3>
+    <p>出于隐私与安全考虑，Android 自动云备份（<code>allowBackup</code>）已关闭。如需更换设备，可在设置 &gt; 存档备份中复制离线备份码 <code>MP1-...</code> 进行迁移。</p>
+    <h3>权限说明</h3>
+    <p>本游戏仅使用震动权限（触觉反馈）、本地定时提醒的通知权限（仅在 Android 13 及以上经您同意后）以及 Android 开机恢复权限（<code>RECEIVE_BOOT_COMPLETED</code>），仅用于在设备重启后保留已安排的本地提醒。所有选项均可随时在设置中关闭。</p>
+    <h3>第三方与儿童</h3>
+    <p>本游戏使用 Unity 引擎构建，并已关闭 Unity 分析、崩溃报告与诊断服务。通过 Google Play 下载受 Google 商店政策约束。本游戏不收集包括儿童在内的任何人的个人数据。</p>
+    <h3>政策变更与联系方式</h3>
+    <p>如本政策更新，将在此页面公布。联系邮箱：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。来信仅用于回复您的咨询，绝不共享并在回复后删除。</p>
+  </section>
+
+  <section id="ar" data-lang="ar" data-label="اللغة" lang="ar" dir="rtl">
+    <h2 class="policy-title">سياسة الخصوصية</h2>
+    <p class="meta">تاريخ السريان: 14 ديسمبر 2026</p>
+    <p>تنطبق هذه السياسة على لعبة الهاتف المحمول Magneto Press ("اللعبة") التي طورتها VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>لا تجمع اللعبة أي بيانات شخصية ولا تعالجها ولا تشاركها مع أي طرف.</li>
+      <li>تعمل اللعبة بالكامل دون اتصال بالإنترنت ولا تطلب إذن الشبكة.</li>
+      <li>لا توجد حسابات أو تسجيل دخول أو إعلانات أو تحليلات أو مشتريات داخل التطبيق.</li>
+    </ul></div>
+    <h3>البيانات التي نجمعها</h3>
+    <p>لا تجمع اللعبة أي بيانات شخصية ولا تصل إلى اسمك أو بريدك الإلكتروني أو موقعك أو معرّفات جهازك أو جهات اتصالك أو ملفاتك، ولا ترسل أي بيانات إلى خوادم خارجية.</p>
+    <h3>البيانات المخزنة على جهازك</h3>
+    <p>يتم حفظ تقدمك وإعداداتك (عملة اللعبة، الترقيات، الوحدات والقدرات، المستويات، النجوم، المكافآت والمهام اليومية، الفعاليات، شارات البرستيج، الإنجازات، الألبوم، المظاهر، اللغة، الصوت، الاهتزاز وإعدادات الرسوميات) محليًا فقط على جهازك. تعتمد الأرباح دون اتصال على ساعة الجهاز فقط. يؤدي إلغاء تثبيت اللعبة أو مسح بياناتها إلى حذف كل ذلك نهائيًا.</p>
+    <h3>النسخ الاحتياطي ونقل الجهاز</h3>
+    <p>تم تعطيل النسخ الاحتياطي السحابي التلقائي لنظام Android (<code>allowBackup</code>) حفاظًا على الخصوصية. لنقل التقدم إلى جهاز آخر يمكنك نسخ رمز النقل غير المتصل <code>MP1-...</code> من الإعدادات &gt; نسخ الحفظ.</p>
+    <h3>الأذونات</h3>
+    <p>تستخدم اللعبة الاهتزاز للاستجابة اللمسية فقط، وإذن الإشعارات (بموافقتك فقط على Android 13 فأحدث) للتذكيرات المحلية، وإذن بدء تشغيل Android (<code>RECEIVE_BOOT_COMPLETED</code>) فقط لاستعادة التذكيرات المحلية المجدولة بعد إعادة تشغيل الجهاز. يمكن تعطيل كل ذلك في أي وقت.</p>
+    <h3>الأطراف الثالثة والأطفال</h3>
+    <p>تم بناء اللعبة بمحرك Unity مع تعطيل خدمات التحليلات وتقارير الأعطال والتشخيص. يخضع التنزيل من Google Play لسياسة خصوصية Google. لا تجمع اللعبة أي بيانات شخصية من أي شخص، بمن في ذلك الأطفال.</p>
+    <h3>التغييرات والتواصل</h3>
+    <p>سيتم نشر أي تحديث على هذه الصفحة. للتواصل: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. يُستخدم بريدك للرد على استفسارك فقط ثم يُحذف.</p>
+  </section>
+
+  <section id="fa" data-lang="fa" data-label="زبان" lang="fa" dir="rtl">
+    <h2 class="policy-title">سیاست حفظ حریم خصوصی</h2>
+    <p class="meta">تاریخ اجرا: ۱۴ دسامبر ۲۰۲۶</p>
+    <p>این سیاست برای بازی موبایل Magneto Press («بازی») ساختهٔ VoronLabs اعمال می‌شود.</p>
+    <div class="summary"><ul>
+      <li>بازی هیچ دادهٔ شخصی را جمع‌آوری، پردازش یا با دیگران به اشتراک نمی‌گذارد.</li>
+      <li>به‌طور ۱۰۰٪ آفلاین کار می‌کند و مجوز دسترسی به اینترنت نمی‌خواهد.</li>
+      <li>هیچ حساب کاربری، ورود، تبلیغات، ابزار تحلیل یا خرید درون‌برنامه‌ای وجود ندارد.</li>
+    </ul></div>
+    <h3>داده‌های جمع‌آوری‌شده</h3>
+    <p>بازی هیچ دادهٔ شخصی جمع‌آوری نمی‌کند، به نام، ایمیل، مکان، شناسهٔ دستگاه، مخاطبین یا فایل‌های شما دسترسی ندارد و هیچ اطلاعاتی به سرورهای بیرونی ارسال نمی‌کند.</p>
+    <h3>داده‌های ذخیره‌شده روی دستگاه شما</h3>
+    <p>پیشرفت و تنظیمات شما (ارز بازی، ارتقاها، ماژول‌ها و مهارت‌ها، مراحل، ستاره‌ها، پاداش‌ها و مأموریت‌های روزانه، رویدادها، پرستیژ، دستاوردها، آلبوم، پوسته‌ها، زبان، صدا، لرزش و گرافیک) تنها در حافظهٔ اختصاصی دستگاه شما نگهداری می‌شود. درآمد آفلاین فقط از ساعت دستگاه استفاده می‌کند. با حذف برنامه یا پاک کردن داده‌ها همهٔ این اطلاعات پاک می‌شود.</p>
+    <h3>پشتیبان‌گیری و انتقال</h3>
+    <p>پشتیبان‌گیری ابری خودکار اندروید (<code>allowBackup</code>) برای حفظ حریم خصوصی غیرفعال است. برای انتقال پیشرفت به دستگاه دیگر می‌توانید کد آفلاین <code>MP1-...</code> را از تنظیمات &gt; پشتیبان ذخیره کپی کنید.</p>
+    <h3>مجوزها</h3>
+    <p>بازی فقط از لرزش، اعلان‌های محلی روی دستگاه (تنها با رضایت شما در اندروید ۱۳ به بعد) و مجوز راه‌اندازی اندروید (<code>RECEIVE_BOOT_COMPLETED</code>) صرفاً برای بازیابی یادآورهای محلی زمان‌بندی‌شده پس از راه‌اندازی مجدد دستگاه استفاده می‌کند. هر دو در هر زمان قابل غیرفعال‌سازی هستند.</p>
+    <h3>اشخاص ثالث و کودکان</h3>
+    <p>این بازی با موتور Unity ساخته شده و سرویس‌های تحلیل، گزارش خطا و عیب‌یابی آن غیرفعال است. دانلود از Google Play تابع سیاست حریم خصوصی گوگل است. بازی از هیچ‌کس، از جمله کودکان، دادهٔ شخصی جمع‌آوری نمی‌کند.</p>
+    <h3>تغییرات و تماس</h3>
+    <p>هرگونه به‌روزرسانی در همین صفحه منتشر می‌شود. تماس: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. ایمیل شما فقط برای پاسخ به پیامتان استفاده شده و سپس حذف می‌شود.</p>
+  </section>
+
+  <section id="he" data-lang="he" data-label="שפה" lang="he" dir="rtl">
+    <h2 class="policy-title">מדיניות פרטיות</h2>
+    <p class="meta">תאריך תחילה: 14 בדצמבר 2026</p>
+    <p>מדיניות זו חלה על משחק המובייל Magneto Press ("המשחק") שפותח על ידי VoronLabs.</p>
+    <div class="summary"><ul>
+      <li>המשחק אינו אוסף, מעבד או משתף מידע אישי כלשהו.</li>
+      <li>המשחק פועל 100% ללא חיבור לאינטרנט ואינו מבקש הרשאת רשת.</li>
+      <li>אין חשבונות, התחברות, פרסומות, כלי ניתוח או רכישות בתוך האפליקציה.</li>
+    </ul></div>
+    <h3>מידע שאנו אוספים</h3>
+    <p>המשחק אינו אוסף מידע אישי, אינו ניגש לשמך, לדוא"ל, למיקום, למזהי המכשיר, לאנשי הקשר או לקבצים שלך ואינו שולח נתונים לשרתים חיצוניים.</p>
+    <h3>נתונים השמורים במכשירך</h3>
+    <p>התקדמות המשחק וההגדרות (מטבע במשחק, שדרוגים, מודולים ויכולות, שלבים, כוכבים, פרסים ומשימות יומיות, אירועים, יוקרה, הישגים, אלבום, עיצובים, שפה, שמע, רטט וגרפיקה) נשמרים מקומית בלבד במכשיר שלך. רווחים במצב לא מקוון מסתמכים רק על שעון המכשיר. הסרת המשחק או ניקוי הנתונים מוחקים הכול.</p>
+    <h3>גיבוי והעברה בין מכשירים</h3>
+    <p>גיבוי הענן האוטומטי של Android (<code>allowBackup</code>) מושבת למען פרטיותך. להעברת ההתקדמות למכשיר אחר ניתן להעתיק את קוד ההעברה הלא מקוון <code>MP1-...</code> מתוך הגדרות &gt; גיבוי שמירה.</p>
+    <h3>הרשאות</h3>
+    <p>המשחק משתמש רק ברטט למשוב מישוש, בהתראות לתזכורות מקומיות (רק בהסכמתך ב-Android 13 ומעלה), ובהרשאת האתחול של Android (<code>RECEIVE_BOOT_COMPLETED</code>) אך ורק לשחזור תזכורות מקומיות מתוזמנות לאחר הפעלה מחדש של המכשיר. ניתן לכבות זאת בכל עת.</p>
+    <h3>צדדים שלישיים וילדים</h3>
+    <p>המשחק נבנה באמצעות Unity כששירותי הניתוח, דיווח הקריסות והאבחון כבויים. ההורדה מ-Google Play כפופה למדיניות הפרטיות של Google. המשחק אינו אוסף מידע אישי מאף אדם, כולל ילדים.</p>
+    <h3>שינויים ויצירת קשר</h3>
+    <p>עדכונים יפורסמו בדף זה. יצירת קשר: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. פנייתך תשמש רק למענה ותימחק לאחר מכן.</p>
+  </section>
+
+  <section id="hi" data-lang="hi" data-label="भाषा" lang="hi">
+    <h2 class="policy-title">गोपनीयता नीति</h2>
+    <p class="meta">प्रभावी तिथि: 14 दिसंबर 2026</p>
+    <p>यह नीति VoronLabs द्वारा विकसित मोबाइल गेम Magneto Press ("गेम") पर लागू होती है।</p>
+    <div class="summary"><ul>
+      <li>गेम कोई भी व्यक्तिगत डेटा एकत्र, संसाधित या साझा नहीं करता।</li>
+      <li>यह 100% ऑफ़लाइन काम करता है और इंटरनेट अनुमति नहीं मांगता।</li>
+      <li>इसमें कोई खाता, लॉगिन, विज्ञापन, एनालिटिक्स या इन-ऐप खरीदारी नहीं है।</li>
+    </ul></div>
+    <h3>हम कौन-सा डेटा एकत्र करते हैं</h3>
+    <p>गेम कोई व्यक्तिगत जानकारी एकत्र नहीं करता। यह आपके नाम, ईमेल, स्थान, डिवाइस आईडी, संपर्कों या फ़ाइलों तक नहीं पहुँचता और किसी बाहरी सर्वर पर डेटा नहीं भेजता।</p>
+    <h3>आपके डिवाइस पर संग्रहीत डेटा</h3>
+    <p>आपकी प्रगति और सेटिंग्स (इन-गेम मुद्रा, अपग्रेड, मॉड्यूल और क्षमताएँ, स्तर, स्टार, दैनिक पुरस्कार व मिशन, इवेंट, प्रेस्टीज, उपलब्धियाँ, एल्बम, कॉस्मेटिक्स, भाषा, ध्वनि, कंपन और ग्राफ़िक्स) केवल आपके डिवाइस के निजी संग्रहण में सहेजी जाती हैं। ऑफ़लाइन कमाई केवल डिवाइस की घड़ी का उपयोग करती है। ऐप हटाने या डेटा साफ़ करने पर यह सब मिट जाता है।</p>
+    <h3>बैकअप और डिवाइस ट्रांसफ़र</h3>
+    <p>गोपनीयता के लिए Android स्वचालित क्लाउड बैकअप (<code>allowBackup</code>) बंद है। दूसरे डिवाइस पर प्रगति ले जाने के लिए सेटिंग्स &gt; सेव बैकअप से ऑफ़लाइन कोड <code>MP1-...</code> कॉपी करें।</p>
+    <h3>अनुमतियाँ</h3>
+    <p>गेम केवल हैप्टिक फ़ीडबैक हेतु कंपन, स्थानीय रिमाइंडर हेतु सूचनाओं (Android 13+ पर आपकी अनुमति से) और डिवाइस रीस्टार्ट के बाद शेड्यूल किए गए स्थानीय रिमाइंडर बनाए रखने के लिए केवल Android बूट अनुमति (<code>RECEIVE_BOOT_COMPLETED</code>) का उपयोग करता है। इन्हें कभी भी बंद किया जा सकता है।</p>
+    <h3>तृतीय पक्ष और बच्चे</h3>
+    <p>यह गेम Unity में बना है और Unity के एनालिटिक्स, क्रैश रिपोर्ट और डायग्नोस्टिक्स बंद हैं। Google Play से डाउनलोड पर Google की नीति लागू होती है। गेम बच्चों सहित किसी से भी व्यक्तिगत डेटा एकत्र नहीं करता।</p>
+    <h3>बदलाव और संपर्क</h3>
+    <p>नीति में बदलाव यहीं प्रकाशित किए जाएँगे। संपर्क: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>। आपका ईमेल केवल उत्तर देने के लिए उपयोग होगा और बाद में हटा दिया जाएगा।</p>
+  </section>
+
+  <section id="th" data-lang="th" data-label="ภาษา" lang="th">
+    <h2 class="policy-title">นโยบายความเป็นส่วนตัว</h2>
+    <p class="meta">วันที่มีผลบังคับใช้: 14 ธันวาคม 2026</p>
+    <p>นโยบายนี้ใช้กับเกมมือถือ Magneto Press ("เกม") ที่พัฒนาโดย VoronLabs</p>
+    <div class="summary"><ul>
+      <li>เกมไม่เก็บรวบรวม ประมวลผล หรือแชร์ข้อมูลส่วนบุคคลใดๆ</li>
+      <li>ทำงานแบบออฟไลน์ 100% และไม่ขอสิทธิ์การเข้าถึงอินเทอร์เน็ต</li>
+      <li>ไม่มีบัญชีผู้ใช้ การเข้าสู่ระบบ โฆษณา การวิเคราะห์ข้อมูล หรือการซื้อในแอป</li>
+    </ul></div>
+    <h3>ข้อมูลที่เราเก็บรวบรวม</h3>
+    <p>เกมไม่เก็บข้อมูลส่วนบุคคลใดๆ ไม่เข้าถึงชื่อ อีเมล ตำแหน่ง รหัสอุปกรณ์ รายชื่อติดต่อ หรือไฟล์ของคุณ และไม่ส่งข้อมูลไปยังเซิร์ฟเวอร์ภายนอก</p>
+    <h3>ข้อมูลที่จัดเก็บไว้ในอุปกรณ์ของคุณ</h3>
+    <p>ความคืบหน้าและการตั้งค่า (สกุลเงินในเกม การอัปเกรด โมดูลและสกิล ด่าน ดาว รางวัลและภารกิจรายวัน อีเวนต์ เพรสทีจ ความสำเร็จ อัลบั้ม สกิน ภาษา เสียง การสั่น และกราฟิก) จะจัดเก็บไว้ในพื้นที่ส่วนตัวบนอุปกรณ์ของคุณเท่านั้น รายได้ออฟไลน์ใช้นาฬิกาของอุปกรณ์เท่านั้น การถอนการติดตั้งหรือล้างข้อมูลแอปจะลบข้อมูลทั้งหมด</p>
+    <h3>การสำรองข้อมูลและการย้ายอุปกรณ์</h3>
+    <p>ปิดการสำรองข้อมูลคลาวด์อัตโนมัติของ Android (<code>allowBackup</code>) เพื่อความเป็นส่วนตัว หากต้องการย้ายความคืบหน้าไปยังเครื่องอื่น สามารถคัดลอกรหัสออฟไลน์ <code>MP1-...</code> จาก ตั้งค่า &gt; สำรองข้อมูลบันทึก</p>
+    <h3>สิทธิ์การใช้งาน</h3>
+    <p>เกมใช้เพียงการสั่น การแจ้งเตือนแบบออฟไลน์ในเครื่อง (เฉพาะเมื่อคุณอนุญาตบน Android 13+) และสิทธิ์เริ่มต้นระบบของ Android (<code>RECEIVE_BOOT_COMPLETED</code>) เพื่อคงการเตือนในเครื่องที่ตั้งเวลาไว้หลังรีสตาร์ทอุปกรณ์เท่านั้น คุณสามารถปิดได้ทุกเมื่อ</p>
+    <h3>บุคคลที่สามและเด็ก</h3>
+    <p>สร้างด้วย Unity โดยปิดบริการวิเคราะห์ รายงานข้อขัดข้อง และการวินิจฉัยทั้งหมด การดาวน์โหลดผ่าน Google Play อยู่ภายใต้นโยบายของ Google เกมไม่เก็บข้อมูลส่วนบุคคลจากใครรวมถึงเด็ก</p>
+    <h3>การเปลี่ยนแปลงและติดต่อ</h3>
+    <p>การปรับปรุงนโยบายจะเผยแพร่บนหน้านี้ ติดต่อ: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a> อีเมลของคุณจะใช้เพื่อตอบกลับเท่านั้นและจะถูกลบหลังจากนั้น</p>
+  </section>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var select = document.getElementById("lang-select");
+    var title = document.getElementById("page-title");
+    var label = document.getElementById("lang-label");
+    var sections = document.querySelectorAll("section[data-lang]");
+
+    function supported(code) {
+      for (var i = 0; i < sections.length; i++)
+        if (sections[i].getAttribute("data-lang") === code) return true;
+      return false;
+    }
+
+    function normalize(raw) {
+      if (!raw) return "";
+      var c = String(raw).trim().toLowerCase().replace(/_/g, "-");
+      if (c === "iw" || c.indexOf("iw-") === 0) return "he";
+      if (c === "in" || c.indexOf("in-") === 0) return "id";
+      var base = c.split("-")[0];
+      return base;
+    }
+
+    function fromQuery() {
+      var m = /[?&]lang=([^&]+)/i.exec(location.search);
+      if (!m) return null;
+      var code = normalize(decodeURIComponent(m[1]));
+      return supported(code) ? code : null;
+    }
+
+    function fromHash() {
+      var code = normalize(location.hash.replace(/^#/, ""));
+      return supported(code) ? code : null;
+    }
+
+    function fromBrowser() {
+      var list = (navigator.languages && navigator.languages.length)
+        ? navigator.languages
+        : [navigator.language || navigator.userLanguage || "en"];
+      for (var i = 0; i < list.length; i++) {
+        var code = normalize(list[i]);
+        if (supported(code)) return code;
+      }
+      return "en";
+    }
+
+    function orderOptions(primaryLang) {
+      var opts = Array.prototype.slice.call(select.options);
+      var primary = null;
+      var others = [];
+      for (var i = 0; i < opts.length; i++) {
+        if (opts[i].value === primaryLang) primary = opts[i];
+        else others.push(opts[i]);
+      }
+      others.sort(function (a, b) {
+        return a.textContent.localeCompare(b.textContent, primaryLang || undefined, { sensitivity: "base" });
+      });
+      while (select.firstChild) select.removeChild(select.firstChild);
+      if (primary) select.appendChild(primary);
+      for (var j = 0; j < others.length; j++) select.appendChild(others[j]);
+    }
+
+    function show(lang, updateUrl) {
+      for (var i = 0; i < sections.length; i++) {
+        var s = sections[i];
+        var on = s.getAttribute("data-lang") === lang;
+        s.classList.toggle("current", on);
+        if (!on) continue;
+        var heading = s.querySelector(".policy-title").textContent;
+        root.lang = s.getAttribute("lang");
+        root.dir = s.getAttribute("dir") || "ltr";
+        title.textContent = heading;
+        document.title = "Magneto Press — " + heading;
+        label.textContent = s.getAttribute("data-label");
+      }
+      select.value = lang;
+      if (updateUrl && history.replaceState) history.replaceState(null, "", "#" + lang);
+    }
+
+    var detected = fromBrowser();
+    var initial = fromQuery() || fromHash() || detected;
+    orderOptions(detected);
+    root.classList.add("js");
+    show(initial, false);
+
+    window.addEventListener("hashchange", function () {
+      var hash = fromHash();
+      if (hash) show(hash, false);
+    });
+    select.addEventListener("change", function () {
+      show(select.value, true);
+      window.scrollTo(0, 0);
+    });
+  })();
+</script>
+</body>
+</html>
