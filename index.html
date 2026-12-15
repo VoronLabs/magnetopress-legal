@@ -29,6 +29,7 @@
   p, li { margin: 0 0 10px; }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: var(--field); padding: 1px 5px; border-radius: 4px; }
   .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; }
+  .note { color: var(--muted); font-size: 0.88rem; font-style: italic; margin: -8px 0 16px; }
   a { color: var(--accent); }
   .summary { border: 1px solid var(--line); background: var(--field); border-radius: 10px; padding: 12px 16px; margin: 12px 0 0; }
   .summary ul { margin: 0; padding-inline-start: 20px; }
@@ -76,486 +77,548 @@
 
   <section id="tr" data-lang="tr" data-label="Dil" lang="tr">
     <h2 class="policy-title">Gizlilik Politikası</h2>
-    <p class="meta">Yürürlük tarihi: 14 Aralık 2026</p>
+    <p class="meta">Yürürlük tarihi: 15 Aralık 2026</p>
     <p>Bu politika, VoronLabs tarafından geliştirilen Magneto Press mobil oyunu ("Oyun") için geçerlidir.</p>
     <div class="summary"><ul>
-      <li>Oyun hiçbir kişisel veri toplamaz, işlemez, saklamaz veya üçüncü taraflarla paylaşmaz.</li>
-      <li>Oyun tamamen çevrimdışı çalışır ve internete bağlanmaz (Android ağ izni istemez).</li>
-      <li>Hesap, oturum açma, reklam, analitik ve uygulama içi satın alma yoktur.</li>
+      <li>VoronLabs kişisel verilerini kendi sunucularında toplamaz, saklamaz veya satmaz; hesap, oturum açma ve uygulama içi satın alma yoktur.</li>
+      <li>Oyun %100 çevrimdışı oynanabilir (çevrimdışıyken sıfır reklam). İnternet bağlantısı olduğunda Google AdMob üzerinden bölüm aralarında geçiş reklamları ve oyuncunun isteğiyle ödüllü reklamlar gösterilebilir.</li>
+      <li>Reklam sunumu, ölçüm ve rıza yönetimi için gerekli veriler (Android Reklam Kimliği, IP'den türetilen yaklaşık konum, reklam etkileşimleri ve çökme/tanılama) Google AdMob ve Google UMP tarafından, Google'ın gizlilik politikası ve tercihlerine göre işlenir.</li>
     </ul></div>
     <h3>Topladığımız veriler</h3>
-    <p>Oyun hiçbir kişisel veri toplamaz. Adın, e-postan, konumun, cihaz kimliğin, kişilerin veya dosyaların gibi bilgilere erişmez ve dış sunuculara veri göndermez.</p>
-    <h3>Cihazında saklanan veriler</h3>
-    <p>Oyun ilerlemen ve ayarların (oyun içi para, yükseltmeler, atölye modülleri ve aktif yetenekler, bölümler, yıldızlar, Usta Modu nişanları, günlük ödüller ve görevler, güçlendiriciler, haftalık etkinlik ve günlük meydan okuma rekorları, Mıknatıs Rozetleri ve Prestij Yetenek Ağacı, başarımlar, hurda albümü, görünümler, dil, ses/müzik, titreşim ve erişilebilirlik/grafik tercihleri) yalnızca senin cihazında, uygulamanın kendi depolama alanında tutulur. "Sen yokken kazanç" özelliği yalnızca cihazın saatini kullanır. Uygulamayı silmek, Ayarlar &gt; İlerlemeyi sıfırla seçeneği veya Android uygulama verilerini temizlemek bu verileri tamamen siler.</p>
+    <p>VoronLabs hiçbir kişisel veri toplamaz ve kendi sunucusunu işletmez. Adın, e-postan, kişilerin veya dosyaların gibi bilgilere erişmeyiz. İnternet bağlantısı mevcut olduğunda reklam göstermek için Google AdMob kullanılır; Google tarafından işlenen veriler aşağıda açıklanmıştır.</p>
+    <h3>Reklamlar ve rıza tercihleri (Google AdMob & UMP)</h3>
+    <p>İnternet bağlantısı olduğunda Oyun, Google LLC tarafından sağlanan Google AdMob hizmetiyle bölüm geçişlerinde (3. bölümden itibaren en az 3 dakika arayla) geçiş reklamları ve oyuncunun kendi isteğiyle açtığı ödüllü reklamlar (ör. çevrimdışı kazanç veya bölüm ödülünü 2× katlama) gösterebilir. Google Mobile Ads SDK'sı reklam sunumu, sıklık sınırlaması, ölçüm ve sahtekarlık önleme amacıyla cihaz/reklam kimliği (Android Reklam Kimliği / <code>AD_ID</code>), IP adresinden türetilen yaklaşık konum, uygulama/reklam etkileşimleri ve çökme/tanılama verilerini işleyebilir. Yasal olarak gerekli bölgelerde (AEA, Birleşik Krallık ve İsviçre) Google Kullanıcı Mesajlaşma Platformu (UMP) üzerinden reklam rızası sorulur. Tercihlerini dilediğin zaman oyundaki <strong>Ayarlar &gt; Gizlilik tercihleri</strong> bölümünden değiştirebilir veya Android ayarlarından reklam kimliğini sıfırlayabilirsin. Ayrıntılar: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Çevrimdışı oynanış ve cihazda saklanan veriler</h3>
+    <p>Oyun internet bağlantısı olmadan da %100 oynanabilir; çevrimdışıyken reklam istenmez ve dışarıya veri gönderilmez. Oyun ilerlemen ve ayarların (oyun içi para, yükseltmeler, atölye modülleri ve aktif yetenekler, bölümler, yıldızlar, Usta Modu nişanları, günlük ödüller ve görevler, güçlendiriciler, haftalık etkinlik ve günlük meydan okuma rekorları, Mıknatıs Rozetleri ve Prestij Yetenek Ağacı, başarımlar, hurda albümü, görünümler, dil, ses/müzik, titreşim ve erişilebilirlik/grafik tercihleri) yalnızca senin cihazında, uygulamanın kendi depolama alanında tutulur. "Sen yokken kazanç" özelliği yalnızca cihazın saatini kullanır. Uygulamayı silmek, <strong>Ayarlar &gt; İlerlemeyi sıfırla</strong> seçeneği veya Android uygulama verilerini temizlemek bu verileri tamamen siler.</p>
     <h3>Yedekleme ve cihaz aktarımı</h3>
-    <p>Gizlilik ve güvenlik amacıyla Android otomatik bulut yedeklemesi (<code>allowBackup</code>) kapalıdır; verilerin hiçbir bulut hesabına otomatik gönderilmez. İlerlemeni başka bir cihaza taşımak için Ayarlar &gt; Kayıt Yedek bölümünden tamamen çevrimdışı <code>MP1-...</code> yedek kodunu panoya kopyalayıp yeni cihazında yükleyebilirsin.</p>
+    <p>Gizlilik ve güvenlik amacıyla Android otomatik bulut yedeklemesi (<code>allowBackup="false"</code>) kapalıdır; verilerin hiçbir bulut hesabına otomatik gönderilmez. İlerlemeni başka bir cihaza taşımak için <strong>Ayarlar &gt; Kayıt Yedek</strong> bölümünden tamamen çevrimdışı <code>MP1-...</code> yedek kodunu panoya kopyalayıp yeni cihazında yükleyebilirsin.</p>
     <h3>İzinler</h3>
-    <p>Oyun yalnızca dokunsal geri bildirim için titreşim iznini, (yalnızca senin onayınla, Android 13+) cihaz içi yerel hatırlatmalar için bildirim iznini ve telefon yeniden başlatıldığında planlı yerel hatırlatmaların kaybolmaması için Android başlangıç iznini (<code>RECEIVE_BOOT_COMPLETED</code>) kullanır. Hatırlatmalar tamamen cihazında planlanır; dışarıya veri gönderilmez. Titreşimi ve bildirimleri oyunun veya Android'in ayarlarından istediğin zaman kapatabilirsin.</p>
+    <p>Oyun şu Android izinlerini kullanır: dokunsal geri bildirim için titreşim (<code>VIBRATE</code>); yalnızca senin onayınla (Android 13+) cihaz içi yerel hatırlatmalar için bildirim izni (<code>POST_NOTIFICATIONS</code>) ve telefon yeniden başlatıldığında planlı yerel hatırlatmaların kaybolmaması için Android başlangıç izni (<code>RECEIVE_BOOT_COMPLETED</code>); çevrimiçiyken Google AdMob reklamlarını ve UMP rıza formunu yüklemek için internet erişimi (<code>INTERNET</code>), ağ durumu (<code>ACCESS_NETWORK_STATE</code>) ve reklam kimliği (<code>AD_ID</code>). Titreşimi ve bildirimleri oyunun veya Android'in ayarlarından istediğin zaman kapatabilirsin.</p>
     <h3>Üçüncü taraflar ve çocuklar</h3>
-    <p>Oyun Unity motoruyla geliştirilmiştir; Unity'nin analitik, çökme raporu ve teşhis hizmetleri kapalıdır. Google Play üzerinden indirme sırasında Google'ın kendi mağaza politikası geçerlidir. Oyun, çocuklar dâhil hiç kimseden kişisel veri toplamaz.</p>
+    <p>Oyun Unity motoruyla geliştirilmiştir; Unity'nin analitik, çökme raporu ve motor teşhis hizmetleri kapalıdır. Reklam sunumu ve rıza yönetimi Google AdMob ve Google UMP tarafından sağlanır (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play üzerinden indirme ve isteğe bağlı oyun içi değerlendirme penceresinde Google'ın kendi mağaza politikası geçerlidir. Oyun, 13 yaşın altındaki (veya ülkenizdeki geçerli dijital rıza yaşının altındaki) çocuklara yönelik değildir ve bu yaş grubundan bilerek kişisel veri toplamaz.</p>
     <h3>Değişiklikler ve iletişim</h3>
-    <p>Bu politika güncellenirse yeni sürüm bu sayfada yayımlanır. Sorular için: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Bize e-posta gönderirsen adresin ve mesajın yalnızca talebini yanıtlamak için kullanılır, paylaşılmaz ve yanıtlandıktan sonra silinir.</p>
+    <p>Bu politika güncellenirse yeni sürüm bu sayfada yayımlanır ve yukarıdaki tarih güncellenir. Sorular için: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Bize e-posta gönderirsen adresin ve mesajın yalnızca talebini yanıtlamak için kullanılır, paylaşılmaz ve yanıtlandıktan sonra makul süre içinde silinir.</p>
   </section>
 
   <section id="en" data-lang="en" data-label="Language" lang="en">
     <h2 class="policy-title">Privacy Policy</h2>
-    <p class="meta">Effective date: December 14, 2026</p>
+    <p class="meta">Effective date: December 15, 2026</p>
     <p>This policy applies to the Magneto Press mobile game (the "Game") developed by VoronLabs.</p>
     <div class="summary"><ul>
-      <li>The Game does not collect, process, store externally, or share any personal data.</li>
-      <li>The Game works 100% offline and does not connect to the internet (no Android network permission).</li>
-      <li>There are no accounts, sign-in, ads, analytics, or in-app purchases.</li>
+      <li>VoronLabs does not collect, store on its own servers, or sell your personal data; there are no accounts, sign-in, or in-app purchases.</li>
+      <li>The Game is 100% playable offline (zero ads while offline). When connected to the internet, Google AdMob may display interstitial ads between levels and optional rewarded ads chosen by the player.</li>
+      <li>Advertising and consent data (such as Android Advertising ID, approximate location derived from IP, ad interactions, and crash/diagnostics) is processed by Google AdMob and Google UMP under Google's privacy policy and your consent choices.</li>
     </ul></div>
     <h3>Data we collect</h3>
-    <p>The Game collects no personal data. It does not access your name, email, location, device identifiers, contacts, or files, and sends nothing to external servers.</p>
-    <h3>Data stored on your device</h3>
-    <p>Your game progress and preferences (in-game currency, upgrades, workshop modules and active abilities, levels, stars, Mastery badges, daily rewards and quests, boosters, weekly event and daily challenge records, Magnet Badges and Prestige Talent Tree, achievements, scrap album, cosmetics, language, audio, haptics, and accessibility/graphics settings) are stored only on your device in the app's private storage. Offline earnings rely solely on your device clock. Uninstalling the app, using Settings &gt; Reset progress, or clearing app data in Android settings deletes this data completely.</p>
+    <p>VoronLabs collects no personal data and operates no backend servers. We do not access your name, email, contacts, or files. When an internet connection is available, the Game uses Google AdMob to display ads; data processed by Google is described below.</p>
+    <h3>Advertising and consent choices (Google AdMob & UMP)</h3>
+    <p>When online, the Game uses Google AdMob (Google LLC) to show occasional interstitial ads between campaign levels (starting from Level 3, at least 3 minutes apart) and optional rewarded ads chosen by the player (such as doubling offline earnings or a level reward). The Google Mobile Ads SDK may process device or other identifiers (Android Advertising ID / <code>AD_ID</code>), approximate location derived from IP address, app/ad interactions, and crash/diagnostic data for ad delivery, frequency capping, measurement, and fraud prevention. Where legally required (such as in the EEA, UK, and Switzerland), the Game requests consent via Google's User Messaging Platform (UMP). You can update your choices anytime in <strong>Settings &gt; Privacy options</strong>, or reset your Advertising ID and opt out of personalized ads in Android settings. Details: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Offline play and data stored on your device</h3>
+    <p>The Game is 100% playable without an internet connection; while offline, no ads are requested and no data leaves your device. Your game progress and preferences (in-game currency, upgrades, workshop modules and active abilities, levels, stars, Mastery badges, daily rewards and quests, boosters, weekly event and daily challenge records, Magnet Badges and Prestige Talent Tree, achievements, scrap album, cosmetics, language, audio, haptics, and accessibility/graphics settings) are stored only on your device in the app's private storage. Offline earnings rely solely on your device clock. Uninstalling the app, using <strong>Settings &gt; Reset progress</strong>, or clearing app data in Android settings deletes this data completely.</p>
     <h3>Backup and device transfer</h3>
-    <p>For privacy and security, Android automatic cloud backup (<code>allowBackup</code>) is disabled, so your game data is never uploaded automatically. To move progress to another device, you can copy the offline <code>MP1-...</code> transfer code from Settings &gt; Save Backup and paste it on your new device.</p>
+    <p>For privacy and security, Android automatic cloud backup (<code>allowBackup="false"</code>) is disabled, so your game data is never uploaded automatically. To move progress to another device, you can copy the offline <code>MP1-...</code> transfer code from <strong>Settings &gt; Save Backup</strong> and paste it on your new device.</p>
     <h3>Permissions</h3>
-    <p>The Game uses only vibration for haptic feedback, notifications (solely with your permission on Android 13+) for local on-device reminders, and Android's boot-completed permission (<code>RECEIVE_BOOT_COMPLETED</code>) solely to restore already-scheduled local reminders after a device restart. Reminders are scheduled locally and transmit no data. Both vibration and notifications can be disabled anytime in Game or Android settings.</p>
+    <p>The Game uses the following Android permissions: vibration (<code>VIBRATE</code>) for haptic feedback; notifications (<code>POST_NOTIFICATIONS</code>, solely with your permission on Android 13+) and boot-completed (<code>RECEIVE_BOOT_COMPLETED</code>) solely to schedule and restore local on-device reminders after a device restart; and internet access (<code>INTERNET</code>), network state (<code>ACCESS_NETWORK_STATE</code>), and Advertising ID (<code>AD_ID</code>) solely to load Google AdMob ads and UMP consent when online. Vibration and notifications can be disabled anytime in Game or Android settings.</p>
     <h3>Third parties and children</h3>
-    <p>The Game is built with Unity; Unity analytics, crash reporting, and engine diagnostics are disabled. Downloading from Google Play is subject to Google's store privacy policy. The Game collects no personal data from anyone, including children.</p>
+    <p>The Game is built with Unity; Unity analytics, crash reporting, and engine diagnostics are disabled. Advertising and consent management are provided by Google AdMob and Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Downloading from Google Play and the optional Play In-App Review prompt are subject to Google's store privacy policy. The Game is not directed at children under 13 (or the applicable age of digital consent in your country) and does not knowingly collect personal data from children.</p>
     <h3>Changes and contact</h3>
-    <p>If this policy changes, the updated version will be posted here. Contact: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. If you email us, your address and message are used solely to reply, are never shared, and are deleted afterward.</p>
+    <p>If this policy changes, the updated version will be posted here with an updated date. Contact: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. If you email us, your address and message are used solely to reply, are never shared, and are deleted within a reasonable period afterward.</p>
   </section>
 
   <section id="es" data-lang="es" data-label="Idioma" lang="es">
     <h2 class="policy-title">Política de Privacidad</h2>
-    <p class="meta">Fecha de entrada en vigor: 14 de diciembre de 2026</p>
+    <p class="meta">Fecha de entrada en vigor: 15 de diciembre de 2026</p>
+    <p class="note">Esta traducción se ofrece para tu comodidad. En caso de discrepancia, prevalece la versión en inglés.</p>
     <p>Esta política se aplica al juego móvil Magneto Press (el "Juego"), desarrollado por VoronLabs.</p>
     <div class="summary"><ul>
-      <li>El Juego no recopila, procesa ni comparte ningún dato personal.</li>
-      <li>Funciona 100 % sin conexión y no solicita permisos de internet.</li>
-      <li>No incluye cuentas, inicio de sesión, anuncios, analíticas ni compras integradas.</li>
+      <li>VoronLabs no recopila, almacena en servidores propios ni vende tus datos personales; no hay cuentas, inicio de sesión ni compras integradas.</li>
+      <li>El Juego se puede jugar 100 % sin conexión (cero anuncios sin conexión). Con conexión, Google AdMob puede mostrar anuncios intersticiales entre niveles y anuncios con recompensa opcionales.</li>
+      <li>Los datos publicitarios y de consentimiento (ID de publicidad, ubicación aproximada por IP, interacciones y diagnósticos) los procesan Google AdMob y Google UMP según la política de Google y tus preferencias.</li>
     </ul></div>
     <h3>Datos recopilados</h3>
-    <p>El Juego no recopila datos personales ni accede a tu nombre, correo, ubicación, identificadores del dispositivo, contactos o archivos, y no envía datos a servidores externos.</p>
-    <h3>Datos guardados en tu dispositivo</h3>
-    <p>Tu progreso y ajustes (monedas, mejoras, módulos y habilidades, niveles, estrellas, recompensas y misiones diarias, eventos, insignias de prestigio, logros, álbum, cosméticos, idioma, audio, vibración y gráficos) se guardan solo en el almacenamiento local del dispositivo. Las ganancias sin conexión usan únicamente el reloj local. Desinstalar el Juego o borrar sus datos elimina toda esta información.</p>
+    <p>VoronLabs no recopila datos personales ni opera servidores propios. No accedemos a tu nombre, correo, contactos ni archivos. Cuando hay conexión, el Juego usa Google AdMob para mostrar anuncios.</p>
+    <h3>Publicidad y consentimiento (Google AdMob y UMP)</h3>
+    <p>Con conexión a internet, el Juego utiliza Google AdMob (Google LLC) para mostrar anuncios intersticiales ocasionales entre niveles (desde el nivel 3, con al menos 3 minutos de separación) y anuncios con recompensa opcionales. El SDK de Google Mobile Ads puede procesar el ID de publicidad de Android (<code>AD_ID</code>), ubicación aproximada por IP, interacciones con anuncios y diagnósticos para mostrar anuncios, limitar frecuencia, medir rendimiento y prevenir fraudes. Donde la ley lo exige (EEE, Reino Unido y Suiza), se solicita tu consentimiento mediante Google UMP. Puedes cambiar tus preferencias en <strong>Ajustes &gt; Opciones de privacidad</strong> o restablecer el ID de publicidad en Android. Detalles: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Juego sin conexión y datos en tu dispositivo</h3>
+    <p>El Juego se puede jugar 100 % sin conexión; sin conexión no se solicitan anuncios ni sale dato alguno del dispositivo. Tu progreso y ajustes (monedas, mejoras, módulos y habilidades, niveles, estrellas, recompensas y misiones diarias, eventos, insignias de prestigio, logros, álbum, cosméticos, idioma, audio, vibración y gráficos) se guardan solo en el almacenamiento local. Desinstalar el Juego o borrar sus datos elimina toda esta información.</p>
     <h3>Copia de seguridad y transferencia</h3>
-    <p>La copia automática en la nube de Android (<code>allowBackup</code>) está desactivada por privacidad. Para transferir tu partida a otro dispositivo, copia el código sin conexión <code>MP1-...</code> desde Ajustes &gt; Copia de guardado.</p>
+    <p>La copia automática en la nube de Android (<code>allowBackup="false"</code>) está desactivada por privacidad. Para transferir tu partida a otro dispositivo, copia el código sin conexión <code>MP1-...</code> desde <strong>Ajustes &gt; Copia de guardado</strong>.</p>
     <h3>Permisos</h3>
-    <p>Solo se usa vibración para respuesta háptica, notificaciones locales (únicamente si lo autorizas en Android 13+) y el permiso de inicio de Android (<code>RECEIVE_BOOT_COMPLETED</code>) solo para conservar los recordatorios locales programados tras reiniciar el dispositivo. Puedes desactivarlos en cualquier momento.</p>
+    <p>El Juego usa vibración (<code>VIBRATE</code>), notificaciones locales (<code>POST_NOTIFICATIONS</code>, solo si lo autorizas en Android 13+) y <code>RECEIVE_BOOT_COMPLETED</code> únicamente para restaurar recordatorios locales tras reiniciar, además de <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> y <code>AD_ID</code> solo para anuncios de Google AdMob y consentimiento UMP con conexión.</p>
     <h3>Terceros y menores</h3>
-    <p>El Juego está creado con Unity con analíticas y diagnósticos desactivados. Al descargarlo en Google Play se aplica la política de privacidad de Google. No se recopilan datos de ninguna persona, incluidos menores.</p>
+    <p>Creado con Unity con analíticas y diagnósticos desactivados. La publicidad y el consentimiento los gestionan Google AdMob y Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play aplica su propia política. El Juego no está dirigido a menores de 13 años (o la edad digital aplicable en tu país) ni recopila intencionadamente sus datos.</p>
     <h3>Cambios y contacto</h3>
     <p>Cualquier cambio se publicará en esta página. Contacto: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Los correos recibidos se usan únicamente para responderte y luego se eliminan.</p>
   </section>
 
   <section id="pt" data-lang="pt" data-label="Idioma" lang="pt-BR">
     <h2 class="policy-title">Política de Privacidade</h2>
-    <p class="meta">Data de vigência: 14 de dezembro de 2026</p>
-    <p>Esta política se aplica ao jogo móvel Magneto Press (o "Jogo"), desenvolvido pela VoronLabs.</p>
+    <p class="meta">Data de vigência: 15 de dezembro de 2026</p>
+    <p class="note">Esta tradução é oferecida por conveniência. Em caso de divergência, prevalece a versão em inglês.</p>
+    <p>Esta política aplica-se ao jogo móvel Magneto Press (o "Jogo"), desenvolvido pela VoronLabs.</p>
     <div class="summary"><ul>
-      <li>O Jogo não coleta, processa nem compartilha dados pessoais.</li>
-      <li>Funciona 100% offline e não solicita permissão de acesso à internet.</li>
-      <li>Não há contas, login, anúncios, análises ou compras no aplicativo.</li>
+      <li>A VoronLabs não coleta, armazena em servidores próprios nem vende dados pessoais; não há contas, login ou compras no aplicativo.</li>
+      <li>O Jogo pode ser jogado 100% offline (zero anúncios offline). Quando conectado à internet, o Google AdMob pode exibir anúncios intersticiais entre fases e anúncios premiados opcionais.</li>
+      <li>Dados publicitários e de consentimento (ID de publicidade, localização aproximada por IP, interações e diagnósticos) são processados pelo Google AdMob e Google UMP conforme a política do Google e suas escolhas.</li>
     </ul></div>
     <h3>Dados coletados</h3>
-    <p>O Jogo não coleta nenhum dado pessoal. Ele não acessa seu nome, e-mail, localização, identificadores do dispositivo, contatos ou arquivos e não envia dados a servidores externos.</p>
-    <h3>Dados armazenados no dispositivo</h3>
-    <p>Seu progresso e configurações (moedas, melhorias, módulos e habilidades, fases, estrelas, recompensas e missões diárias, eventos, prestígio, conquistas, álbum, visuais, idioma, som, vibração e gráficos) ficam salvos apenas no armazenamento privado do aparelho. Os ganhos offline usam somente o relógio do dispositivo. Desinstalar ou limpar os dados do app apaga tudo.</p>
+    <p>A VoronLabs não coleta dados pessoais nem opera servidores próprios. Não acessamos seu nome, e-mail, contatos ou arquivos. Quando conectado à internet, o Jogo usa o Google AdMob para exibir anúncios.</p>
+    <h3>Anúncios e consentimento (Google AdMob e UMP)</h3>
+    <p>Quando conectado, o Jogo usa o Google AdMob (Google LLC) para exibir anúncios intersticiais ocasionais entre fases (a partir da fase 3, com pelo menos 3 minutos de intervalo) e anúncios premiados opcionais. O SDK do Google Mobile Ads pode processar o ID de publicidade do Android (<code>AD_ID</code>), localização aproximada por IP, interações e diagnósticos para veiculação, medição e prevenção a fraudes. Onde exigido por lei (EEE, Reino Unido e Suíça), o consentimento é solicitado via Google UMP e pode ser alterado em <strong>Configurações &gt; Opções de privacidade</strong> ou nas configurações de anúncios do Android. Detalhes: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Jogo offline e dados no dispositivo</h3>
+    <p>O Jogo funciona 100% offline; sem conexão, nenhum anúncio é solicitado e nenhum dado sai do aparelho. Seu progresso e configurações (moedas, melhorias, módulos e habilidades, fases, estrelas, recompensas e missões diárias, eventos, prestígio, conquistas, álbum, visuais, idioma, som, vibração e gráficos) ficam salvos apenas no aparelho e são apagados ao desinstalar ou limpar dados.</p>
     <h3>Backup e transferência</h3>
-    <p>O backup automático em nuvem do Android (<code>allowBackup</code>) fica desativado por privacidade. Para transferir seu progresso, copie o código offline <code>MP1-...</code> em Configurações &gt; Backup de Progresso.</p>
+    <p>O backup automático em nuvem do Android (<code>allowBackup="false"</code>) fica desativado por privacidade. Para transferir seu progresso, copie o código offline <code>MP1-...</code> em <strong>Configurações &gt; Backup de Progresso</strong>.</p>
     <h3>Permissões</h3>
-    <p>O Jogo usa apenas vibração (feedback tátil), notificações locais (somente com sua autorização no Android 13+) e a permissão de inicialização do Android (<code>RECEIVE_BOOT_COMPLETED</code>) apenas para restaurar lembretes locais após reiniciar o aparelho. Tudo pode ser desativado a qualquer momento.</p>
+    <p>O Jogo usa vibração (<code>VIBRATE</code>), notificações locais (<code>POST_NOTIFICATIONS</code>, apenas com sua autorização no Android 13+) e <code>RECEIVE_BOOT_COMPLETED</code> somente para restaurar lembretes locais após reiniciar o aparelho, além de <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> e <code>AD_ID</code> exclusivamente para o Google AdMob e UMP quando online.</p>
     <h3>Terceiros e crianças</h3>
-    <p>Feito em Unity com análises, relatórios de falhas e diagnósticos desativados. O download via Google Play segue a política do Google. Nenhum dado pessoal é coletado de ninguém, incluindo crianças.</p>
+    <p>Feito em Unity com análises, relatórios de falhas e diagnósticos desativados. Anúncios e consentimento são fornecidos por Google AdMob e Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). O Google Play segue sua própria política. O Jogo não é direcionado a menores de 13 anos (ou idade mínima aplicável) e não coleta intencionalmente dados de crianças.</p>
     <h3>Alterações e contato</h3>
     <p>Atualizações serão publicadas nesta página. Contato: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Seu e-mail é usado apenas para responder sua mensagem e depois excluído.</p>
   </section>
 
   <section id="de" data-lang="de" data-label="Sprache" lang="de">
     <h2 class="policy-title">Datenschutzerklärung</h2>
-    <p class="meta">Gültig ab: 14. Dezember 2026</p>
+    <p class="meta">Gültig ab: 15. Dezember 2026</p>
+    <p class="note">Diese Übersetzung dient der Übersichtlichkeit. Bei Abweichungen ist die englische Fassung maßgeblich.</p>
     <p>Diese Erklärung gilt für das Mobilspiel Magneto Press (das „Spiel“), entwickelt von VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Das Spiel erhebt, verarbeitet oder teilt keinerlei personenbezogene Daten.</li>
-      <li>Es funktioniert zu 100 % offline und benötigt keine Internetberechtigung.</li>
-      <li>Es gibt keine Konten, Anmeldung, Werbung, Analysen oder In-App-Käufe.</li>
+      <li>VoronLabs erhebt, speichert auf eigenen Servern oder verkauft keinerlei personenbezogene Daten; es gibt keine Konten, Anmeldung oder In-App-Käufe.</li>
+      <li>Das Spiel ist zu 100 % offline spielbar (offline keine Werbung). Bei Internetverbindung kann Google AdMob gelegentliche Zwischenwerbung zwischen Levels sowie optionale belohnte Werbung anzeigen.</li>
+      <li>Werbe- und Einwilligungsdaten (Android-Werbe-ID, ungefähre Position aus IP, Anzeigeninteraktionen, Diagnose) werden von Google AdMob und Google UMP gemäß Google-Datenschutz und deinen Einstellungen verarbeitet.</li>
     </ul></div>
     <h3>Erhobene Daten</h3>
-    <p>Das Spiel erhebt keine personenbezogenen Daten. Es greift weder auf Namen, E-Mail, Standort, Gerätekennungen, Kontakte noch Dateien zu und überträgt keine Daten an Server.</p>
-    <h3>Lokal gespeicherte Daten</h3>
-    <p>Spielfortschritt und Einstellungen (Spielwährung, Upgrades, Module, Fähigkeiten, Level, Sterne, tägliche Aufgaben, Events, Prestige-Talente, Erfolge, Album, Skins, Sprache, Audio, Vibration und Grafik) werden ausschließlich im privaten Gerätespeicher abgelegt. Offline-Einnahmen nutzen nur die lokale Geräteuhr. Durch Deinstallieren oder Zurücksetzen werden diese Daten gelöscht.</p>
+    <p>VoronLabs erhebt keine personenbezogenen Daten und betreibt keine eigenen Server. Wir greifen nicht auf Namen, E-Mail, Kontakte oder Dateien zu. Bei Internetverbindung nutzt das Spiel Google AdMob zur Werbeanzeige.</p>
+    <h3>Werbung und Einwilligung (Google AdMob & UMP)</h3>
+    <p>Bei bestehender Internetverbindung nutzt das Spiel Google AdMob (Google LLC) für gelegentliche Interstitial-Anzeigen zwischen Kampagnen-Levels (ab Level 3, mindestens 3 Minuten Abstand) und freiwillige belohnte Anzeigen. Das Google Mobile Ads SDK kann die Android-Werbe-ID (<code>AD_ID</code>), eine ungefähre Position anhand der IP-Adresse, Anzeigeninteraktionen sowie Absturz-/Diagnosedaten für Auslieferung, Messung und Betrugsprävention verarbeiten. Wo gesetzlich erforderlich (EWR, Vereinigtes Königreich, Schweiz), fragt Google UMP deine Einwilligung ab. Du kannst deine Auswahl jederzeit unter <strong>Einstellungen &gt; Datenschutzoptionen</strong> ändern oder die Werbe-ID in Android zurücksetzen. Details: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Offline-Spiel und lokal gespeicherte Daten</h3>
+    <p>Das Spiel ist vollständig offline spielbar; offline wird keine Werbung geladen und es verlassen keine Daten das Gerät. Spielfortschritt und Einstellungen (Spielwährung, Upgrades, Module, Fähigkeiten, Level, Sterne, tägliche Aufgaben, Events, Prestige-Talente, Erfolge, Album, Skins, Sprache, Audio, Vibration und Grafik) liegen ausschließlich lokal im Gerätespeicher und werden beim Deinstallieren oder Zurücksetzen gelöscht.</p>
     <h3>Sicherung und Übertragung</h3>
-    <p>Die automatische Android-Cloud-Sicherung (<code>allowBackup</code>) ist aus Datenschutzgründen deaktiviert. Für einen Gerätewechsel kannst du unter Einstellungen &gt; Spielstand-Backup den Offline-Code <code>MP1-...</code> kopieren.</p>
+    <p>Die automatische Android-Cloud-Sicherung (<code>allowBackup="false"</code>) ist aus Datenschutzgründen deaktiviert. Für einen Gerätewechsel kopiere den Offline-Code <code>MP1-...</code> unter <strong>Einstellungen &gt; Spielstand-Backup</strong>.</p>
     <h3>Berechtigungen</h3>
-    <p>Verwendet werden nur Vibration für haptisches Feedback, lokale Gerätebenachrichtigungen (ausschließlich mit deiner Zustimmung ab Android 13) sowie die Android-Startberechtigung (<code>RECEIVE_BOOT_COMPLETED</code>) allein zur Wiederherstellung geplanter lokaler Erinnerungen nach einem Neustart. Beide lassen sich jederzeit deaktivieren.</p>
+    <p>Verwendet werden Vibration (<code>VIBRATE</code>), lokale Benachrichtigungen (<code>POST_NOTIFICATIONS</code>, nur mit Zustimmung ab Android 13) und <code>RECEIVE_BOOT_COMPLETED</code> allein zur Wiederherstellung geplanter lokaler Erinnerungen nach einem Neustart sowie <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> und <code>AD_ID</code> ausschließlich für Google AdMob und UMP im Online-Modus.</p>
     <h3>Drittanbieter und Kinder</h3>
-    <p>Entwickelt mit Unity bei deaktivierten Analyse-, Absturz- und Diagnosediensten. Beim Herunterladen über Google Play gilt die Datenschutzerklärung von Google. Es werden keinerlei Daten von Kindern oder anderen Nutzern erhoben.</p>
+    <p>Entwickelt mit Unity bei deaktivierten Analyse-, Absturz- und Diagnosediensten. Werbung und Einwilligung erfolgen über Google AdMob und Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Für Google Play gilt Googles Datenschutz. Das Spiel richtet sich nicht an Kinder unter 13 Jahren (bzw. dem jeweiligen gesetzlichen Mindestalter) und erhebt wissentlich keine Daten von Kindern.</p>
     <h3>Änderungen und Kontakt</h3>
     <p>Änderungen werden auf dieser Seite veröffentlicht. Kontakt: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. E-Mails werden nur zur Beantwortung genutzt und anschließend gelöscht.</p>
   </section>
 
   <section id="fr" data-lang="fr" data-label="Langue" lang="fr">
     <h2 class="policy-title">Politique de confidentialité</h2>
-    <p class="meta">Date d'effet : 14 décembre 2026</p>
+    <p class="meta">Date d'effet : 15 décembre 2026</p>
+    <p class="note">Cette traduction est fournie par commodité. En cas de divergence, la version anglaise prévaut.</p>
     <p>Cette politique s'applique au jeu mobile Magneto Press (le « Jeu »), développé par VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Le Jeu ne collecte, ne traite ni ne partage aucune donnée personnelle.</li>
-      <li>Il fonctionne 100 % hors ligne et ne demande aucune autorisation internet.</li>
-      <li>Aucun compte, connexion, publicité, outil d'analyse ou achat intégré.</li>
+      <li>VoronLabs ne collecte, ne stocke sur ses propres serveurs ni ne vend aucune donnée personnelle ; aucun compte, connexion ou achat intégré.</li>
+      <li>Le Jeu est 100 % jouable hors ligne (zéro pub hors ligne). En ligne, Google AdMob peut afficher des annonces interstitielles entre les niveaux et des annonces récompensées facultatives.</li>
+      <li>Les données publicitaires et de consentement (ID publicitaire Android, position approximative par IP, interactions et diagnostics) sont traitées par Google AdMob et Google UMP selon la politique de Google et vos choix.</li>
     </ul></div>
     <h3>Données collectées</h3>
-    <p>Le Jeu ne collecte aucune donnée personnelle et n'accède ni à votre nom, e-mail, position, identifiant d'appareil, contacts ni fichiers. Aucune donnée n'est envoyée à des serveurs externes.</p>
-    <h3>Données stockées sur votre appareil</h3>
-    <p>Votre progression et vos réglages (monnaie du jeu, améliorations, modules et capacités, niveaux, étoiles, récompenses et quêtes, événements, prestige, succès, album, apparences, langue, audio, vibration et graphismes) sont enregistrés uniquement dans le stockage local privé de l'appareil. Les gains hors ligne utilisent seulement l'horloge locale. La désinstallation ou la réinitialisation supprime tout.</p>
+    <p>VoronLabs ne collecte aucune donnée personnelle et n'exploite aucun serveur propre. Nous n'accédons ni à votre nom, e-mail, contacts ni fichiers. Lorsqu'une connexion Internet est active, le Jeu utilise Google AdMob.</p>
+    <h3>Publicité et consentement (Google AdMob & UMP)</h3>
+    <p>En ligne, le Jeu utilise Google AdMob (Google LLC) pour afficher des annonces interstitielles occasionnelles entre les niveaux (à partir du niveau 3, espacées d'au moins 3 minutes) et des annonces récompensées choisies par le joueur. Le SDK Google Mobile Ads peut traiter l'identifiant publicitaire Android (<code>AD_ID</code>), la position approximative dérivée de l'IP, les interactions publicitaires et les diagnostics pour la diffusion, la mesure et la prévention de la fraude. Lorsque la loi l'exige (EEE, Royaume-Uni, Suisse), Google UMP recueille votre consentement. Vous pouvez modifier vos préférences dans <strong>Paramètres &gt; Options de confidentialité</strong> ou réinitialiser l'ID publicitaire Android. Détails : <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Jeu hors ligne et données sur votre appareil</h3>
+    <p>Le Jeu fonctionne 100 % hors ligne ; sans connexion, aucune publicité n'est demandée et aucune donnée ne quitte l'appareil. Votre progression et vos réglages (monnaie, améliorations, modules et capacités, niveaux, étoiles, récompenses et quêtes, événements, prestige, succès, album, apparences, langue, audio, vibration et graphismes) restent uniquement sur votre appareil et sont effacés à la désinstallation ou réinitialisation.</p>
     <h3>Sauvegarde et transfert</h3>
-    <p>La sauvegarde cloud automatique d'Android (<code>allowBackup</code>) est désactivée par souci de confidentialité. Pour changer d'appareil, copiez le code hors ligne <code>MP1-...</code> dans Paramètres &gt; Sauvegarde.</p>
+    <p>La sauvegarde cloud automatique d'Android (<code>allowBackup="false"</code>) est désactivée par souci de confidentialité. Pour changer d'appareil, copiez le code hors ligne <code>MP1-...</code> dans <strong>Paramètres &gt; Sauvegarde</strong>.</p>
     <h3>Autorisations</h3>
-    <p>Le Jeu utilise uniquement la vibration (retour haptique), les notifications locales (seulement avec votre accord sous Android 13+) et l'autorisation de démarrage Android (<code>RECEIVE_BOOT_COMPLETED</code>) uniquement pour rétablir les rappels locaux planifiés après un redémarrage. Tout est désactivable à tout moment.</p>
+    <p>Le Jeu utilise la vibration (<code>VIBRATE</code>), les notifications locales (<code>POST_NOTIFICATIONS</code>, uniquement avec votre accord sous Android 13+) et <code>RECEIVE_BOOT_COMPLETED</code> uniquement pour rétablir les rappels locaux après un redémarrage, ainsi que <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> et <code>AD_ID</code> uniquement pour Google AdMob et UMP en ligne.</p>
     <h3>Tiers et enfants</h3>
-    <p>Développé avec Unity, avec analyses, rapports de plantage et diagnostics désactivés. Le téléchargement sur Google Play relève de la politique de Google. Aucune donnée personnelle n'est collectée, y compris auprès des enfants.</p>
+    <p>Développé avec Unity, avec analyses, rapports de plantage et diagnostics désactivés. La publicité et le consentement sont fournis par Google AdMob et Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play applique sa propre politique. Le Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou l'âge numérique applicable) et ne collecte pas sciemment leurs données.</p>
     <h3>Modifications et contact</h3>
     <p>Toute mise à jour sera publiée sur cette page. Contact : <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Vos messages ne servent qu'à vous répondre puis sont supprimés.</p>
   </section>
 
   <section id="it" data-lang="it" data-label="Lingua" lang="it">
     <h2 class="policy-title">Informativa sulla privacy</h2>
-    <p class="meta">Data di efficacia: 14 dicembre 2026</p>
+    <p class="meta">Data di efficacia: 15 dicembre 2026</p>
+    <p class="note">Questa traduzione è fornita per comodità. In caso di discrepanze, prevale la versione inglese.</p>
     <p>Questa informativa si applica al gioco mobile Magneto Press (il "Gioco"), sviluppato da VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Il Gioco non raccoglie, elabora né condivide alcun dato personale.</li>
-      <li>Funziona al 100% offline e non richiede autorizzazioni di rete.</li>
-      <li>Non sono presenti account, accesso, pubblicità, analisi o acquisti in-app.</li>
+      <li>VoronLabs non raccoglie, non memorizza su propri server né vende dati personali; non sono presenti account, accesso o acquisti in-app.</li>
+      <li>Il Gioco è giocabile al 100% offline (zero pubblicità offline). Quando sei online, Google AdMob può mostrare annunci interstitial tra i livelli e annunci con premio facoltativi.</li>
+      <li>I dati pubblicitari e di consenso (ID pubblicità Android, posizione approssimativa da IP, interazioni e diagnostica) sono trattati da Google AdMob e Google UMP secondo l'informativa di Google e le tue scelte.</li>
     </ul></div>
     <h3>Dati raccolti</h3>
-    <p>Il Gioco non raccoglie dati personali. Non accede a nome, e-mail, posizione, identificatori del dispositivo, contatti o file e non invia nulla a server esterni.</p>
-    <h3>Dati salvati sul dispositivo</h3>
-    <p>Progressi e impostazioni (valuta di gioco, potenziamenti, moduli, abilità, livelli, stelle, missioni giornaliere, eventi, prestigio, obiettivi, album, estetica, lingua, audio, vibrazione e grafica) restano solo nella memoria privata del dispositivo. I guadagni offline usano solo l'orologio locale. Disinstallando l'app o cancellandone i dati tutto viene rimosso.</p>
+    <p>VoronLabs non raccoglie dati personali e non gestisce server propri. Non accediamo a nome, e-mail, contatti o file. Quando è presente una connessione Internet, il Gioco utilizza Google AdMob per mostrare annunci.</p>
+    <h3>Pubblicità e consenso (Google AdMob e UMP)</h3>
+    <p>Quando sei online, il Gioco usa Google AdMob (Google LLC) per mostrare annunci interstitial occasionali tra i livelli (dal livello 3, ad almeno 3 minuti di distanza) e annunci con premio facoltativi. L'SDK Google Mobile Ads può trattare l'ID pubblicità Android (<code>AD_ID</code>), posizione approssimativa dall'IP, interazioni con gli annunci e dati diagnostici per erogazione, misurazione e prevenzione frodi. Dove richiesto dalla legge (SEE, Regno Unito, Svizzera), il consenso viene gestito tramite Google UMP. Puoi cambiare le scelte in <strong>Impostazioni &gt; Opzioni privacy</strong> o reimpostare l'ID pubblicità in Android. Dettagli: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Gioco offline e dati sul dispositivo</h3>
+    <p>Il Gioco funziona al 100% offline; senza rete non vengono richiesti annunci né inviati dati. Progressi e impostazioni (valuta, potenziamenti, moduli, abilità, livelli, stelle, missioni giornaliere, eventi, prestigio, obiettivi, album, estetica, lingua, audio, vibrazione e grafica) restano solo sul dispositivo e si cancellano disinstallando o azzerando i dati.</p>
     <h3>Backup e trasferimento</h3>
-    <p>Il backup cloud automatico di Android (<code>allowBackup</code>) è disattivato per privacy. Per trasferire i progressi usa il codice offline <code>MP1-...</code> in Impostazioni &gt; Backup salvataggio.</p>
+    <p>Il backup cloud automatico di Android (<code>allowBackup="false"</code>) è disattivato per privacy. Per trasferire i progressi usa il codice offline <code>MP1-...</code> in <strong>Impostazioni &gt; Backup salvataggio</strong>.</p>
     <h3>Autorizzazioni</h3>
-    <p>Il Gioco usa solo la vibrazione (feedback aptico), le notifiche locali (solo con il tuo consenso su Android 13+) e l'autorizzazione di avvio Android (<code>RECEIVE_BOOT_COMPLETED</code>) unicamente per ripristinare i promemoria locali dopo un riavvio del dispositivo. Tutto è disattivabile in qualsiasi momento.</p>
+    <p>Il Gioco usa vibrazione (<code>VIBRATE</code>), notifiche locali (<code>POST_NOTIFICATIONS</code>, solo con consenso su Android 13+) e <code>RECEIVE_BOOT_COMPLETED</code> solo per ripristinare i promemoria locali dopo un riavvio, oltre a <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> e <code>AD_ID</code> esclusivamente per Google AdMob e UMP online.</p>
     <h3>Terze parti e minori</h3>
-    <p>Realizzato con Unity con analisi, report di arresto e diagnostica disattivati. Il download da Google Play segue la privacy di Google. Non viene raccolto alcun dato personale, inclusi quelli di minori.</p>
+    <p>Realizzato con Unity con analisi, report di arresto e diagnostica disattivati. Pubblicità e consenso sono gestiti da Google AdMob e Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play segue la propria informativa. Il Gioco non è rivolto ai minori di 13 anni (o all'età digitale applicabile) e non raccoglie consapevolmente i loro dati.</p>
     <h3>Modifiche e contatti</h3>
     <p>Eventuali aggiornamenti appariranno qui. Contatto: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Le e-mail ricevute servono solo a risponderti e vengono poi eliminate.</p>
   </section>
 
   <section id="pl" data-lang="pl" data-label="Język" lang="pl">
     <h2 class="policy-title">Polityka prywatności</h2>
-    <p class="meta">Data wejścia w życie: 14 grudnia 2026</p>
+    <p class="meta">Data wejścia w życie: 15 grudnia 2026</p>
+    <p class="note">Tłumaczenie ma charakter pomocniczy. W razie rozbieżności wiążąca jest wersja angielska.</p>
     <p>Niniejsza polityka dotyczy gry mobilnej Magneto Press („Gra”), opracowanej przez VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Gra nie zbiera, nie przetwarza ani nie udostępnia żadnych danych osobowych.</li>
-      <li>Działa w 100% offline i nie wymaga uprawnień dostępu do internetu.</li>
-      <li>Brak kont, logowania, reklam, analityki i zakupów w aplikacji.</li>
+      <li>VoronLabs nie zbiera, nie przechowuje na własnych serwerach ani nie sprzedaje danych osobowych; brak kont, logowania i zakupów w aplikacji.</li>
+      <li>W Grę można grać w 100% offline (zero reklam offline). W trybie online Google AdMob może wyświetlać reklamy pełnoekranowe między poziomami oraz opcjonalne reklamy z nagrodą.</li>
+      <li>Dane reklamowe i zgody (identyfikator reklamowy Androida, przybliżona lokalizacja z IP, interakcje z reklamami i diagnostyka) przetwarzają Google AdMob i Google UMP zgodnie z polityką Google i Twoim wyborem.</li>
     </ul></div>
     <h3>Zbierane dane</h3>
-    <p>Gra nie zbiera żadnych danych osobowych, nie ma dostępu do Twojego imienia, adresu e-mail, lokalizacji, identyfikatorów urządzenia, kontaktów ani plików i nie przesyła danych na zewnętrzne serwery.</p>
-    <h3>Dane przechowywane na urządzeniu</h3>
-    <p>Postęp gry i ustawienia (waluta w grze, ulepszenia, moduły i umiejętności, poziomy, gwiazdki, zadania dzienne, wydarzenia, prestiż, osiągnięcia, album, skórki, język, dźwięk, wibracje i grafika) są zapisywane wyłącznie w pamięci lokalnej urządzenia. Zyski offline korzystają tylko z zegara urządzenia. Odinstalowanie gry lub wyczyszczenie danych usuwa je całkowicie.</p>
+    <p>VoronLabs nie zbiera danych osobowych ani nie prowadzi własnych serwerów. Nie mamy dostępu do Twojego imienia, e-maila, kontaktów ani plików. Gdy dostępne jest połączenie z internetem, Gra korzysta z Google AdMob.</p>
+    <h3>Reklamy i zgoda (Google AdMob i UMP)</h3>
+    <p>W trybie online Gra korzysta z Google AdMob (Google LLC), aby wyświetlać okazjonalne reklamy pełnoekranowe między poziomami (od poziomu 3, nie częściej niż co 3 minuty) oraz opcjonalne reklamy z nagrodą. Pakiet SDK Google Mobile Ads może przetwarzać identyfikator reklamowy Androida (<code>AD_ID</code>), przybliżoną lokalizację z adresu IP, interakcje z reklamami oraz dane diagnostyczne w celu wyświetlania reklam, pomiaru i zapobiegania oszustwom. Tam, gdzie wymaga tego prawo (EOG, Wielka Brytania, Szwajcaria), zgoda jest zbierana przez Google UMP. Wybór możesz zmienić w <strong>Ustawienia &gt; Opcje prywatności</strong> lub zresetować identyfikator reklamowy w systemie Android. Szczegóły: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Gra offline i dane na urządzeniu</h3>
+    <p>Gra działa w 100% bez internetu; w trybie offline nie są wysyłane żadne żądania reklam ani dane. Postęp gry i ustawienia (waluta, ulepszenia, moduły i umiejętności, poziomy, gwiazdki, zadania dzienne, wydarzenia, prestiż, osiągnięcia, album, skórki, język, dźwięk, wibracje i grafika) pozostają wyłącznie na urządzeniu i są usuwane po odinstalowaniu lub wyczyszczeniu danych.</p>
     <h3>Kopia zapasowa i przenoszenie</h3>
-    <p>Automatyczna kopia w chmurze Androida (<code>allowBackup</code>) jest wyłączona ze względów prywatności. Aby przenieść zapis, skopiuj kod offline <code>MP1-...</code> w Ustawienia &gt; Kopia zapisu.</p>
+    <p>Automatyczna kopia w chmurze Androida (<code>allowBackup="false"</code>) jest wyłączona ze względów prywatności. Aby przenieść zapis, skopiuj kod offline <code>MP1-...</code> w <strong>Ustawienia &gt; Kopia zapisu</strong>.</p>
     <h3>Uprawnienia</h3>
-    <p>Gra korzysta jedynie z wibracji, lokalnych powiadomień (wyłącznie za Twoją zgodą w Androidzie 13+) oraz uprawnienia uruchamiania Androida (<code>RECEIVE_BOOT_COMPLETED</code>) wyłącznie w celu przywrócenia zaplanowanych lokalnych przypomnień po restarcie urządzenia. Wszystko można wyłączyć w dowolnym momencie.</p>
+    <p>Gra używa wibracji (<code>VIBRATE</code>), lokalnych powiadomień (<code>POST_NOTIFICATIONS</code>, tylko za zgodą w Androidzie 13+) i <code>RECEIVE_BOOT_COMPLETED</code> wyłącznie do przywracania lokalnych przypomnień po restarcie, a także <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> i <code>AD_ID</code> wyłącznie na potrzeby Google AdMob i UMP w trybie online.</p>
     <h3>Podmioty trzecie i dzieci</h3>
-    <p>Gra powstała w silniku Unity z wyłączoną analityką i diagnostyką. Pobieranie z Google Play podlega polityce prywatności Google. Gra nie zbiera danych osobowych nikogo, w tym dzieci.</p>
+    <p>Gra powstała w silniku Unity z wyłączoną analityką i diagnostyką. Reklamy i zgody obsługują Google AdMob i Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Pobieranie z Google Play podlega polityce Google. Gra nie jest skierowana do dzieci poniżej 13. roku życia (lub właściwego wieku zgody cyfrowej) i świadomie nie zbiera ich danych.</p>
     <h3>Zmiany i kontakt</h3>
     <p>Aktualizacje będą publikowane na tej stronie. Kontakt: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Wiadomości e-mail służą wyłącznie do udzielenia odpowiedzi i są następnie usuwane.</p>
   </section>
 
   <section id="id" data-lang="id" data-label="Bahasa" lang="id">
     <h2 class="policy-title">Kebijakan Privasi</h2>
-    <p class="meta">Tanggal berlaku: 14 Desember 2026</p>
+    <p class="meta">Tanggal berlaku: 15 Desember 2026</p>
+    <p class="note">Terjemahan ini disediakan untuk kemudahan Anda. Jika ada perbedaan, versi bahasa Inggris yang berlaku.</p>
     <p>Kebijakan ini berlaku untuk game seluler Magneto Press ("Game") yang dikembangkan oleh VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Game tidak mengumpulkan, memproses, atau membagikan data pribadi apa pun.</li>
-      <li>Game bekerja 100% offline dan tidak meminta izin internet.</li>
-      <li>Tidak ada akun, login, iklan, analitik, atau pembelian dalam aplikasi.</li>
+      <li>VoronLabs tidak mengumpulkan, menyimpan di server sendiri, atau menjual data pribadi Anda; tidak ada akun, login, atau pembelian dalam aplikasi.</li>
+      <li>Game 100% dapat dimainkan offline (tanpa iklan saat offline). Saat terhubung ke internet, Google AdMob dapat menampilkan iklan interstisial antar level dan iklan berhadiah opsional.</li>
+      <li>Data iklan dan persetujuan (ID Iklan Android, lokasi perkiraan dari IP, interaksi iklan, dan diagnostik) diproses oleh Google AdMob dan Google UMP sesuai kebijakan Google dan pilihan Anda.</li>
     </ul></div>
     <h3>Data yang dikumpulkan</h3>
-    <p>Game tidak mengumpulkan data pribadi. Game tidak mengakses nama, email, lokasi, ID perangkat, kontak, atau file Anda, serta tidak mengirim data ke server eksternal.</p>
-    <h3>Data yang disimpan di perangkat</h3>
-    <p>Kemajuan dan pengaturan game (koin, peningkatan, modul dan kemampuan, level, bintang, hadiah dan misi harian, acara, prestise, pencapaian, album, tampilan, bahasa, audio, getaran, dan grafis) hanya disimpan secara lokal di perangkat Anda. Pendapatan offline hanya memakai jam perangkat. Menghapus aplikasi atau data aplikasi akan menghapus semuanya.</p>
+    <p>VoronLabs tidak mengumpulkan data pribadi dan tidak mengoperasikan server sendiri. Kami tidak mengakses nama, email, kontak, atau file Anda. Saat terhubung internet, Game memakai Google AdMob untuk menayangkan iklan.</p>
+    <h3>Iklan dan persetujuan (Google AdMob & UMP)</h3>
+    <p>Saat online, Game memakai Google AdMob (Google LLC) untuk menampilkan iklan interstisial berkala antar level (mulai Level 3, jeda minimal 3 menit) dan iklan berhadiah opsional pilihan pemain. SDK Google Mobile Ads dapat memproses ID Iklan Android (<code>AD_ID</code>), perkiraan lokasi dari IP, interaksi iklan, serta data crash/diagnostik untuk penayangan iklan, pengukuran, dan pencegahan penipuan. Di wilayah yang diwajibkan hukum (EEA, Inggris, Swiss), persetujuan diminta melalui Google UMP. Anda dapat mengubahnya kapan saja di <strong>Pengaturan &gt; Opsi privasi</strong> atau mengatur ulang ID Iklan di Android. Detail: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Permainan offline dan data di perangkat</h3>
+    <p>Game dapat dimainkan 100% offline; saat offline tidak ada permintaan iklan dan tidak ada data yang keluar dari perangkat. Kemajuan dan pengaturan game (koin, peningkatan, modul, kemampuan, level, bintang, hadiah harian, acara, prestise, pencapaian, album, tampilan, bahasa, audio, getaran, dan grafis) hanya disimpan lokal di perangkat dan terhapus bila aplikasi dihapus.</p>
     <h3>Cadangan dan pemindahan perangkat</h3>
-    <p>Cadangan cloud otomatis Android (<code>allowBackup</code>) dinonaktifkan demi privasi. Untuk memindahkan progres, salin kode offline <code>MP1-...</code> dari Pengaturan &gt; Cadangan Data.</p>
+    <p>Cadangan cloud otomatis Android (<code>allowBackup="false"</code>) dinonaktifkan demi privasi. Untuk memindahkan progres, salin kode offline <code>MP1-...</code> di <strong>Pengaturan &gt; Cadangan Data</strong>.</p>
     <h3>Izin</h3>
-    <p>Game hanya memakai getaran (haptik), notifikasi pengingat lokal (hanya atas izin Anda di Android 13+), dan izin mulai ulang Android (<code>RECEIVE_BOOT_COMPLETED</code>) semata untuk memulihkan pengingat lokal setelah perangkat dinyalakan ulang. Keduanya dapat dimatikan kapan saja.</p>
+    <p>Game menggunakan getaran (<code>VIBRATE</code>), notifikasi lokal (<code>POST_NOTIFICATIONS</code>, hanya dengan izin di Android 13+), dan <code>RECEIVE_BOOT_COMPLETED</code> hanya untuk memulihkan pengingat lokal setelah perangkat menyala ulang, serta <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, dan <code>AD_ID</code> semata untuk Google AdMob dan UMP saat online.</p>
     <h3>Pihak ketiga dan anak-anak</h3>
-    <p>Dibangun dengan Unity dengan analitik, laporan crash, dan diagnostik dinonaktifkan. Pengunduhan lewat Google Play tunduk pada kebijakan Google. Game tidak mengumpulkan data pribadi dari siapa pun, termasuk anak-anak.</p>
+    <p>Dibangun dengan Unity dengan analitik, laporan crash, dan diagnostik dinonaktifkan. Iklan dan persetujuan dikelola oleh Google AdMob dan Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Pengunduhan lewat Google Play tunduk pada kebijakan Google. Game tidak ditujukan untuk anak di bawah 13 tahun (atau batas usia digital setempat) dan tidak secara sengaja mengumpulkan data mereka.</p>
     <h3>Perubahan dan kontak</h3>
     <p>Pembaruan akan ditampilkan di halaman ini. Kontak: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email Anda hanya dipakai untuk membalas pertanyaan dan dihapus setelahnya.</p>
   </section>
 
   <section id="vi" data-lang="vi" data-label="Ngôn ngữ" lang="vi">
     <h2 class="policy-title">Chính sách quyền riêng tư</h2>
-    <p class="meta">Ngày có hiệu lực: 14 tháng 12 năm 2026</p>
+    <p class="meta">Ngày có hiệu lực: 15 tháng 12 năm 2026</p>
+    <p class="note">Bản dịch này mang tính tham khảo. Nếu có khác biệt, phiên bản tiếng Anh sẽ được ưu tiên áp dụng.</p>
     <p>Chính sách này áp dụng cho trò chơi di động Magneto Press ("Trò chơi") do VoronLabs phát triển.</p>
     <div class="summary"><ul>
-      <li>Trò chơi không thu thập, xử lý hay chia sẻ bất kỳ dữ liệu cá nhân nào.</li>
-      <li>Hoạt động 100% ngoại tuyến và không yêu cầu quyền truy cập internet.</li>
-      <li>Không có tài khoản, đăng nhập, quảng cáo, phân tích hay mua hàng trong ứng dụng.</li>
+      <li>VoronLabs không thu thập, lưu trữ trên máy chủ riêng hay bán dữ liệu cá nhân của bạn; không có tài khoản, đăng nhập hay mua hàng trong ứng dụng.</li>
+      <li>Trò chơi chơi được 100% ngoại tuyến (không có quảng cáo khi ngoại tuyến). Khi trực tuyến, Google AdMob có thể hiển thị quảng cáo xen kẽ giữa các màn và quảng cáo có thưởng tùy chọn.</li>
+      <li>Dữ liệu quảng cáo và đồng ý (Mã quảng cáo Android, vị trí gần đúng từ IP, tương tác quảng cáo và chẩn đoán) do Google AdMob và Google UMP xử lý theo chính sách của Google và lựa chọn của bạn.</li>
     </ul></div>
     <h3>Dữ liệu chúng tôi thu thập</h3>
-    <p>Trò chơi không thu thập dữ liệu cá nhân, không truy cập tên, email, vị trí, mã định danh thiết bị, danh bạ hay tệp của bạn và không gửi dữ liệu ra máy chủ bên ngoài.</p>
-    <h3>Dữ liệu lưu trên thiết bị</h3>
-    <p>Tiến độ và cài đặt (tiền trong game, nâng cấp, mô-đun và kỹ năng, màn chơi, sao, nhiệm vụ hằng ngày, sự kiện, uy tín, thành tựu, bộ sưu tập, ngoại trang, ngôn ngữ, âm thanh, rung và đồ họa) chỉ được lưu trong bộ nhớ riêng của ứng dụng trên thiết bị. Thu nhập ngoại tuyến chỉ dùng đồng hồ của máy. Gỡ ứng dụng hoặc xóa dữ liệu sẽ xóa hoàn toàn thông tin này.</p>
+    <p>VoronLabs không thu thập dữ liệu cá nhân và không vận hành máy chủ riêng. Chúng tôi không truy cập tên, email, danh bạ hay tệp của bạn. Khi có internet, Trò chơi dùng Google AdMob để hiển thị quảng cáo.</p>
+    <h3>Quảng cáo và quyền riêng tư (Google AdMob & UMP)</h3>
+    <p>Khi trực tuyến, Trò chơi sử dụng Google AdMob (Google LLC) để hiển thị quảng cáo xen kẽ thỉnh thoảng giữa các màn (từ Màn 3, cách nhau ít nhất 3 phút) và quảng cáo có thưởng tùy chọn. SDK Google Mobile Ads có thể xử lý Mã quảng cáo Android (<code>AD_ID</code>), vị trí gần đúng theo IP, tương tác quảng cáo và dữ liệu chẩn đoán để phân phối quảng cáo, đo lường và chống gian lận. Tại khu vực pháp luật yêu cầu (EEA, Vương quốc Anh, Thụy Sĩ), Google UMP sẽ xin sự đồng ý của bạn. Bạn có thể thay đổi bất cứ lúc nào tại <strong>Cài đặt &gt; Tùy chọn quyền riêng tư</strong> hoặc đặt lại Mã quảng cáo trên Android. Chi tiết: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Chơi ngoại tuyến và dữ liệu trên thiết bị</h3>
+    <p>Trò chơi hoạt động 100% khi không có mạng; khi ngoại tuyến không có yêu cầu quảng cáo hay truyền dữ liệu. Tiến độ và cài đặt (tiền, nâng cấp, mô-đun, kỹ năng, màn chơi, sao, nhiệm vụ hằng ngày, sự kiện, uy tín, thành tựu, bộ sưu tập, ngoại trang, ngôn ngữ, âm thanh, rung, đồ họa) chỉ lưu cục bộ trên máy và bị xóa khi gỡ ứng dụng.</p>
     <h3>Sao lưu và chuyển thiết bị</h3>
-    <p>Tính năng tự động sao lưu đám mây Android (<code>allowBackup</code>) bị tắt để bảo vệ quyền riêng tư. Để chuyển dữ liệu sang máy khác, hãy sao chép mã ngoại tuyến <code>MP1-...</code> trong Cài đặt &gt; Sao lưu.</p>
+    <p>Tính năng sao lưu đám mây tự động Android (<code>allowBackup="false"</code>) bị tắt để bảo vệ quyền riêng tư. Để chuyển dữ liệu sang máy khác, sao chép mã ngoại tuyến <code>MP1-...</code> trong <strong>Cài đặt &gt; Sao lưu</strong>.</p>
     <h3>Quyền truy cập</h3>
-    <p>Trò chơi chỉ sử dụng quyền rung, thông báo cục bộ (chỉ khi bạn đồng ý trên Android 13+) và quyền khởi động Android (<code>RECEIVE_BOOT_COMPLETED</code>) chỉ để khôi phục lời nhắc cục bộ đã đặt lịch sau khi khởi động lại thiết bị. Bạn có thể tắt bất cứ lúc nào.</p>
+    <p>Trò chơi dùng quyền rung (<code>VIBRATE</code>), thông báo cục bộ (<code>POST_NOTIFICATIONS</code>, chỉ khi bạn đồng ý trên Android 13+) và <code>RECEIVE_BOOT_COMPLETED</code> chỉ để khôi phục lời nhắc cục bộ sau khi khởi động lại, cùng <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> và <code>AD_ID</code> chỉ cho Google AdMob và UMP khi trực tuyến.</p>
     <h3>Bên thứ ba và trẻ em</h3>
-    <p>Trò chơi được xây dựng bằng Unity với các dịch vụ phân tích và chẩn đoán đã tắt. Việc tải từ Google Play tuân theo chính sách của Google. Trò chơi không thu thập dữ liệu cá nhân từ bất kỳ ai, kể cả trẻ em.</p>
+    <p>Xây dựng bằng Unity với dịch vụ phân tích và chẩn đoán đã tắt. Quảng cáo và quản lý đồng ý do Google AdMob và Google UMP cung cấp (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Tải từ Google Play tuân theo chính sách của Google. Trò chơi không hướng tới trẻ dưới 13 tuổi (hoặc độ tuổi quy định tại quốc gia bạn) và không cố ý thu thập dữ liệu của trẻ em.</p>
     <h3>Thay đổi và liên hệ</h3>
     <p>Mọi thay đổi sẽ được cập nhật tại trang này. Liên hệ: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email của bạn chỉ dùng để phản hồi và sẽ được xóa sau đó.</p>
   </section>
 
   <section id="ru" data-lang="ru" data-label="Язык" lang="ru">
     <h2 class="policy-title">Политика конфиденциальности</h2>
-    <p class="meta">Дата вступления в силу: 14 декабря 2026 г.</p>
+    <p class="meta">Дата вступления в силу: 15 декабря 2026 г.</p>
+    <p class="note">Перевод предоставлен для удобства. При расхождениях приоритет имеет версия на английском языке.</p>
     <p>Настоящая политика относится к мобильной игре Magneto Press («Игра»), разработанной VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Игра не собирает, не обрабатывает и не передаёт никакие персональные данные.</li>
-      <li>Игра работает на 100% офлайн и не запрашивает доступ к интернету.</li>
-      <li>В Игре нет учётных записей, входа, рекламы, аналитики и встроенных покупок.</li>
+      <li>VoronLabs не собирает, не хранит на собственных серверах и не продаёт ваши персональные данные; нет учётных записей, входа и встроенных покупок.</li>
+      <li>В Игру можно играть на 100% офлайн (без рекламы офлайн). При наличии интернета Google AdMob может показывать межстраничную рекламу между уровнями и добровольную рекламу с вознаграждением.</li>
+      <li>Рекламные данные и согласие (рекламный ID Android, примерное местоположение по IP, взаимодействия с рекламой и диагностика) обрабатываются Google AdMob и Google UMP по политике Google и вашему выбору.</li>
     </ul></div>
     <h3>Собираемые данные</h3>
-    <p>Игра не собирает персональные данные, не получает доступ к вашему имени, почте, местоположению, идентификаторам устройства, контактам или файлам и ничего не отправляет на внешние серверы.</p>
-    <h3>Данные на устройстве</h3>
-    <p>Прогресс и настройки (игровая валюта, улучшения, модули и навыки, уровни, звёзды, ежедневные задания, события, престиж, достижения, альбом, оформление, язык, звук, вибрация и графика) хранятся только в локальном хранилище приложения на вашем устройстве. Офлайн-доход использует только часы устройства. Удаление игры или очистка данных полностью удаляют эти сведения.</p>
+    <p>VoronLabs не собирает персональные данные и не использует собственные серверы. Мы не получаем доступ к вашему имени, почте, контактам или файлам. При подключении к сети Игра использует Google AdMob для показа рекламы.</p>
+    <h3>Реклама и согласие (Google AdMob и UMP)</h3>
+    <p>При подключении к интернету Игра использует Google AdMob (Google LLC) для показа редкой межстраничной рекламы между уровнями (с 3-го уровня, не чаще раза в 3 минуты) и добровольной рекламы с вознаграждением. SDK Google Mobile Ads может обрабатывать рекламный идентификатор Android (<code>AD_ID</code>), примерное местоположение по IP, взаимодействия с рекламой и диагностику сбоев для показа, измерения и защиты от мошенничества. Где это требуется законом (ЕЭЗ, Великобритания, Швейцария), согласие запрашивается через Google UMP. Настройки можно изменить в <strong>Настройки &gt; Настройки конфиденциальности</strong> или сбросить рекламный ID в Android. Подробнее: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Игра офлайн и данные на устройстве</h3>
+    <p>Игра полностью работает без интернета; офлайн реклама не запрашивается и данные не покидают устройство. Прогресс и настройки (игровая валюта, улучшения, модули и навыки, уровни, звёзды, ежедневные задания, события, престиж, достижения, альбом, оформление, язык, звук, вибрация и графика) хранятся только локально и удаляются при удалении приложения или очистке данных.</p>
     <h3>Резервное копирование и перенос</h3>
-    <p>Автоматическое облачное резервное копирование Android (<code>allowBackup</code>) отключено ради конфиденциальности. Для переноса прогресса скопируйте офлайн-код <code>MP1-...</code> в разделе Настройки &gt; Резервная копия.</p>
+    <p>Автоматическое облачное резервное копирование Android (<code>allowBackup="false"</code>) отключено ради конфиденциальности. Для переноса прогресса скопируйте офлайн-код <code>MP1-...</code> в разделе <strong>Настройки &gt; Резервная копия</strong>.</p>
     <h3>Разрешения</h3>
-    <p>Используется только вибрация, локальные уведомления на устройстве (только с вашего согласия на Android 13+) и системное разрешение запуска Android (<code>RECEIVE_BOOT_COMPLETED</code>) исключительно для восстановления запланированных локальных напоминаний после перезагрузки устройства. Всё можно отключить в любой момент.</p>
+    <p>Используются вибрация (<code>VIBRATE</code>), локальные уведомления (<code>POST_NOTIFICATIONS</code>, только с согласия на Android 13+) и <code>RECEIVE_BOOT_COMPLETED</code> исключительно для восстановления локальных напоминаний после перезагрузки, а также <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> и <code>AD_ID</code> только для Google AdMob и UMP в сети.</p>
     <h3>Третьи лица и дети</h3>
-    <p>Игра создана на движке Unity с отключённой аналитикой, отчётами о сбоях и диагностикой. При загрузке из Google Play действует политика конфиденциальности Google. Игра не собирает личные данные никого, включая детей.</p>
+    <p>Игра создана на Unity с отключённой аналитикой, отчётами о сбоях и диагностикой. Рекламу и согласие обеспечивают Google AdMob и Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Загрузка из Google Play регулируется политикой Google. Игра не предназначена для детей младше 13 лет (или применимого возраста цифрового согласия) и сознательно не собирает их данные.</p>
     <h3>Изменения и контакты</h3>
     <p>Обновления публикуются на этой странице. Контакты: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Ваше письмо используется только для ответа и затем удаляется.</p>
   </section>
 
   <section id="uk" data-lang="uk" data-label="Мова" lang="uk">
     <h2 class="policy-title">Політика конфіденційності</h2>
-    <p class="meta">Дата набрання чинності: 14 грудня 2026 р.</p>
+    <p class="meta">Дата набрання чинності: 15 грудня 2026 р.</p>
+    <p class="note">Переклад надано для зручності. У разі розбіжностей переважну силу має англійська версія.</p>
     <p>Ця політика стосується мобільної гри Magneto Press («Гра»), розробленої VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Гра не збирає, не обробляє і не передає жодних персональних даних.</li>
-      <li>Працює на 100% офлайн і не потребує дозволу на доступ до інтернету.</li>
-      <li>У Грі немає облікових записів, входу, реклами, аналітики чи вбудованих покупок.</li>
+      <li>VoronLabs не збирає, не зберігає на власних серверах і не продає ваші персональні дані; немає облікових записів, входу чи вбудованих покупок.</li>
+      <li>У Гру можна грати на 100% офлайн (нуль реклами офлайн). За наявності інтернету Google AdMob може показувати міжсторінкову рекламу між рівнями та добровільну рекламу з винагородою.</li>
+      <li>Рекламні дані та згоду (рекламний ID Android, приблизне розташування за IP, взаємодії з рекламою й діагностика) обробляють Google AdMob і Google UMP згідно з політикою Google і вашим вибором.</li>
     </ul></div>
     <h3>Дані, які ми збираємо</h3>
-    <p>Гра не збирає персональних даних, не має доступу до імені, пошти, місцезнаходження, ідентифікаторів пристрою, контактів чи файлів і не надсилає даних на зовнішні сервери.</p>
-    <h3>Дані на пристрої</h3>
-    <p>Прогрес і налаштування (ігрова валюта, покращення, модулі й навички, рівні, зірки, щоденні завдання, події, престиж, досягнення, альбом, вигляди, мова, звук, вібрація та графіка) зберігаються лише локально на вашому пристрої. Офлайн-прибуток використовує лише годинник пристрою. Видалення гри чи очищення даних повністю видаляє цю інформацію.</p>
+    <p>VoronLabs не збирає персональних даних і не керує власними серверами. Ми не маємо доступу до імені, пошти, контактів чи файлів. За наявності мережі Гра використовує Google AdMob для показу реклами.</p>
+    <h3>Реклама та згода (Google AdMob і UMP)</h3>
+    <p>У мережі Гра використовує Google AdMob (Google LLC) для показу нечастої міжсторінкової реклами між рівнями (з 3-го рівня, не частіше ніж раз на 3 хвилини) та опціональної реклами з винагородою. SDK Google Mobile Ads може обробляти рекламний ID Android (<code>AD_ID</code>), приблизне розташування за IP, взаємодії з рекламою та діагностику для показу, вимірювання й захисту від шахрайства. Там, де цього вимагає закон (ЄЕЗ, Велика Британія, Швейцарія), згода запитується через Google UMP. Вибір можна змінити в <strong>Налаштування &gt; Параметри приватності</strong> або скинути рекламний ID в Android. Докладніше: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Гра офлайн і дані на пристрої</h3>
+    <p>Гра повністю працює без інтернету; офлайн реклама не запитується і дані не залишають пристрій. Прогрес і налаштування (валюта, покращення, модулі й навички, рівні, зірки, щоденні завдання, події, престиж, досягнення, альбом, вигляди, мова, звук, вібрація, графіка) зберігаються лише локально й видаляються після видалення гри.</p>
     <h3>Резервне копіювання та перенесення</h3>
-    <p>Автоматичне хмарне резервне копіювання Android (<code>allowBackup</code>) вимкнено задля приватності. Для перенесення прогресу скопіюйте офлайн-код <code>MP1-...</code> у розділі Налаштування &gt; Резервна копія.</p>
+    <p>Автоматичне хмарне резервне копіювання Android (<code>allowBackup="false"</code>) вимкнено задля приватності. Для перенесення прогресу скопіюйте офлайн-код <code>MP1-...</code> у розділі <strong>Налаштування &gt; Резервна копія</strong>.</p>
     <h3>Дозволи</h3>
-    <p>Використовується лише вібрація, локальні сповіщення (виключно за вашою згодою на Android 13+) та системний дозвіл запуску Android (<code>RECEIVE_BOOT_COMPLETED</code>) лише для відновлення запланованих локальних нагадувань після перезавантаження пристрою. Усе можна вимкнути будь-коли.</p>
+    <p>Використовуються вібрація (<code>VIBRATE</code>), локальні сповіщення (<code>POST_NOTIFICATIONS</code>, лише за згодою на Android 13+) і <code>RECEIVE_BOOT_COMPLETED</code> тільки для відновлення локальних нагадувань після перезавантаження, а також <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> і <code>AD_ID</code> лише для Google AdMob і UMP онлайн.</p>
     <h3>Треті сторони та діти</h3>
-    <p>Гру створено на рушії Unity з вимкненою аналітикою та діагностикою. Завантаження з Google Play регулюється політикою Google. Гра не збирає персональних даних нікого, включно з дітьми.</p>
+    <p>Створено на Unity з вимкненою аналітикою та діагностикою. Рекламу й згоду забезпечують Google AdMob і Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Завантаження з Google Play регулюється політикою Google. Гра не призначена для дітей віком до 13 років (або відповідного віку цифрової згоди) і свідомо не збирає їхні дані.</p>
     <h3>Зміни та контакти</h3>
-    <p>Оновлення публікуються на цій сторінці. Контакти: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Електронні листи використовуються лише для відповіді, після чого видаляються.</p>
+    <p>Оновлення публікуються на цій сторінці. Контакти: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Листи використовуються лише для відповіді, після чого видаляються.</p>
   </section>
 
   <section id="el" data-lang="el" data-label="Γλώσσα" lang="el">
     <h2 class="policy-title">Πολιτική απορρήτου</h2>
-    <p class="meta">Ημερομηνία ισχύος: 14 Δεκεμβρίου 2026</p>
+    <p class="meta">Ημερομηνία ισχύος: 15 Δεκεμβρίου 2026</p>
+    <p class="note">Αυτή η μετάφραση παρέχεται για διευκόλυνση. Σε περίπτωση ασυμφωνίας, υπερισχύει η αγγλική έκδοση.</p>
     <p>Η παρούσα πολιτική ισχύει για το παιχνίδι Magneto Press (το «Παιχνίδι») από τη VoronLabs.</p>
     <div class="summary"><ul>
-      <li>Το Παιχνίδι δεν συλλέγει, δεν επεξεργάζεται και δεν κοινοποιεί προσωπικά δεδομένα.</li>
-      <li>Λειτουργεί 100% εκτός σύνδεσης και δεν ζητά άδεια πρόσβασης στο διαδίκτυο.</li>
-      <li>Δεν υπάρχουν λογαριασμοί, σύνδεση, διαφημίσεις, αναλυτικά στοιχεία ή αγορές εντός εφαρμογής.</li>
+      <li>Η VoronLabs δεν συλλέγει, δεν αποθηκεύει σε δικούς της διακομιστές και δεν πωλεί προσωπικά δεδομένα· δεν υπάρχουν λογαριασμοί, σύνδεση ή αγορές εντός εφαρμογής.</li>
+      <li>Το Παιχνίδι παίζεται 100% εκτός σύνδεσης (μηδέν διαφημίσεις εκτός σύνδεσης). Όταν υπάρχει σύνδεση, το Google AdMob μπορεί να προβάλλει παρενθετικές διαφημίσεις μεταξύ επιπέδων και προαιρετικές διαφημίσεις με ανταμοιβή.</li>
+      <li>Τα δεδομένα διαφημίσεων και συγκατάθεσης (αναγνωριστικό διαφήμισης Android, κατά προσέγγιση τοποθεσία από IP, αλληλεπιδράσεις και διαγνωστικά) επεξεργάζονται από τα Google AdMob και Google UMP βάσει της πολιτικής της Google και των επιλογών σας.</li>
     </ul></div>
     <h3>Δεδομένα που συλλέγουμε</h3>
-    <p>Το Παιχνίδι δεν συλλέγει κανένα προσωπικό δεδομένο και δεν έχει πρόσβαση σε όνομα, email, τοποθεσία, αναγνωριστικά συσκευής, επαφές ή αρχεία, ούτε αποστέλλει δεδομένα σε εξωτερικούς διακομιστές.</p>
-    <h3>Δεδομένα στη συσκευή σας</h3>
-    <p>Η πρόοδος και οι ρυθμίσεις (νόμισμα παιχνιδιού, αναβαθμίσεις, μονάδες, ικανότητες, επίπεδα, αστέρια, αποστολές, εκδηλώσεις, κύρος, επιτεύγματα, άλμπουμ, εμφανίσεις, γλώσσα, ήχος, δόνηση και γραφικά) αποθηκεύονται μόνο τοπικά στη συσκευή σας. Τα έσοδα εκτός σύνδεσης χρησιμοποιούν μόνο το ρολόι της συσκευής. Η απεγκατάσταση ή εκκαθάριση δεδομένων τα διαγράφει πλήρως.</p>
+    <p>Η VoronLabs δεν συλλέγει προσωπικά δεδομένα ούτε διατηρεί δικούς της διακομιστές. Δεν έχουμε πρόσβαση σε όνομα, email, επαφές ή αρχεία. Όταν υπάρχει σύνδεση στο διαδίκτυο, το Παιχνίδι χρησιμοποιεί το Google AdMob.</p>
+    <h3>Διαφημίσεις και συγκατάθεση (Google AdMob & UMP)</h3>
+    <p>Όταν είστε συνδεδεμένοι, το Παιχνίδι χρησιμοποιεί το Google AdMob (Google LLC) για περιστασιακές παρενθετικές διαφημίσεις μεταξύ επιπέδων (από το επίπεδο 3, ανά τουλάχιστον 3 λεπτά) και προαιρετικές διαφημίσεις με ανταμοιβή. Το Google Mobile Ads SDK μπορεί να επεξεργάζεται το αναγνωριστικό διαφήμισης Android (<code>AD_ID</code>), κατά προσέγγιση τοποθεσία από IP, αλληλεπιδράσεις και διαγνωστικά για προβολή, μέτρηση και πρόληψη απάτης. Όπου απαιτείται από τον νόμο (ΕΟΧ, Ηνωμένο Βασίλειο, Ελβετία), ζητείται συγκατάθεση μέσω Google UMP. Μπορείτε να αλλάξετε τις επιλογές σας στις <strong>Ρυθμίσεις &gt; Επιλογές απορρήτου</strong> ή να επαναφέρετε το AD_ID στο Android. Λεπτομέρειες: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>Παιχνίδι εκτός σύνδεσης και δεδομένα στη συσκευή</h3>
+    <p>Το Παιχνίδι λειτουργεί 100% εκτός σύνδεσης· χωρίς δίκτυο δεν ζητούνται διαφημίσεις ούτε αποστέλλονται δεδομένα. Η πρόοδος και οι ρυθμίσεις (νόμισμα, αναβαθμίσεις, μονάδες, ικανότητες, επίπεδα, αστέρια, αποστολές, εκδηλώσεις, κύρος, επιτεύγματα, άλμπουμ, εμφανίσεις, γλώσσα, ήχος, δόνηση, γραφικά) αποθηκεύονται μόνο τοπικά και διαγράφονται με απεγκατάσταση ή εκκαθάριση.</p>
     <h3>Αντίγραφα ασφαλείας και μεταφορά</h3>
-    <p>Η αυτόματη δημιουργία αντιγράφων cloud του Android (<code>allowBackup</code>) είναι απενεργοποιημένη. Για μεταφορά προόδου χρησιμοποιήστε τον κωδικό εκτός σύνδεσης <code>MP1-...</code> στις Ρυθμίσεις &gt; Αντίγραφο αποθήκευσης.</p>
+    <p>Η αυτόματη δημιουργία αντιγράφων cloud του Android (<code>allowBackup="false"</code>) είναι απενεργοποιημένη. Για μεταφορά προόδου αντιγράψτε τον κωδικό εκτός σύνδεσης <code>MP1-...</code> στις <strong>Ρυθμίσεις &gt; Αντίγραφο αποθήκευσης</strong>.</p>
     <h3>Άδειες</h3>
-    <p>Χρησιμοποιείται μόνο δόνηση, τοπικές ειδοποιήσεις (μόνο με τη συγκατάθεσή σας σε Android 13+) και η άδεια εκκίνησης Android (<code>RECEIVE_BOOT_COMPLETED</code>) αποκλειστικά για την επαναφορά προγραμματισμένων τοπικών υπενθυμίσεων μετά από επανεκκίνηση. Απενεργοποιούνται ανά πάσα στιγμή.</p>
+    <p>Χρησιμοποιούνται δόνηση (<code>VIBRATE</code>), τοπικές ειδοποιήσεις (<code>POST_NOTIFICATIONS</code>, μόνο με συγκατάθεση σε Android 13+) και <code>RECEIVE_BOOT_COMPLETED</code> αποκλειστικά για επαναφορά τοπικών υπενθυμίσεων μετά από επανεκκίνηση, καθώς και <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> και <code>AD_ID</code> μόνο για Google AdMob και UMP όταν είστε συνδεδεμένοι.</p>
     <h3>Τρίτοι και παιδιά</h3>
-    <p>Αναπτύχθηκε με Unity με απενεργοποιημένες υπηρεσίες ανάλυσης και διαγνωστικών. Η λήψη από το Google Play διέπεται από την πολιτική της Google. Δεν συλλέγονται δεδομένα από κανέναν, συμπεριλαμβανομένων παιδιών.</p>
+    <p>Αναπτύχθηκε με Unity με απενεργοποιημένες υπηρεσίες ανάλυσης και διαγνωστικών. Οι διαφημίσεις και η συγκατάθεση παρέχονται από τα Google AdMob και Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Η λήψη από το Google Play διέπεται από την πολιτική της Google. Το Παιχνίδι δεν απευθύνεται σε παιδιά κάτω των 13 ετών (ή την ισχύουσα ηλικία ψηφιακής συγκατάθεσης) και δεν συλλέγει εν γνώσει του δεδομένα τους.</p>
     <h3>Αλλαγές και επικοινωνία</h3>
     <p>Τυχόν αλλαγές δημοσιεύονται εδώ. Επικοινωνία: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Τα μηνύματα χρησιμοποιούνται μόνο για απάντηση και διαγράφονται κατόπιν.</p>
   </section>
 
   <section id="ja" data-lang="ja" data-label="言語" lang="ja">
     <h2 class="policy-title">プライバシーポリシー</h2>
-    <p class="meta">発効日：2026年12月14日</p>
+    <p class="meta">発効日：2026年12月15日</p>
+    <p class="note">本日本語訳は参考用です。内容に相違がある場合は英語版が優先されます。</p>
     <p>本ポリシーは、VoronLabs が開発したモバイルゲーム「Magneto Press」（以下「本ゲーム」）に適用されます。</p>
     <div class="summary"><ul>
-      <li>本ゲームは個人データを一切収集、処理、外部保存、または共有しません。</li>
-      <li>100%オフラインで動作し、インターネット権限を要求しません。</li>
-      <li>アカウント、ログイン、広告、解析、アプリ内課金はありません。</li>
+      <li>VoronLabs は個人データを自社サーバーで収集・保存・販売しません。アカウント、ログイン、アプリ内課金はありません。</li>
+      <li>本ゲームは100%オフラインで遊べます（オフライン時は広告ゼロ）。オンライン時は Google AdMob によりステージ間のインタースティシャル広告や任意のリワード広告が表示される場合があります。</li>
+      <li>広告配信・測定および同意管理に必要なデータ（Android 広告 ID、IP 由来の概算位置情報、広告インタラクション、診断情報）は、Google のポリシーとお客様の選択に基づき Google AdMob / Google UMP によって処理されます。</li>
     </ul></div>
     <h3>収集するデータ</h3>
-    <p>本ゲームは個人情報を収集しません。氏名、メールアドレス、位置情報、端末識別子、連絡先、ファイル等へアクセスせず、外部サーバーへデータを送信しません。</p>
-    <h3>端末内に保存されるデータ</h3>
-    <p>進行状況と設定（ゲーム内通貨、強化、モジュールとスキル、ステージ、星、デイリー報酬・クエスト、イベント、プレステージ、実績、図鑑、見た目、言語、音量、振動、グラフィック設定など）は端末のアプリ専用領域にのみ保存されます。オフライン収益は端末の時計のみを使用します。アンインストールやデータ削除で完全に消去されます。</p>
+    <p>VoronLabs は個人情報を収集せず、独自サーバーも運用していません。氏名、メールアドレス、連絡先、ファイルへはアクセスしません。オンライン時のみ広告配信のために Google AdMob を使用します。</p>
+    <h3>広告とプライバシー同意（Google AdMob & UMP）</h3>
+    <p>オンライン時、本ゲームは Google LLC の Google AdMob を使用し、ステージ間（ステージ3以降、最低3分間隔）のインタースティシャル広告およびプレイヤー任意の報酬型（リワード）広告を表示することがあります。Google Mobile Ads SDK は、広告配信・頻度制限・計測・不正防止のため、Android 広告 ID（<code>AD_ID</code>）、IP アドレスから推定されるおおよその位置情報、広告操作履歴、クラッシュ／診断情報を処理する場合があります。法的に必要な地域（EEA・英国・スイス等）では Google UMP により同意を確認します。設定はいつでもゲーム内の <strong>設定 &gt; プライバシー設定</strong> または Android の広告設定から変更・リセットできます。詳細：<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>。</p>
+    <h3>オフラインプレイと端末内データ</h3>
+    <p>インターネット接続なしでも100%遊べます。オフライン時は広告リクエストや外部通信を行いません。進行状況と設定（通貨、強化、モジュールとスキル、ステージ、星、デイリー報酬・クエスト、イベント、プレステージ、実績、図鑑、見た目、言語、音量、振動、グラフィック等）は端末内のみに保存され、アンインストールやデータ削除で消去されます。</p>
     <h3>バックアップと引き継ぎ</h3>
-    <p>プライバシー保護のため Android の自動クラウドバックアップ（<code>allowBackup</code>）は無効です。別端末への引き継ぎには、設定 &gt; セーブバックアップのオフラインコード <code>MP1-...</code> をご利用ください。</p>
+    <p>プライバシー保護のため Android 自動クラウドバックアップ（<code>allowBackup="false"</code>）は無効です。別端末への引き継ぎには <strong>設定 &gt; セーブバックアップ</strong> のオフラインコード <code>MP1-...</code> をご利用ください。</p>
     <h3>権限</h3>
-    <p>触覚フィードバック用の振動権限、端末内リマインダー用の通知権限（Android 13以降で許可した場合のみ）、および端末の再起動後に予約済みローカル通知を復元するための Android 起動権限（<code>RECEIVE_BOOT_COMPLETED</code>）のみを使用します。設定からいつでもオフにできます。</p>
+    <p>振動（<code>VIBRATE</code>）、ローカル通知（<code>POST_NOTIFICATIONS</code>、Android 13以降で許可時のみ）、再起動後のローカル通知復元用 <code>RECEIVE_BOOT_COMPLETED</code>、およびオンライン時の Google AdMob / UMP 用の <code>INTERNET</code>・<code>ACCESS_NETWORK_STATE</code>・<code>AD_ID</code> を使用します。</p>
     <h3>第三者とお子様</h3>
-    <p>Unity で開発されており、Unity の解析・クラッシュ報告・診断機能はすべて無効です。Google Play からのダウンロードには Google のポリシーが適用されます。お子様を含む誰からも個人情報を収集しません。</p>
+    <p>Unity で開発されており、Unity の解析・クラッシュ報告・診断機能はすべて無効です。広告と同意管理は Google AdMob / Google UMP が提供します（<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>）。Google Play の利用には Google のポリシーが適用されます。本ゲームは13歳未満（または各国のデジタル同意年齢未満）のお子様を対象としておらず、意図的に個人データを収集しません。</p>
     <h3>変更とお問い合わせ</h3>
     <p>改定時は本ページに掲載します。お問い合わせ：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。メールは返信目的のみに使用し、その後削除します。</p>
   </section>
 
   <section id="ko" data-lang="ko" data-label="언어" lang="ko">
     <h2 class="policy-title">개인정보처리방침</h2>
-    <p class="meta">시행일: 2026년 12월 14일</p>
+    <p class="meta">시행일: 2026년 12월 15일</p>
+    <p class="note">본 번역은 편의를 위해 제공됩니다. 영문본과 차이가 있을 경우 영문본이 우선합니다.</p>
     <p>본 방침은 VoronLabs가 개발한 모바일 게임 Magneto Press(이하 "게임")에 적용됩니다.</p>
     <div class="summary"><ul>
-      <li>게임은 어떠한 개인정보도 수집, 처리, 외부 저장 또는 공유하지 않습니다.</li>
-      <li>100% 오프라인으로 작동하며 인터넷 권한을 요청하지 않습니다.</li>
-      <li>계정, 로그인, 광고, 분석 도구 및 인앱 결제가 없습니다.</li>
+      <li>VoronLabs는 자체 서버에서 개인정보를 수집·저장·판매하지 않으며, 계정·로그인·인앱 결제가 없습니다.</li>
+      <li>게임은 100% 오프라인으로 플레이할 수 있습니다(오프라인 시 광고 없음). 온라인 상태일 때 Google AdMob을 통해 스테이지 간 전면 광고 및 선택형 보상형 광고가 표시될 수 있습니다.</li>
+      <li>광고 제공·측정 및 동의 관리를 위한 데이터(Android 광고 ID, IP 기반 대략적 위치, 광고 상호작용, 진단 정보)는 Google의 개인정보처리방침과 사용자 동의에 따라 Google AdMob 및 Google UMP가 처리합니다.</li>
     </ul></div>
     <h3>수집하는 데이터</h3>
-    <p>게임은 개인정보를 수집하지 않으며 이름, 이메일, 위치, 기기 식별자, 연락처 또는 파일에 접근하지 않고 외부 서버로 데이터를 전송하지 않습니다.</p>
-    <h3>기기에 저장되는 데이터</h3>
-    <p>게임 진행 상황과 설정(게임 내 재화, 업그레이드, 모듈 및 스킬, 스테이지, 별, 일일 보상·퀘스트, 이벤트, 프레스티지, 업적, 도감, 코스메틱, 언어, 음량, 진동, 그래픽 설정)은 사용자 기기의 앱 전용 저장소에만 보관됩니다. 오프라인 수익은 기기 시계만 사용합니다. 앱 삭제 또는 데이터 초기화 시 모두 삭제됩니다.</p>
+    <p>VoronLabs는 개인정보를 수집하지 않으며 자체 서버를 운영하지 않습니다. 이름, 이메일, 연락처 또는 파일에 접근하지 않습니다. 온라인일 때 광고 표시를 위해 Google AdMob을 사용합니다.</p>
+    <h3>광고 및 동의 설정 (Google AdMob & UMP)</h3>
+    <p>온라인 연결 시 게임은 Google LLC의 Google AdMob을 통해 스테이지 전환 시(3스테이지 이후 최소 3분 간격) 전면 광고와 사용자가 직접 선택한 보상형 광고를 표시할 수 있습니다. Google Mobile Ads SDK는 광고 게재, 빈도 제한, 측정 및 사기 방지를 위해 Android 광고 ID(<code>AD_ID</code>), IP 기반 대략적 위치, 광고 상호작용, 오류/진단 데이터를 처리할 수 있습니다. 법적 요구 지역(EEA, 영국, 스위스 등)에서는 Google UMP를 통해 동의를 받으며, <strong>설정 &gt; 개인정보 설정</strong> 또는 Android 광고 설정에서 언제든 변경·초기화할 수 있습니다. 세부 정보: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>오프라인 플레이 및 기기 저장 데이터</h3>
+    <p>인터넷 없이도 100% 플레이할 수 있으며, 오프라인 상태에서는 광고 요청이나 외부 데이터 전송이 이루어지지 않습니다. 진행 상황과 설정(재화, 업그레이드, 모듈 및 스킬, 스테이지, 별, 일일 보상·퀘스트, 이벤트, 프레스티지, 업적, 도감, 코스메틱, 언어, 음량, 진동, 그래픽)은 기기 내부에만 보관되며 앱 삭제 시 모두 지워집니다.</p>
     <h3>백업 및 기기 이전</h3>
-    <p>개인정보 보호를 위해 Android 자동 클라우드 백업(<code>allowBackup</code>)은 비활성화되어 있습니다. 다른 기기로 이전하려면 설정 &gt; 저장 백업에서 오프라인 코드 <code>MP1-...</code>를 복사해 사용할 수 있습니다.</p>
+    <p>개인정보 보호를 위해 Android 자동 클라우드 백업(<code>allowBackup="false"</code>)은 비활성화되어 있습니다. 기기 이전 시 <strong>설정 &gt; 저장 백업</strong>에서 오프라인 코드 <code>MP1-...</code>를 복사해 사용할 수 있습니다.</p>
     <h3>권한</h3>
-    <p>촉각 피드백용 진동 권한, 로컬 알림 권한(Android 13 이상에서 사용자가 허용한 경우에만), 그리고 기기 재부팅 후 예약된 로컬 알림을 유지하기 위한 Android 부팅 권한(<code>RECEIVE_BOOT_COMPLETED</code>)만 사용합니다. 모든 설정은 언제든 끌 수 있습니다.</p>
+    <p>진동(<code>VIBRATE</code>), 로컬 알림(<code>POST_NOTIFICATIONS</code>, Android 13 이상에서 허용 시에만), 재부팅 후 로컬 알림 복원용 <code>RECEIVE_BOOT_COMPLETED</code> 및 온라인 시 Google AdMob·UMP용 <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code> 권한을 사용합니다.</p>
     <h3>제3자 및 아동</h3>
-    <p>Unity 엔진으로 제작되었으며 분석, 오류 보고 및 진단 기능은 비활성화되어 있습니다. Google Play 다운로드에는 Google 정책이 적용됩니다. 아동을 포함해 누구의 개인정보도 수집하지 않습니다.</p>
+    <p>Unity 엔진으로 제작되었으며 Unity 분석·오류 보고·진단 기능은 꺼져 있습니다. 광고와 동의 관리는 Google AdMob 및 Google UMP가 제공합니다(<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play 다운로드에는 Google 정책이 적용됩니다. 본 게임은 만 13세 미만(또는 해당 국가의 디지털 동의 연령 미만) 아동을 대상으로 하지 않으며 고의로 아동의 개인정보를 수집하지 않습니다.</p>
     <h3>변경 및 문의</h3>
     <p>방침이 변경되면 이 페이지에 게시됩니다. 문의: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. 이메일은 답변 용도로만 사용되며 답변 후 삭제됩니다.</p>
   </section>
 
   <section id="zh" data-lang="zh" data-label="语言" lang="zh-Hans">
     <h2 class="policy-title">隐私政策</h2>
-    <p class="meta">生效日期：2026年12月14日</p>
+    <p class="meta">生效日期：2026年12月15日</p>
+    <p class="note">本中文译文仅供参考；如与英文版存在差异，以英文版为准。</p>
     <p>本政策适用于由 VoronLabs 开发的手机游戏《Magneto Press》（简称“本游戏”）。</p>
     <div class="summary"><ul>
-      <li>本游戏不收集、不处理、不上传也不共享任何个人数据。</li>
-      <li>100% 离线运行，不申请任何网络权限。</li>
-      <li>无账号、无登录、无广告、无分析统计、无应用内购买。</li>
+      <li>VoronLabs 不在自有服务器上收集、存储或出售您的个人数据；无账号、无登录、无应用内购买。</li>
+      <li>本游戏支持 100% 离线游玩（离线时零广告）。联网时，Google AdMob 可能会在关卡之间展示插页广告及玩家自选的激励广告。</li>
+      <li>用于广告投放、效果衡量和隐私同意的数据（Android 广告 ID、基于 IP 的大致位置、广告互动与诊断信息）由 Google AdMob 与 Google UMP 根据 Google 隐私政策及您的选择处理。</li>
     </ul></div>
     <h3>我们收集的数据</h3>
-    <p>本游戏不收集任何个人信息，不访问您的姓名、电子邮件、位置、设备标识符、通讯录或文件，也不会向任何外部服务器发送数据。</p>
-    <h3>存储在您设备上的数据</h3>
-    <p>游戏进度与设置（游戏内货币、升级、模块与技能、关卡、星级、每日奖励与任务、活动、声望天赋、成就、图鉴、外观、语言、音效、震动和画质选项）仅保存在您设备的应用本地存储中。离线收益仅读取设备时钟。卸载应用或在设置中重置进度会彻底清除这些数据。</p>
+    <p>VoronLabs 不收集个人数据，也不运营任何自有服务器。我们不会访问您的姓名、电子邮件、通讯录或文件。仅在联网状态下使用 Google AdMob 展示广告。</p>
+    <h3>广告与隐私同意（Google AdMob & UMP）</h3>
+    <p>联网时，本游戏使用 Google LLC 提供的 Google AdMob 在关卡切换时（从第 3 关起，间隔至少 3 分钟）展示插页广告，以及由玩家主动选择观看的激励广告。Google Mobile Ads SDK 可能会处理 Android 广告 ID（<code>AD_ID</code>）、基于 IP 推断的大致位置、广告互动以及崩溃/诊断数据，用于广告投放、频次控制、效果衡量和防欺诈。在法律要求的地区（如欧洲经济区、英国和瑞士），将通过 Google UMP 请求您的同意。您可随时在游戏内 <strong>设置 &gt; 隐私选项</strong> 中更改偏好，或在 Android 设置中重置广告 ID。详情：<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>。</p>
+    <h3>离线游玩与本地存储数据</h3>
+    <p>本游戏无需联网即可 100% 畅玩；离线状态下不会请求广告或向外发送任何数据。游戏进度与设置（货币、升级、模块与技能、关卡、星级、每日奖励与任务、活动、声望天赋、成就、图鉴、外观、语言、音效、震动和画质）仅保存在您设备的本地存储中，卸载应用或重置进度即可彻底清除。</p>
     <h3>备份与设备迁移</h3>
-    <p>出于隐私与安全考虑，Android 自动云备份（<code>allowBackup</code>）已关闭。如需更换设备，可在设置 &gt; 存档备份中复制离线备份码 <code>MP1-...</code> 进行迁移。</p>
+    <p>出于隐私与安全考虑，Android 自动云备份（<code>allowBackup="false"</code>）已关闭。更换设备时，可在 <strong>设置 &gt; 存档备份</strong> 中复制离线备份码 <code>MP1-...</code> 进行迁移。</p>
     <h3>权限说明</h3>
-    <p>本游戏仅使用震动权限（触觉反馈）、本地定时提醒的通知权限（仅在 Android 13 及以上经您同意后）以及 Android 开机恢复权限（<code>RECEIVE_BOOT_COMPLETED</code>），仅用于在设备重启后保留已安排的本地提醒。所有选项均可随时在设置中关闭。</p>
+    <p>本游戏使用震动（<code>VIBRATE</code>）、本地提醒通知（<code>POST_NOTIFICATIONS</code>，仅在 Android 13 及以上经您同意后）与 <code>RECEIVE_BOOT_COMPLETED</code>（仅用于在重启后恢复本地定时提醒），以及仅用于联网加载 Google AdMob 与 UMP 的 <code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code> 和 <code>AD_ID</code>。</p>
     <h3>第三方与儿童</h3>
-    <p>本游戏使用 Unity 引擎构建，并已关闭 Unity 分析、崩溃报告与诊断服务。通过 Google Play 下载受 Google 商店政策约束。本游戏不收集包括儿童在内的任何人的个人数据。</p>
+    <p>本游戏使用 Unity 构建，并已关闭 Unity 分析、崩溃报告与诊断服务。广告及隐私同意由 Google AdMob 与 Google UMP 提供（<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>）。通过 Google Play 下载受 Google 政策约束。本游戏不面向 13 岁以下（或您所在地区适用数字同意年龄以下）的儿童，也不会有意收集儿童的个人数据。</p>
     <h3>政策变更与联系方式</h3>
     <p>如本政策更新，将在此页面公布。联系邮箱：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。来信仅用于回复您的咨询，绝不共享并在回复后删除。</p>
   </section>
 
   <section id="ar" data-lang="ar" data-label="اللغة" lang="ar" dir="rtl">
     <h2 class="policy-title">سياسة الخصوصية</h2>
-    <p class="meta">تاريخ السريان: 14 ديسمبر 2026</p>
+    <p class="meta">تاريخ السريان: 15 ديسمبر 2026</p>
+    <p class="note">تُقدَّم هذه الترجمة للتيسير. وفي حال وجود أي تعارض، تُعتمد النسخة الإنجليزية.</p>
     <p>تنطبق هذه السياسة على لعبة الهاتف المحمول Magneto Press ("اللعبة") التي طورتها VoronLabs.</p>
     <div class="summary"><ul>
-      <li>لا تجمع اللعبة أي بيانات شخصية ولا تعالجها ولا تشاركها مع أي طرف.</li>
-      <li>تعمل اللعبة بالكامل دون اتصال بالإنترنت ولا تطلب إذن الشبكة.</li>
-      <li>لا توجد حسابات أو تسجيل دخول أو إعلانات أو تحليلات أو مشتريات داخل التطبيق.</li>
+      <li>لا تجمع VoronLabs بياناتك الشخصية ولا تخزّنها على خوادمها الخاصة ولا تبيعها؛ لا توجد حسابات أو تسجيل دخول أو مشتريات داخل التطبيق.</li>
+      <li>يمكن لعب اللعبة بالكامل دون إنترنت (بلا إعلانات عند عدم الاتصال). وعند توفر الإنترنت، قد يعرض Google AdMob إعلانات بينية بين المستويات وإعلانات بمكافأة اختيارية.</li>
+      <li>تتم معالجة بيانات الإعلانات والموافقة (معرّف الإعلان في Android والموقع التقريبي عبر IP وتفاعلات الإعلانات والتشخيص) بواسطة Google AdMob وGoogle UMP وفق سياسة Google وخياراتك.</li>
     </ul></div>
     <h3>البيانات التي نجمعها</h3>
-    <p>لا تجمع اللعبة أي بيانات شخصية ولا تصل إلى اسمك أو بريدك الإلكتروني أو موقعك أو معرّفات جهازك أو جهات اتصالك أو ملفاتك، ولا ترسل أي بيانات إلى خوادم خارجية.</p>
-    <h3>البيانات المخزنة على جهازك</h3>
-    <p>يتم حفظ تقدمك وإعداداتك (عملة اللعبة، الترقيات، الوحدات والقدرات، المستويات، النجوم، المكافآت والمهام اليومية، الفعاليات، شارات البرستيج، الإنجازات، الألبوم، المظاهر، اللغة، الصوت، الاهتزاز وإعدادات الرسوميات) محليًا فقط على جهازك. تعتمد الأرباح دون اتصال على ساعة الجهاز فقط. يؤدي إلغاء تثبيت اللعبة أو مسح بياناتها إلى حذف كل ذلك نهائيًا.</p>
+    <p>لا تجمع VoronLabs أي بيانات شخصية ولا تشغّل خوادم خاصة بها. لا نصل إلى اسمك أو بريدك الإلكتروني أو جهات اتصالك أو ملفاتك. عند الاتصال بالإنترنت تستخدم اللعبة Google AdMob لعرض الإعلانات.</p>
+    <h3>الإعلانات وخيارات الخصوصية (Google AdMob وUMP)</h3>
+    <p>عند الاتصال بالإنترنت، تستخدم اللعبة Google AdMob (Google LLC) لعرض إعلانات بينية متباعدة بين المستويات (بدءًا من المستوى 3 وبفاصل لا يقل عن 3 دقائق) وإعلانات بمكافأة يختارها اللاعب طوعًا. قد تعالج حزمة Google Mobile Ads SDK معرّف الإعلان (<code>AD_ID</code>) والموقع التقريبي المستنتج من عنوان IP وتفاعلات الإعلانات وبيانات الأعطال والتشخيص لعرض الإعلانات والقياس ومنع الاحتيال. وفي المناطق التي يتطلبها القانون (المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا) يتم طلب موافقتك عبر Google UMP. يمكنك تعديل خياراتك في أي وقت من <strong>الإعدادات &gt; خيارات الخصوصية</strong> أو إعادة تعيين معرّف الإعلان في Android. التفاصيل: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>اللعب دون إنترنت والبيانات على جهازك</h3>
+    <p>تعمل اللعبة بنسبة 100% دون إنترنت؛ وفي وضع عدم الاتصال لا تُطلب أي إعلانات ولا تغادر أي بيانات جهازك. يُحفظ تقدمك وإعداداتك (عملة اللعبة، الترقيات، الوحدات والقدرات، المستويات، النجوم، المكافآت والمهام اليومية، الفعاليات، البرستيج، الإنجازات، الألبوم، المظاهر، اللغة، الصوت، الاهتزاز والرسوميات) محليًا فقط وتُحذف عند إلغاء التثبيت أو مسح البيانات.</p>
     <h3>النسخ الاحتياطي ونقل الجهاز</h3>
-    <p>تم تعطيل النسخ الاحتياطي السحابي التلقائي لنظام Android (<code>allowBackup</code>) حفاظًا على الخصوصية. لنقل التقدم إلى جهاز آخر يمكنك نسخ رمز النقل غير المتصل <code>MP1-...</code> من الإعدادات &gt; نسخ الحفظ.</p>
+    <p>تم تعطيل النسخ الاحتياطي السحابي التلقائي لنظام Android (<code>allowBackup="false"</code>) حفاظًا على الخصوصية. لنقل التقدم إلى جهاز آخر انسخ رمز النقل غير المتصل <code>MP1-...</code> من <strong>الإعدادات &gt; نسخ الحفظ</strong>.</p>
     <h3>الأذونات</h3>
-    <p>تستخدم اللعبة الاهتزاز للاستجابة اللمسية فقط، وإذن الإشعارات (بموافقتك فقط على Android 13 فأحدث) للتذكيرات المحلية، وإذن بدء تشغيل Android (<code>RECEIVE_BOOT_COMPLETED</code>) فقط لاستعادة التذكيرات المحلية المجدولة بعد إعادة تشغيل الجهاز. يمكن تعطيل كل ذلك في أي وقت.</p>
+    <p>تستخدم اللعبة الاهتزاز (<code>VIBRATE</code>)، والإشعارات المحلية (<code>POST_NOTIFICATIONS</code> بموافقتك على Android 13+) وإذن <code>RECEIVE_BOOT_COMPLETED</code> فقط لاستعادة التذكيرات المحلية بعد إعادة التشغيل، بالإضافة إلى <code>INTERNET</code> و<code>ACCESS_NETWORK_STATE</code> و<code>AD_ID</code> فقط لـ Google AdMob وUMP عند الاتصال.</p>
     <h3>الأطراف الثالثة والأطفال</h3>
-    <p>تم بناء اللعبة بمحرك Unity مع تعطيل خدمات التحليلات وتقارير الأعطال والتشخيص. يخضع التنزيل من Google Play لسياسة خصوصية Google. لا تجمع اللعبة أي بيانات شخصية من أي شخص، بمن في ذلك الأطفال.</p>
+    <p>تم بناء اللعبة بمحرك Unity مع تعطيل خدمات التحليلات وتقارير الأعطال والتشخيص. تُقدَّم الإعلانات وإدارة الموافقة عبر Google AdMob وGoogle UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). يخضع Google Play لسياسته الخاصة. لا تستهدف اللعبة الأطفال دون سن 13 عامًا (أو سن الموافقة الرقمية في بلدك) ولا تجمع بياناتهم عن قصد.</p>
     <h3>التغييرات والتواصل</h3>
     <p>سيتم نشر أي تحديث على هذه الصفحة. للتواصل: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. يُستخدم بريدك للرد على استفسارك فقط ثم يُحذف.</p>
   </section>
 
   <section id="fa" data-lang="fa" data-label="زبان" lang="fa" dir="rtl">
     <h2 class="policy-title">سیاست حفظ حریم خصوصی</h2>
-    <p class="meta">تاریخ اجرا: ۱۴ دسامبر ۲۰۲۶</p>
+    <p class="meta">تاریخ اجرا: ۱۵ دسامبر ۲۰۲۶</p>
+    <p class="note">این ترجمه برای سهولت ارائه شده است؛ در صورت هرگونه مغایرت، نسخهٔ انگلیسی معتبر است.</p>
     <p>این سیاست برای بازی موبایل Magneto Press («بازی») ساختهٔ VoronLabs اعمال می‌شود.</p>
     <div class="summary"><ul>
-      <li>بازی هیچ دادهٔ شخصی را جمع‌آوری، پردازش یا با دیگران به اشتراک نمی‌گذارد.</li>
-      <li>به‌طور ۱۰۰٪ آفلاین کار می‌کند و مجوز دسترسی به اینترنت نمی‌خواهد.</li>
-      <li>هیچ حساب کاربری، ورود، تبلیغات، ابزار تحلیل یا خرید درون‌برنامه‌ای وجود ندارد.</li>
+      <li>VoronLabs هیچ دادهٔ شخصی را در سرورهای خود جمع‌آوری، ذخیره یا نمی‌فروشد؛ هیچ حساب کاربری، ورود یا خرید درون‌برنامه‌ای وجود ندارد.</li>
+      <li>بازی به‌طور ۱۰۰٪ آفلاین قابل بازی است (در حالت آفلاین بدون تبلیغ). هنگام اتصال به اینترنت، Google AdMob ممکن است تبلیغات بین‌مرحله‌ای و تبلیغات جایزه‌دار اختیاری نمایش دهد.</li>
+      <li>داده‌های تبلیغاتی و رضایت (شناسهٔ تبلیغاتی اندروید، موقعیت تقریبی از IP، تعامل با تبلیغات و عیب‌یابی) توسط Google AdMob و Google UMP طبق سیاست گوگل و انتخاب شما پردازش می‌شود.</li>
     </ul></div>
     <h3>داده‌های جمع‌آوری‌شده</h3>
-    <p>بازی هیچ دادهٔ شخصی جمع‌آوری نمی‌کند، به نام، ایمیل، مکان، شناسهٔ دستگاه، مخاطبین یا فایل‌های شما دسترسی ندارد و هیچ اطلاعاتی به سرورهای بیرونی ارسال نمی‌کند.</p>
-    <h3>داده‌های ذخیره‌شده روی دستگاه شما</h3>
-    <p>پیشرفت و تنظیمات شما (ارز بازی، ارتقاها، ماژول‌ها و مهارت‌ها، مراحل، ستاره‌ها، پاداش‌ها و مأموریت‌های روزانه، رویدادها، پرستیژ، دستاوردها، آلبوم، پوسته‌ها، زبان، صدا، لرزش و گرافیک) تنها در حافظهٔ اختصاصی دستگاه شما نگهداری می‌شود. درآمد آفلاین فقط از ساعت دستگاه استفاده می‌کند. با حذف برنامه یا پاک کردن داده‌ها همهٔ این اطلاعات پاک می‌شود.</p>
+    <p>VoronLabs دادهٔ شخصی جمع‌آوری نمی‌کند و سرور اختصاصی ندارد. به نام، ایمیل، مخاطبین یا فایل‌های شما دسترسی نداریم. هنگام اتصال به اینترنت، بازی برای نمایش تبلیغات از Google AdMob استفاده می‌کند.</p>
+    <h3>تبلیغات و رضایت حریم خصوصی (Google AdMob و UMP)</h3>
+    <p>هنگام اتصال به اینترنت، بازی از Google AdMob (Google LLC) برای نمایش تبلیغات بین‌مرحله‌ای با فاصله (از مرحلهٔ ۳ و حداقل هر ۳ دقیقه) و تبلیغات جایزه‌دار اختیاری به انتخاب بازیکن استفاده می‌کند. SDK تبلیغات موبایل گوگل ممکن است شناسهٔ تبلیغاتی اندروید (<code>AD_ID</code>)، موقعیت تقریبی مبتنی بر IP، تعامل‌های تبلیغاتی و گزارش‌های خطا/عیب‌یابی را برای نمایش تبلیغ، اندازه‌گیری و پیشگیری از تقلب پردازش کند. در مناطق دارای الزام قانونی (EEA، بریتانیا و سوئیس) رضایت از طریق Google UMP دریافت می‌شود. هر زمان می‌توانید از <strong>تنظیمات &gt; گزینه‌های حریم خصوصی</strong> یا تنظیمات تبلیغات اندروید ترجیحات را تغییر دهید. جزئیات: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>بازی آفلاین و داده‌های روی دستگاه</h3>
+    <p>بازی بدون اینترنت ۱۰۰٪ قابل اجراست؛ در حالت آفلاین هیچ تبلیغی درخواست نمی‌شود و داده‌ای خارج نمی‌گردد. پیشرفت و تنظیمات شما (ارز بازی، ارتقاها، ماژول‌ها، مهارت‌ها، مراحل، ستاره‌ها، پاداش‌های روزانه، رویدادها، پرستیژ، دستاوردها، آلبوم، پوسته‌ها، زبان، صدا، لرزش و گرافیک) تنها روی دستگاه نگهداری شده و با حذف برنامه پاک می‌شود.</p>
     <h3>پشتیبان‌گیری و انتقال</h3>
-    <p>پشتیبان‌گیری ابری خودکار اندروید (<code>allowBackup</code>) برای حفظ حریم خصوصی غیرفعال است. برای انتقال پیشرفت به دستگاه دیگر می‌توانید کد آفلاین <code>MP1-...</code> را از تنظیمات &gt; پشتیبان ذخیره کپی کنید.</p>
+    <p>پشتیبان‌گیری ابری خودکار اندروید (<code>allowBackup="false"</code>) برای حفظ حریم خصوصی غیرفعال است. برای انتقال پیشرفت به دستگاه دیگر، کد آفلاین <code>MP1-...</code> را از <strong>تنظیمات &gt; پشتیبان ذخیره</strong> کپی کنید.</p>
     <h3>مجوزها</h3>
-    <p>بازی فقط از لرزش، اعلان‌های محلی روی دستگاه (تنها با رضایت شما در اندروید ۱۳ به بعد) و مجوز راه‌اندازی اندروید (<code>RECEIVE_BOOT_COMPLETED</code>) صرفاً برای بازیابی یادآورهای محلی زمان‌بندی‌شده پس از راه‌اندازی مجدد دستگاه استفاده می‌کند. هر دو در هر زمان قابل غیرفعال‌سازی هستند.</p>
+    <p>بازی از لرزش (<code>VIBRATE</code>)، اعلان‌های محلی (<code>POST_NOTIFICATIONS</code>، فقط با رضایت شما در اندروید ۱۳+) و <code>RECEIVE_BOOT_COMPLETED</code> صرفاً برای بازیابی یادآورهای محلی پس از راه‌اندازی مجدد، و همچنین <code>INTERNET</code>، <code>ACCESS_NETWORK_STATE</code> و <code>AD_ID</code> صرفاً برای Google AdMob و UMP در حالت آنلاین استفاده می‌کند.</p>
     <h3>اشخاص ثالث و کودکان</h3>
-    <p>این بازی با موتور Unity ساخته شده و سرویس‌های تحلیل، گزارش خطا و عیب‌یابی آن غیرفعال است. دانلود از Google Play تابع سیاست حریم خصوصی گوگل است. بازی از هیچ‌کس، از جمله کودکان، دادهٔ شخصی جمع‌آوری نمی‌کند.</p>
+    <p>بازی با موتور Unity ساخته شده و سرویس‌های تحلیل، گزارش خطا و عیب‌یابی آن غیرفعال است. تبلیغات و مدیریت رضایت توسط Google AdMob و Google UMP ارائه می‌شود (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). دانلود از Google Play تابع سیاست گوگل است. بازی برای کودکان زیر ۱۳ سال (یا سن قانونی رضایت دیجیتال کشور شما) طراحی نشده و آگاهانه دادهٔ آن‌ها را جمع‌آوری نمی‌کند.</p>
     <h3>تغییرات و تماس</h3>
     <p>هرگونه به‌روزرسانی در همین صفحه منتشر می‌شود. تماس: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. ایمیل شما فقط برای پاسخ به پیامتان استفاده شده و سپس حذف می‌شود.</p>
   </section>
 
   <section id="he" data-lang="he" data-label="שפה" lang="he" dir="rtl">
     <h2 class="policy-title">מדיניות פרטיות</h2>
-    <p class="meta">תאריך תחילה: 14 בדצמבר 2026</p>
+    <p class="meta">תאריך תחילה: 15 בדצמבר 2026</p>
+    <p class="note">תרגום זה מוצע לנוחותך. במקרה של סתירה, הגרסה האנגלית היא הקובעת.</p>
     <p>מדיניות זו חלה על משחק המובייל Magneto Press ("המשחק") שפותח על ידי VoronLabs.</p>
     <div class="summary"><ul>
-      <li>המשחק אינו אוסף, מעבד או משתף מידע אישי כלשהו.</li>
-      <li>המשחק פועל 100% ללא חיבור לאינטרנט ואינו מבקש הרשאת רשת.</li>
-      <li>אין חשבונות, התחברות, פרסומות, כלי ניתוח או רכישות בתוך האפליקציה.</li>
+      <li>VoronLabs אינה אוספת, שומרת בשרתיה או מוכרת מידע אישי; אין חשבונות, התחברות או רכישות בתוך האפליקציה.</li>
+      <li>ניתן לשחק במשחק 100% ללא אינטרנט (אפס פרסומות במצב לא מקוון). במצב מקוון, Google AdMob עשוי להציג מודעות מעבר בין שלבים ומודעות מתוגמלות לבחירתך.</li>
+      <li>נתוני פרסום והסכמה (מזהה פרסום של Android, מיקום משוער מ-IP, אינטראקציות ואבחון) מעובדים על ידי Google AdMob ו-Google UMP לפי מדיניות Google ובחירותיך.</li>
     </ul></div>
     <h3>מידע שאנו אוספים</h3>
-    <p>המשחק אינו אוסף מידע אישי, אינו ניגש לשמך, לדוא"ל, למיקום, למזהי המכשיר, לאנשי הקשר או לקבצים שלך ואינו שולח נתונים לשרתים חיצוניים.</p>
-    <h3>נתונים השמורים במכשירך</h3>
-    <p>התקדמות המשחק וההגדרות (מטבע במשחק, שדרוגים, מודולים ויכולות, שלבים, כוכבים, פרסים ומשימות יומיות, אירועים, יוקרה, הישגים, אלבום, עיצובים, שפה, שמע, רטט וגרפיקה) נשמרים מקומית בלבד במכשיר שלך. רווחים במצב לא מקוון מסתמכים רק על שעון המכשיר. הסרת המשחק או ניקוי הנתונים מוחקים הכול.</p>
+    <p>VoronLabs אינה אוספת מידע אישי ואינה מפעילה שרתים משלה. איננו ניגשים לשמך, לדוא"ל, לאנשי הקשר או לקבצים שלך. במצב מקוון המשחק משתמש ב-Google AdMob להצגת מודעות.</p>
+    <h3>פרסומות והעדפות פרטיות (Google AdMob ו-UMP)</h3>
+    <p>במצב מקוון המשחק משתמש ב-Google AdMob (Google LLC) להצגת מודעות מעבר מזדמנות בין שלבים (משלב 3, במרווח של לפחות 3 דקות) ומודעות מתוגמלות אופציונליות. ערכת Google Mobile Ads SDK עשויה לעבד מזהה פרסום של Android (<code>AD_ID</code>), מיקום משוער לפי IP, אינטראקציות עם מודעות ונתוני קריסה/אבחון לצורך הצגת מודעות, מדידה ומניעת הונאה. באזורים שבהם החוק מחייב זאת (EEA, בריטניה ושווייץ) מתבקשת הסכמתך באמצעות Google UMP. ניתן לשנות העדפות בכל עת תחת <strong>הגדרות &gt; אפשרויות פרטיות</strong> או לאפס את מזהה הפרסום ב-Android. פרטים: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+    <h3>משחק לא מקוון ונתונים במכשירך</h3>
+    <p>המשחק פועל 100% ללא חיבור לאינטרנט; במצב לא מקוון לא נשלחות בקשות למודעות ולא יוצאים נתונים מהמכשיר. ההתקדמות וההגדרות (מטבע, שדרוגים, מודולים, יכולות, שלבים, כוכבים, פרסים יומיים, אירועים, יוקרה, הישגים, אלבום, עיצובים, שפה, שמע, רטט וגרפיקה) נשמרות מקומית בלבד ונמחקות בהסרת האפליקציה.</p>
     <h3>גיבוי והעברה בין מכשירים</h3>
-    <p>גיבוי הענן האוטומטי של Android (<code>allowBackup</code>) מושבת למען פרטיותך. להעברת ההתקדמות למכשיר אחר ניתן להעתיק את קוד ההעברה הלא מקוון <code>MP1-...</code> מתוך הגדרות &gt; גיבוי שמירה.</p>
+    <p>גיבוי הענן האוטומטי של Android (<code>allowBackup="false"</code>) מושבת למען פרטיותך. להעברת ההתקדמות למכשיר אחר העתק את קוד ההעברה הלא מקוון <code>MP1-...</code> מתוך <strong>הגדרות &gt; גיבוי שמירה</strong>.</p>
     <h3>הרשאות</h3>
-    <p>המשחק משתמש רק ברטט למשוב מישוש, בהתראות לתזכורות מקומיות (רק בהסכמתך ב-Android 13 ומעלה), ובהרשאת האתחול של Android (<code>RECEIVE_BOOT_COMPLETED</code>) אך ורק לשחזור תזכורות מקומיות מתוזמנות לאחר הפעלה מחדש של המכשיר. ניתן לכבות זאת בכל עת.</p>
+    <p>המשחק משתמש ברטט (<code>VIBRATE</code>), בהתראות מקומיות (<code>POST_NOTIFICATIONS</code>, רק בהסכמתך ב-Android 13+) וב-<code>RECEIVE_BOOT_COMPLETED</code> אך ורק לשחזור תזכורות מקומיות לאחר הפעלה מחדש, וכן ב-<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> ו-<code>AD_ID</code> רק עבור Google AdMob ו-UMP במצב מקוון.</p>
     <h3>צדדים שלישיים וילדים</h3>
-    <p>המשחק נבנה באמצעות Unity כששירותי הניתוח, דיווח הקריסות והאבחון כבויים. ההורדה מ-Google Play כפופה למדיניות הפרטיות של Google. המשחק אינו אוסף מידע אישי מאף אדם, כולל ילדים.</p>
+    <p>המשחק נבנה ב-Unity כששירותי הניתוח, דיווח הקריסות והאבחון כבויים. הפרסום וניהול ההסכמה מסופקים על ידי Google AdMob ו-Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). ההורדה מ-Google Play כפופה למדיניות Google. המשחק אינו מיועד לילדים מתחת לגיל 13 (או גיל ההסכמה הדיגיטלית במדינתך) ואינו אוסף ביודעין מידע שלהם.</p>
     <h3>שינויים ויצירת קשר</h3>
     <p>עדכונים יפורסמו בדף זה. יצירת קשר: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. פנייתך תשמש רק למענה ותימחק לאחר מכן.</p>
   </section>
 
   <section id="hi" data-lang="hi" data-label="भाषा" lang="hi">
     <h2 class="policy-title">गोपनीयता नीति</h2>
-    <p class="meta">प्रभावी तिथि: 14 दिसंबर 2026</p>
+    <p class="meta">प्रभावी तिथि: 15 दिसंबर 2026</p>
+    <p class="note">यह अनुवाद आपकी सुविधा के लिए दिया गया है। किसी भी भिन्नता की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।</p>
     <p>यह नीति VoronLabs द्वारा विकसित मोबाइल गेम Magneto Press ("गेम") पर लागू होती है।</p>
     <div class="summary"><ul>
-      <li>गेम कोई भी व्यक्तिगत डेटा एकत्र, संसाधित या साझा नहीं करता।</li>
-      <li>यह 100% ऑफ़लाइन काम करता है और इंटरनेट अनुमति नहीं मांगता।</li>
-      <li>इसमें कोई खाता, लॉगिन, विज्ञापन, एनालिटिक्स या इन-ऐप खरीदारी नहीं है।</li>
+      <li>VoronLabs आपके व्यक्तिगत डेटा को अपने सर्वर पर एकत्र, संग्रहीत या बेचता नहीं है; इसमें कोई खाता, लॉगिन या इन-ऐप खरीदारी नहीं है।</li>
+      <li>गेम 100% ऑफ़लाइन खेला जा सकता है (ऑफ़लाइन होने पर कोई विज्ञापन नहीं)। ऑनलाइन होने पर Google AdMob स्तरों के बीच इंटरस्टिशियल विज्ञापन और वैकल्पिक रिवॉर्ड विज्ञापन दिखा सकता है।</li>
+      <li>विज्ञापन और सहमति डेटा (Android विज्ञापन ID, IP से अनुमानित स्थान, विज्ञापन इंटरैक्शन और डायग्नोस्टिक्स) Google की नीति और आपकी पसंद के अनुसार Google AdMob व Google UMP द्वारा संसाधित होता है।</li>
     </ul></div>
     <h3>हम कौन-सा डेटा एकत्र करते हैं</h3>
-    <p>गेम कोई व्यक्तिगत जानकारी एकत्र नहीं करता। यह आपके नाम, ईमेल, स्थान, डिवाइस आईडी, संपर्कों या फ़ाइलों तक नहीं पहुँचता और किसी बाहरी सर्वर पर डेटा नहीं भेजता।</p>
-    <h3>आपके डिवाइस पर संग्रहीत डेटा</h3>
-    <p>आपकी प्रगति और सेटिंग्स (इन-गेम मुद्रा, अपग्रेड, मॉड्यूल और क्षमताएँ, स्तर, स्टार, दैनिक पुरस्कार व मिशन, इवेंट, प्रेस्टीज, उपलब्धियाँ, एल्बम, कॉस्मेटिक्स, भाषा, ध्वनि, कंपन और ग्राफ़िक्स) केवल आपके डिवाइस के निजी संग्रहण में सहेजी जाती हैं। ऑफ़लाइन कमाई केवल डिवाइस की घड़ी का उपयोग करती है। ऐप हटाने या डेटा साफ़ करने पर यह सब मिट जाता है।</p>
+    <p>VoronLabs कोई व्यक्तिगत डेटा एकत्र नहीं करता और कोई निजी सर्वर नहीं चलाता। हम आपके नाम, ईमेल, संपर्क या फ़ाइलों तक नहीं पहुँचते। ऑनलाइन होने पर गेम विज्ञापन दिखाने के लिए Google AdMob का उपयोग करता है।</p>
+    <h3>विज्ञापन और सहमति विकल्प (Google AdMob व UMP)</h3>
+    <p>ऑनलाइन होने पर, गेम Google LLC की Google AdMob सेवा से स्तरों के बीच कभी-कभार इंटरस्टिशियल विज्ञापन (स्तर 3 से, कम से कम 3 मिनट के अंतर पर) और खिलाड़ी द्वारा चुने गए वैकल्पिक रिवॉर्ड विज्ञापन दिखा सकता है। Google Mobile Ads SDK विज्ञापन वितरण, मापन और धोखाधड़ी रोकथाम के लिए Android विज्ञापन ID (<code>AD_ID</code>), IP से अनुमानित स्थान, विज्ञापन इंटरैक्शन और क्रैश/डायग्नोस्टिक डेटा संसाधित कर सकता है। जहाँ क़ानूनन आवश्यक हो (EEA, यूके, स्विट्ज़रलैंड), Google UMP द्वारा सहमति ली जाती है। आप कभी भी <strong>सेटिंग्स &gt; गोपनीयता विकल्प</strong> से पसंद बदल सकते हैं या Android में विज्ञापन ID रीसेट कर सकते हैं। विवरण: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>।</p>
+    <h3>ऑफ़लाइन खेल और डिवाइस पर संग्रहीत डेटा</h3>
+    <p>गेम इंटरनेट के बिना 100% चलता है; ऑफ़लाइन होने पर कोई विज्ञापन अनुरोध या डेटा ट्रांसफ़र नहीं होता। आपकी प्रगति और सेटिंग्स (मुद्रा, अपग्रेड, मॉड्यूल, क्षमताएँ, स्तर, स्टार, दैनिक पुरस्कार, इवेंट, प्रेस्टीज, उपलब्धियाँ, एल्बम, कॉस्मेटिक्स, भाषा, ध्वनि, कंपन और ग्राफ़िक्स) केवल डिवाइस पर सहेजी जाती हैं और ऐप हटाने पर मिट जाती हैं।</p>
     <h3>बैकअप और डिवाइस ट्रांसफ़र</h3>
-    <p>गोपनीयता के लिए Android स्वचालित क्लाउड बैकअप (<code>allowBackup</code>) बंद है। दूसरे डिवाइस पर प्रगति ले जाने के लिए सेटिंग्स &gt; सेव बैकअप से ऑफ़लाइन कोड <code>MP1-...</code> कॉपी करें।</p>
+    <p>गोपनीयता के लिए Android स्वचालित क्लाउड बैकअप (<code>allowBackup="false"</code>) बंद है। दूसरे डिवाइस पर प्रगति ले जाने के लिए <strong>सेटिंग्स &gt; सेव बैकअप</strong> से ऑफ़लाइन कोड <code>MP1-...</code> कॉपी करें।</p>
     <h3>अनुमतियाँ</h3>
-    <p>गेम केवल हैप्टिक फ़ीडबैक हेतु कंपन, स्थानीय रिमाइंडर हेतु सूचनाओं (Android 13+ पर आपकी अनुमति से) और डिवाइस रीस्टार्ट के बाद शेड्यूल किए गए स्थानीय रिमाइंडर बनाए रखने के लिए केवल Android बूट अनुमति (<code>RECEIVE_BOOT_COMPLETED</code>) का उपयोग करता है। इन्हें कभी भी बंद किया जा सकता है।</p>
+    <p>गेम कंपन (<code>VIBRATE</code>), स्थानीय सूचनाओं (<code>POST_NOTIFICATIONS</code>, Android 13+ पर आपकी अनुमति से) और रीस्टार्ट के बाद स्थानीय रिमाइंडर बहाल रखने हेतु <code>RECEIVE_BOOT_COMPLETED</code>, तथा ऑनलाइन होने पर केवल Google AdMob व UMP के लिए <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> और <code>AD_ID</code> का उपयोग करता है।</p>
     <h3>तृतीय पक्ष और बच्चे</h3>
-    <p>यह गेम Unity में बना है और Unity के एनालिटिक्स, क्रैश रिपोर्ट और डायग्नोस्टिक्स बंद हैं। Google Play से डाउनलोड पर Google की नीति लागू होती है। गेम बच्चों सहित किसी से भी व्यक्तिगत डेटा एकत्र नहीं करता।</p>
+    <p>गेम Unity में बना है और Unity के एनालिटिक्स, क्रैश रिपोर्ट व डायग्नोस्टिक्स बंद हैं। विज्ञापन और सहमति Google AdMob व Google UMP द्वारा प्रबंधित हैं (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>)। Google Play डाउनलोड पर Google की नीति लागू होती है। गेम 13 वर्ष से कम आयु के बच्चों (या आपके देश की लागू डिजिटल सहमति आयु) के लिए नहीं है और जानबूझकर उनका डेटा एकत्र नहीं करता।</p>
     <h3>बदलाव और संपर्क</h3>
     <p>नीति में बदलाव यहीं प्रकाशित किए जाएँगे। संपर्क: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>। आपका ईमेल केवल उत्तर देने के लिए उपयोग होगा और बाद में हटा दिया जाएगा।</p>
   </section>
 
   <section id="th" data-lang="th" data-label="ภาษา" lang="th">
     <h2 class="policy-title">นโยบายความเป็นส่วนตัว</h2>
-    <p class="meta">วันที่มีผลบังคับใช้: 14 ธันวาคม 2026</p>
+    <p class="meta">วันที่มีผลบังคับใช้: 15 ธันวาคม 2026</p>
+    <p class="note">คำแปลนี้จัดทำขึ้นเพื่อความสะดวก หากมีความแตกต่างให้ยึดฉบับภาษาอังกฤษเป็นหลัก</p>
     <p>นโยบายนี้ใช้กับเกมมือถือ Magneto Press ("เกม") ที่พัฒนาโดย VoronLabs</p>
     <div class="summary"><ul>
-      <li>เกมไม่เก็บรวบรวม ประมวลผล หรือแชร์ข้อมูลส่วนบุคคลใดๆ</li>
-      <li>ทำงานแบบออฟไลน์ 100% และไม่ขอสิทธิ์การเข้าถึงอินเทอร์เน็ต</li>
-      <li>ไม่มีบัญชีผู้ใช้ การเข้าสู่ระบบ โฆษณา การวิเคราะห์ข้อมูล หรือการซื้อในแอป</li>
+      <li>VoronLabs ไม่เก็บรวบรวม จัดเก็บบนเซิร์ฟเวอร์ของตนเอง หรือขายข้อมูลส่วนบุคคลของคุณ ไม่มีบัญชีผู้ใช้ การเข้าสู่ระบบ หรือการซื้อในแอป</li>
+      <li>เกมเล่นแบบออฟไลน์ได้ 100% (ออฟไลน์ไม่มีโฆษณา) เมื่อเชื่อมต่ออินเทอร์เน็ต Google AdMob อาจแสดงโฆษณาคั่นระหว่างด่านและโฆษณาแบบรับรางวัลที่คุณเลือกดูเอง</li>
+      <li>ข้อมูลการโฆษณาและความยินยอม (รหัสโฆษณา Android ตำแหน่งโดยประมาณจาก IP การโต้ตอบกับโฆษณา และการวินิจฉัย) ประมวลผลโดย Google AdMob และ Google UMP ตามนโยบายของ Google และตัวเลือกของคุณ</li>
     </ul></div>
     <h3>ข้อมูลที่เราเก็บรวบรวม</h3>
-    <p>เกมไม่เก็บข้อมูลส่วนบุคคลใดๆ ไม่เข้าถึงชื่อ อีเมล ตำแหน่ง รหัสอุปกรณ์ รายชื่อติดต่อ หรือไฟล์ของคุณ และไม่ส่งข้อมูลไปยังเซิร์ฟเวอร์ภายนอก</p>
-    <h3>ข้อมูลที่จัดเก็บไว้ในอุปกรณ์ของคุณ</h3>
-    <p>ความคืบหน้าและการตั้งค่า (สกุลเงินในเกม การอัปเกรด โมดูลและสกิล ด่าน ดาว รางวัลและภารกิจรายวัน อีเวนต์ เพรสทีจ ความสำเร็จ อัลบั้ม สกิน ภาษา เสียง การสั่น และกราฟิก) จะจัดเก็บไว้ในพื้นที่ส่วนตัวบนอุปกรณ์ของคุณเท่านั้น รายได้ออฟไลน์ใช้นาฬิกาของอุปกรณ์เท่านั้น การถอนการติดตั้งหรือล้างข้อมูลแอปจะลบข้อมูลทั้งหมด</p>
+    <p>VoronLabs ไม่เก็บข้อมูลส่วนบุคคลและไม่มีเซิร์ฟเวอร์ของตนเอง เราไม่เข้าถึงชื่อ อีเมล รายชื่อติดต่อ หรือไฟล์ของคุณ เมื่อออนไลน์ เกมใช้ Google AdMob เพื่อแสดงโฆษณา</p>
+    <h3>โฆษณาและความยินยอม (Google AdMob & UMP)</h3>
+    <p>เมื่อเชื่อมต่ออินเทอร์เน็ต เกมใช้ Google AdMob (Google LLC) เพื่อแสดงโฆษณาคั่นระหว่างด่านเป็นครั้งคราว (ตั้งแต่ด่าน 3 เว้นระยะอย่างน้อย 3 นาที) และโฆษณาแบบรับรางวัลตามความสมัครใจของผู้เล่น SDK ของ Google Mobile Ads อาจประมวลผลรหัสโฆษณา Android (<code>AD_ID</code>) ตำแหน่งโดยประมาณจาก IP การโต้ตอบกับโฆษณา และข้อมูลข้อขัดข้อง/การวินิจฉัย เพื่อการแสดงโฆษณา การวัดผล และการป้องกันการฉ้อโกง ในพื้นที่ที่กฎหมายกำหนด (EEA สหราชอาณาจักร สวิตเซอร์แลนด์) จะขอความยินยอมผ่าน Google UMP คุณเปลี่ยนตัวเลือกได้ตลอดเวลาใน <strong>ตั้งค่า &gt; ตัวเลือกความเป็นส่วนตัว</strong> หรือรีเซ็ตรหัสโฆษณาใน Android รายละเอียด: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a></p>
+    <h3>การเล่นออฟไลน์และข้อมูลในอุปกรณ์</h3>
+    <p>เกมเล่นได้ 100% โดยไม่ใช้อินเทอร์เน็ต ขณะออฟไลน์จะไม่มีการขอโฆษณาหรือส่งข้อมูลออกจากเครื่อง ความคืบหน้าและการตั้งค่า (สกุลเงิน การอัปเกรด โมดูล สกิล ด่าน ดาว รางวัลรายวัน อีเวนต์ เพรสทีจ ความสำเร็จ อัลบั้ม สกิน ภาษา เสียง การสั่น กราฟิก) เก็บไว้เฉพาะบนอุปกรณ์ของคุณและจะถูกลบเมื่อถอนการติดตั้ง</p>
     <h3>การสำรองข้อมูลและการย้ายอุปกรณ์</h3>
-    <p>ปิดการสำรองข้อมูลคลาวด์อัตโนมัติของ Android (<code>allowBackup</code>) เพื่อความเป็นส่วนตัว หากต้องการย้ายความคืบหน้าไปยังเครื่องอื่น สามารถคัดลอกรหัสออฟไลน์ <code>MP1-...</code> จาก ตั้งค่า &gt; สำรองข้อมูลบันทึก</p>
+    <p>ปิดการสำรองข้อมูลคลาวด์อัตโนมัติของ Android (<code>allowBackup="false"</code>) เพื่อความเป็นส่วนตัว หากต้องการย้ายความคืบหน้า สามารถคัดลอกรหัสออฟไลน์ <code>MP1-...</code> จาก <strong>ตั้งค่า &gt; สำรองข้อมูลบันทึก</strong></p>
     <h3>สิทธิ์การใช้งาน</h3>
-    <p>เกมใช้เพียงการสั่น การแจ้งเตือนแบบออฟไลน์ในเครื่อง (เฉพาะเมื่อคุณอนุญาตบน Android 13+) และสิทธิ์เริ่มต้นระบบของ Android (<code>RECEIVE_BOOT_COMPLETED</code>) เพื่อคงการเตือนในเครื่องที่ตั้งเวลาไว้หลังรีสตาร์ทอุปกรณ์เท่านั้น คุณสามารถปิดได้ทุกเมื่อ</p>
+    <p>เกมใช้สิทธิ์การสั่น (<code>VIBRATE</code>) การแจ้งเตือนในเครื่อง (<code>POST_NOTIFICATIONS</code> เมื่อคุณอนุญาตบน Android 13+) และ <code>RECEIVE_BOOT_COMPLETED</code> เพื่อคงการเตือนในเครื่องหลังรีสตาร์ทอุปกรณ์เท่านั้น รวมถึง <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> และ <code>AD_ID</code> เฉพาะสำหรับ Google AdMob และ UMP เมื่อออนไลน์</p>
     <h3>บุคคลที่สามและเด็ก</h3>
-    <p>สร้างด้วย Unity โดยปิดบริการวิเคราะห์ รายงานข้อขัดข้อง และการวินิจฉัยทั้งหมด การดาวน์โหลดผ่าน Google Play อยู่ภายใต้นโยบายของ Google เกมไม่เก็บข้อมูลส่วนบุคคลจากใครรวมถึงเด็ก</p>
+    <p>สร้างด้วย Unity โดยปิดบริการวิเคราะห์ รายงานข้อขัดข้อง และการวินิจฉัยทั้งหมด โฆษณาและความยินยอมจัดการโดย Google AdMob และ Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>) การดาวน์โหลดผ่าน Google Play อยู่ภายใต้นโยบายของ Google เกมไม่ได้มุ่งเป้าไปยังเด็กอายุต่ำกว่า 13 ปี (หรือเกณฑ์อายุความยินยอมดิจิทัลในประเทศของคุณ) และไม่เก็บข้อมูลเด็กโดยเจตนา</p>
     <h3>การเปลี่ยนแปลงและติดต่อ</h3>
     <p>การปรับปรุงนโยบายจะเผยแพร่บนหน้านี้ ติดต่อ: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a> อีเมลของคุณจะใช้เพื่อตอบกลับเท่านั้นและจะถูกลบหลังจากนั้น</p>
   </section>
+
 </main>
 <script>
   (function () {
